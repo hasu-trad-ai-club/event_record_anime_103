@@ -1,0 +1,3 @@
+story_row,unit_id,focus,camera,join_after,notes
+E00_SC001,T01,靠窗的女孩握拳并闭眼微笑,先固定后拉远,continuous,台词分行不是切点
+E00_SC002,T01,同座者从画左进入双人景,连续拉远至停稳,hard_cut,下一真实切点位于源 F1158

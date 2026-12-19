@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "unit_id": "E00_T01",
+  "status": "poc",
+  "story_rows": [
+    "E00_SC001",
+    "E00_SC002"
+  ],
+  "source": {
+    "media_id": "story.103.01.video",
+    "fps": [
+      30000,
+      1001
+    ],
+    "span": [
+      862,
+      1158
+    ]
+  },
+  "workflow_sha256": "872ca346830dafeed6a717cb4507d773fd45db88f9bb4f51f74308684405d8c5",
+  "profile": "poc-h3-guided-fp8-4",
+  "take_id": "B2",
+  "seed": 730010,
+  "frames": 243,
+  "guides": [
+    {
+      "key": "E00_SC001_A",
+      "guide_frame": 7,
+      "source_grid_frame": 871,
+      "comfy_input": "hasu_seams/E00_SC001_A.png",
+      "sha256": "83a26f7ba298784c54b356f2c716c371c5a8a5093488f39e65591670d430f011"
+    },
+    {
+      "key": "E00_SC001_B",
+      "guide_frame": 113,
+      "source_grid_frame": 1000,
+      "comfy_input": "hasu_seams/E00_SC001_B.png",
+      "sha256": "be4f45ea3068b3b3c129df20b7953b4b58324a14a10e8fa4c683cca6fb8c06b0"
+    },
+    {
+      "key": "E00_SC002_A",
+      "guide_frame": 128,
+      "source_grid_frame": 1018,
+      "comfy_input": "hasu_seams/E00_SC002_A.png",
+      "sha256": "af09832ab7a75c575a499e762977426637cc301d7cf378722b601dda4a72a75a"
+    },
+    {
+      "key": "E00_SC002_B",
+      "guide_frame": 234,
+      "source_grid_frame": 1147,
+      "comfy_input": "hasu_seams/E00_SC002_B.png",
+      "sha256": "3f344f4f0c46e2bdbea9deae5edb923802919e9c76d6a7ee6eb24582c102ebdf"
+    }
+  ],
+  "external": {
+    "identity": {
+      "comfy_input": "hasu_e00/ref_single_kaho.png",
+      "sha256": "e63a5ebaa19e88388d5a31a348927773ff89c8d3f406ec7e791daa3e9b6cc5a2"
+    },
+    "motion": {
+      "media_id": "e00:T01:motion",
+      "comfy_input": "hasu_seams/seam_full.mp4",
+      "sha256": "cc1b45cc3dd865838257c4c609a202c83d87a59c82f7a9d2a8b41efa48cba9af"
+    },
+    "raw": {
+      "media_id": "e00:T01:B2:raw",
+      "sha256": "dfff9c50361a529ee5146ce0690fe9c00eac902cf9c7c41c47e4f812982f61fb"
+    },
+    "audio": {
+      "media_id": "e00:T01:clip-audio",
+      "sha256": "2a916ac57146c63bc105cf45851652eaf49fe1f5d360bfa3250d5e1270077e47"
+    }
+  },
+  "edit": {
+    "span": [
+      0,
+      237
+    ],
+    "fps": [
+      24,
+      1
+    ],
+    "native_omit": [
+      20,
+      61,
+      101,
+      141,
+      181,
+      222
+    ],
+    "sample_rate": 48000
+  },
+  "review": {
+    "pending": [
+      "开闭口与日语音节",
+      "快速抬手边缘",
+      "统一新版线色和发束",
+      "确认素材共享范围"
+    ],
+    "release_approved": false
+  }
+}
