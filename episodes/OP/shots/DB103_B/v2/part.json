@@ -1,0 +1,15 @@
+{
+  "file": "clips/llll_op/fes_02/work/ref/AGtF3sfx10o.mp4",
+  "sha256": "0be6e9e4b828bfb3dbd7a64b69cbbc37b80079d044bab9c32509f6c4cb215bab",
+  "fps": 30,
+  "start": 2703,
+  "end_exclusive": 2769,
+  "op_start": 137,
+  "samples": [2703, 2717, 2729, 2733, 2737, 2743, 2752, 2756, 2768],
+  "frames": {
+    "2703": "6d4094f7e6bc241a48def185d543cb9f68ba209694633dd35b3d1c2bf08f78bf",
+    "2737": "412b89b806e72bd2c20b817a272e98b6fb9756695511739d74a2a37bc9b27fdc",
+    "2756": "0af4bf11c1869f4d11f73641c9fb02e7b7e3f48a6de9d02ef78630eb74dd6f7c"
+  },
+  "role": "现场目标帧。它是唯一的构图底稿，保持全幅取景、人物在画面中的大小和位置、动作、表情、视线、麦克风角度、遮挡和舞台透视。仅替换画法，清除歌词和屏幕特效。"
+}

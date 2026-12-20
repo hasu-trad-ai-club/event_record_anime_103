@@ -1,0 +1,18 @@
+{
+  "schema": "hasu.style-selection/v1",
+  "scope": "Dream Believers · 103 期 Fes×LIVE 现场构图与剧场版二维画风，作为后续原画对照和 H3 试片条件",
+  "decision": "style-confirmed",
+  "reviewer": "项目委托人",
+  "review_note": "这个画风很对，后续就按这个搞。",
+  "beat": "B03",
+  "fes_frame": 2737,
+  "lock_sha256": "76e308bdd339db159487905e2d5bca1c34a210e7624c811ed8137196cc16d782",
+  "origin": "hasu.manual-trial/v1",
+  "production_receipt": false,
+  "original": {
+    "media_id": "DB103_B_v2_B03_500beb199030",
+    "sha256": "500beb199030090a05ebb735c8080b5aaa9dbf299808ac3bdf758fd28b240a18",
+    "size": [1672, 941]
+  },
+  "limits": "仅确认画风与试片用途，不代表三拍正式审定、成片批准、自动回执或对外发布授权。花帆裙摆的出画位置仍需按原帧核对。"
+}

@@ -1,12 +1,16 @@
 # 莲之空传统AI部 · 103 期活动记录动画
 
-这里记录每一镜拍什么、依据哪些设定、实际用了哪一条、剪辑时取哪些帧。共享工具和通用设定分别来自 [工具链](<https://github.com/hasu-trad-ai-club/hasu_pipeline->) 与 [美术库](<https://github.com/hasu-trad-ai-club/hasu_art_library>)。
+这里记录每一镜拍什么、依据哪些设定、实际用了哪一条、剪辑时取哪些帧。共享工具和通用设定分别来自 [工具链](<https://github.com/hasu-trad-ai-club/hasu_pipeline>) 与 [美术库](<https://github.com/hasu-trad-ai-club/hasu_art_library>)。
 
 ## 先看一镜
 
+[OP · Dream Believers 现场构图 v2](<episodes/OP/shots/DB103_B/v2/README.md>) 为当前原画默认方案。[B03 画风已确认](<episodes/OP/shots/DB103_B/v2/style-selection.json>)。现场原帧和本镜九帧直接参与 GPT Image 生成，[H3 试片](<episodes/OP/shots/DB103_B/v2/h3/README.md>) 则用整段连续画面和 B03 原画。按[本镜依赖锁](<episodes/OP/shots/DB103_B/v2/dependencies.lock.json>)复核，勿用下方 E00 历史提交还原 OP。
+
+[OP · Dream Believers 双人原画 v1](<episodes/OP/shots/DB103_B/v1/README.md>) 记录花帆与梢三拍的 GPT Image 请求，入口是 `keyart.py` 而非视频检查器。该试验按镜头锁中的源文件 SHA-256 复核；下面的历史依赖提交未包含 v1，不能用于重建此试验。
+
 [E00 巴士 T01](<episodes/E00/shots/T01/README.md>) 是内部试验记录，不是正式集数或画风定稿。两行分镜实际是一次连续拉远。仓内保留 [分镜摘录](<episodes/E00/storyboard/shots.csv>)、[镜头卡](<episodes/E00/shots/T01/shot.json>) 和实际执行过的 [ComfyUI API 图](<episodes/E00/shots/T01/workflow.api.json>)。**不附音视频、原始参考图、未审原画和模型**，不具备开箱即渲染的输入条件。
 
-将三个仓库并排克隆，安装 Git LFS 和 Python 3.10+。在本仓根目录运行：
+将三个仓库并排克隆，安装 Git LFS 和 Python 3.10+。工具仓远端已更名为 `hasu_pipeline`，下列命令及镜头文档保留旧工作目录名 `hasu_pipeline-`（克隆时指定该目录名即可）。在本仓根目录运行：
 
 ```bash
 git lfs install --local

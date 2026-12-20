@@ -1,0 +1,254 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "MiniMaxH3MemoryEfficientSageAttentionPatch",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ]
+    }
+  },
+  "4": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "type": "minimax",
+      "device": "default"
+    }
+  },
+  "5": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+    }
+  },
+  "6": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+    }
+  },
+  "7": {
+    "class_type": "LoadVideo",
+    "inputs": {
+      "file": "DB103_B_FesV2_live.mp4"
+    }
+  },
+  "8": {
+    "class_type": "GetVideoComponents",
+    "inputs": {
+      "video": [
+        "7",
+        0
+      ]
+    }
+  },
+  "10": {
+    "class_type": "MiniMaxH3ReferenceToVideo",
+    "inputs": {
+      "clip": [
+        "4",
+        0
+      ],
+      "vae": [
+        "5",
+        0
+      ],
+      "audio_vae": [
+        "6",
+        0
+      ],
+      "prompt": "subject_definitions:\n<Picture 1> 是本片的完整二维原画，粉金帷幕、花台和右侧管风琴的舞台，三位歌手穿同一套淡樱粉演出服。它是动作中段收手贴胸的一瞬。\n<Subject 1> 是画面偏左的杏桃色短发主唱，脸和发夹如 <Picture 2>，青绿眼，琥珀胸针。\n<Subject 2> 是右前景较高的紫发歌手，脸和红花侧马尾如 <Picture 3>，黄绿眼，绿宝石胸针。\n<Subject 3> 是远处左后排棕色长发的紫眼歌手，脸如 <Picture 4>，短袖白翻领，交叉腰带，不戴帽子。\n<Video 1> 是要转绘的现场舞蹈与运镜，逐拍照它的动作、走位、遮挡、远近、歌唱表情和镜头速度。\n[Shot 1] 把 <Video 1> 这一整个连续推镜画成 <Picture 1> 那样的手绘日系剧场动画。全片保持原画精细柔和的彩色细线、清透平涂、灵动的瞳孔、暖金轮廓光与淡紫阴影。干净无字的舞台，空出来的中央只见幕布与花台，绝无歌词、光字、界面或光带。镜头稳定向前推进，左后排的 <Subject 3> 渐渐从左边缘出画。两位主唱之间保留宽阔舞台。她们始终以自身左手持一支黑色无线话筒，随拍子唱歌，眼神和嘴型自然变化。第一瞬间三人的右臂已向画面左方水平伸直，掌心向上。跟随现场，转肩将手掌送向观众，屈肘收回胸前，恰好经过原画的姿态；顺势屈膝，手从心口滑过腰前，再飞快滑向左边，展开手臂，沿大弧挥到左上方。<Subject 1> 笑着闭眼再仰头睁眼唱，最后 <Subject 2> 将右掌伸向镜头，闭眼微笑。肘腕柔软，发梢、流苏和裙摆随身体回荡，动作流畅一气呵成。",
+      "width": 1024,
+      "height": 576,
+      "length": 73,
+      "ref_image_size": "match",
+      "ref_images.ref_image_0": [
+        "11",
+        0
+      ],
+      "ref_images.ref_image_1": [
+        "12",
+        0
+      ],
+      "ref_images.ref_image_2": [
+        "13",
+        0
+      ],
+      "ref_images.ref_image_3": [
+        "14",
+        0
+      ],
+      "ref_videos.ref_video_0": [
+        "8",
+        0
+      ]
+    }
+  },
+  "11": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "DB103_B_FesV2_B03.png"
+    }
+  },
+  "12": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "DB103_B_FesV2_kaho.png"
+    }
+  },
+  "13": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "DB103_B_FesV2_kozue.png"
+    }
+  },
+  "14": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "DB103_B_FesV2_megumi.png"
+    }
+  },
+  "200": {
+    "class_type": "MiniMaxH3AddGuide",
+    "inputs": {
+      "positive": [
+        "10",
+        0
+      ],
+      "latent": [
+        "10",
+        1
+      ],
+      "frame_idx": 34,
+      "vae": [
+        "5",
+        0
+      ],
+      "image": [
+        "11",
+        0
+      ]
+    }
+  },
+  "29": {
+    "class_type": "LoadAudio",
+    "inputs": {
+      "audio": "DB103_B_FesV2_cue.wav"
+    }
+  },
+  "30": {
+    "class_type": "MiniMaxH3AddGuide",
+    "inputs": {
+      "positive": [
+        "200",
+        0
+      ],
+      "latent": [
+        "10",
+        1
+      ],
+      "frame_idx": 0,
+      "audio_vae": [
+        "6",
+        0
+      ],
+      "audio": [
+        "29",
+        0
+      ]
+    }
+  },
+  "31": {
+    "class_type": "KSamplerSelect",
+    "inputs": {
+      "sampler_name": "res_multistep"
+    }
+  },
+  "32": {
+    "class_type": "BasicScheduler",
+    "inputs": {
+      "model": [
+        "2",
+        0
+      ],
+      "scheduler": "simple",
+      "steps": 20,
+      "denoise": 1.0
+    }
+  },
+  "33": {
+    "class_type": "RandomNoise",
+    "inputs": {
+      "noise_seed": 8202737
+    }
+  },
+  "34": {
+    "class_type": "BasicGuider",
+    "inputs": {
+      "model": [
+        "2",
+        0
+      ],
+      "conditioning": [
+        "30",
+        0
+      ]
+    }
+  },
+  "35": {
+    "class_type": "SamplerCustomAdvanced",
+    "inputs": {
+      "noise": [
+        "33",
+        0
+      ],
+      "guider": [
+        "34",
+        0
+      ],
+      "sampler": [
+        "31",
+        0
+      ],
+      "sigmas": [
+        "32",
+        0
+      ],
+      "latent_image": [
+        "10",
+        1
+      ]
+    }
+  },
+  "36": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "35",
+        0
+      ],
+      "vae": [
+        "5",
+        0
+      ]
+    }
+  },
+  "45": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "36",
+        0
+      ],
+      "filename_prefix": "DB103_B_FesV2/T01_raw"
+    }
+  }
+}

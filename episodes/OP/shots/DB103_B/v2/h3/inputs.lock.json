@@ -1,0 +1,15 @@
+{
+  "inputs": {
+    "DB103_B_FesV2_B03.png": "500beb199030090a05ebb735c8080b5aaa9dbf299808ac3bdf758fd28b240a18",
+    "DB103_B_FesV2_kaho.png": "d8b7fa0a9420d1639f2f5dc1ffa7e85ce311ef6f01224c296e63dbef264cfa06",
+    "DB103_B_FesV2_kozue.png": "a13e86147dadd33f227b94b5c6c8d7937d293ac6a5522c59f5ad980f190498cc",
+    "DB103_B_FesV2_megumi.png": "c194c7bfd9da039e13ce5d22056bade78af7e9311a2a5b3cb99965d7115ffc4c",
+    "DB103_B_FesV2_live.mp4": "1b04d299306b55ddc27e8117d3eb75e52a79c398261b93ca4393bcb1c13cad3d",
+    "DB103_B_FesV2_cue.wav": "5e27621c1c6defde2c8aacc86f56bb6e8ebd0e6dab594e4a736d8da14aad99df"
+  },
+  "master_sha256": "4d14024076c48a7bbafe4ef7e87d45f3661563eb5c37dd0e574c0b74a65f9d7f",
+  "anchor": 34,
+  "kept": 66,
+  "pad": 7,
+  "lock_sha256": "76e308bdd339db159487905e2d5bca1c34a210e7624c811ed8137196cc16d782"
+}

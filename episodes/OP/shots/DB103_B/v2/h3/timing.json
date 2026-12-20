@@ -1,0 +1,22 @@
+{
+  "schema": "hasu.h3-fes-trial/v1",
+  "prefix": "DB103_B_FesV2",
+  "model_fps": 24,
+  "model_length": 73,
+  "reference_size": [800, 448],
+  "delivery_size": [1024, 576],
+  "delivery_fps": [30000, 1001],
+  "delivery_frames": [0, 66],
+  "pad": "hold_last",
+  "song": {
+    "file": "clips/llll_op/h3_01/work/song.pcm",
+    "sha256": "8d808590152b570567301d14539e58d071cef607f4758514361d207cb77dce52",
+    "format": "s16le stereo 48000 Hz",
+    "samples": [219419, 325125]
+  },
+  "portrait_crops": {
+    "kaho": [382, 184, 661, 493],
+    "kozue": [1175, 51, 1498, 415],
+    "megumi": [139, 251, 330, 473]
+  }
+}

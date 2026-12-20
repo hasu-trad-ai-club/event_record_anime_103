@@ -1,0 +1,48 @@
+{
+  "schema": "hasu.h3-fes-take/v1",
+  "take": "T01",
+  "status": "trial-pending-review",
+  "comfyui": "426f5eea52a7ece1dd599fff4cb6cd1f352ddd24",
+  "frontend": "1.57.4",
+  "runtime_seconds": 305.829,
+  "files_sha256": {
+    "inputs.lock.json": "67390c177e1e514a1c480639b2e8f653842801b8c25e4a68cb885827da50b95a",
+    "timing.json": "6caa9edf5bba0315aef8a05f30f942305b172cf2be5975f5e82fd6bfd59bdb90",
+    "T01.api.json": "753349cefa7d36b118faf6b4d7402f03208d3099f4dff96dfa9a0262d30ee12c",
+    "T01.ComfyUI.json": "dfc41ceb73203d2e3da886518473e7557b854691c4eb64c38d2ae0f12cd755e9"
+  },
+  "native": {
+    "count": 73,
+    "fps": [
+      24,
+      1
+    ],
+    "rgb_png_batch_sha256": "0afd5d40d46ca717135d38cc21b8f6f46dccc541a6c1eff311e48810e96d8b9c",
+    "anchor": 34,
+    "kept": [
+      0,
+      66
+    ]
+  },
+  "output": {
+    "media_id": "DB103_B_FesV2_T01",
+    "sha256": "9dc335ab0e7d0897c80bde772b4113172b93b92968e0b4ef677f8effa75195e7",
+    "frames": 66,
+    "fps": [
+      30000,
+      1001
+    ],
+    "size": [
+      1024,
+      576
+    ],
+    "audio_samples": 105706,
+    "post": "原生帧 0–65 与原声母版封装；无手工修画、无插帧、无逐帧替换。"
+  },
+  "comparison": {
+    "media_id": "DB103_B_FesV2_T01_review",
+    "sha256": "c7f64b514068fc297e853ec2ab9833b7bd584b25533e318c85454c856b707d8c",
+    "frames": 345,
+    "timeline": "原速两遍，静音 1/3 速度一遍，尾帧停留 15 帧。"
+  }
+}

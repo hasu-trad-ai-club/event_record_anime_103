@@ -1,0 +1,12 @@
+{
+  "root": "clips/llll_op/db103_movie_style/fes_part_B_v2",
+  "faces": [
+    {"file":"datasets/style_movie/m02000_0237.jpg", "crop":[635,90,1315,730], "sha256":"e1140d4aa97a817b009b999043b38e7df4a7191a503fc1232afcae1bcc9c5889"},
+    {"file":"datasets/style_movie/m02000_0188.jpg", "crop":[623,20,1303,660], "sha256":"d155310e742cfcc139b562a63ca4a65f843bfb0f8a03e0b49500448ebce2f4ac"}
+  ],
+  "costumes": [
+    {"file":"assets/hasu103/dream_believers_v01/characters/megumi/front.png", "sha256":"39f3974842cc69d1b83f0a8249486112729cc8b7e18be36bcf4d9c7b020ec0d0"},
+    {"file":"assets/hasu103/dream_believers_v01/characters/kaho/front.png", "sha256":"dc4f1e9ca005a75b80ee0e0bcf283f3df14bdfd6915b6255392ef0c37f4b3a73"},
+    {"file":"assets/hasu103/dream_believers_v01/characters/kozue/front.png", "sha256":"06641edd2be80c3ece2495166507214c156160f117181d7500d7a63868641533"}
+  ]
+}
