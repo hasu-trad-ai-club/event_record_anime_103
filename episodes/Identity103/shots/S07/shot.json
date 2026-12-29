@@ -1,0 +1,87 @@
+{
+  "schema": "identity103.stills/v1",
+  "shot": "S07",
+  "title": "从舞台后反打",
+  "scope": "C01",
+  "approval": "approved-still-only",
+  "fps": 30,
+  "c_range": [
+    1176,
+    1228
+  ],
+  "fes_range": [
+    1637,
+    1689
+  ],
+  "blocking": "低角度，慈的背影压前景，瑠璃乃隔着舞台回应。",
+  "keys": [
+    {
+      "id": "S07-01",
+      "revision": "v02",
+      "c_frame": 1176,
+      "fes_frame": 1637,
+      "shot_frame": 0,
+      "image": "keyframes/S07_01_C1176_F1637_v02.png",
+      "sha256": "a909bcd0bc078191466bea0b71cb4477c838d71940377b086b35db4705f54690",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S07_01_C1176_F1637_v02.txt",
+      "prompt_sha256": "f4ea4e15dc0885687e07d6c01aa98ffe4c0808fd47074e59e89f06ef23ab1304",
+      "reference_order": [
+        "Fes/F1637",
+        "S07/timing",
+        "draft/S07-01-v01",
+        "S07-02-v01"
+      ],
+      "observation": "二稿修正为双脚分开提步，慈左麦网头压住瑠璃乃腰封，后颈和膝下裁边恢复。白紫反打下远人仍稍偏左、右手和发髻略高，近景垂袖略长。"
+    },
+    {
+      "id": "S07-02",
+      "revision": "v01",
+      "c_frame": 1203,
+      "fes_frame": 1664,
+      "shot_frame": 27,
+      "image": "keyframes/S07_02_C1203_F1664_v01.png",
+      "sha256": "a502b1b0e1d4eecc1d4224b76d0a181f8f6c0a1ad6dd0763632e9d702056fdeb",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S07_02_C1203_F1664_v01.txt",
+      "prompt_sha256": "ccd59daec46d7fc5c65eebedb1ad752d76fa0f6652536a9449c02f7c2e60f2ee",
+      "reference_order": [
+        "Fes/F1664",
+        "S07/timing",
+        "Duo01-B",
+        "identity103/costumes",
+        "draft/S07-01-v01"
+      ],
+      "observation": "慈向左侧转，右掌上托、左麦后伸；远处瑠璃乃双肘平举，左脚提起。白紫暗场保留，慈侧脸更纯侧，掌指张开稍大，远处袖口较宽。"
+    },
+    {
+      "id": "S07-03",
+      "revision": "v01",
+      "c_frame": 1227,
+      "fes_frame": 1688,
+      "shot_frame": 51,
+      "image": "keyframes/S07_03_C1227_F1688_v01.png",
+      "sha256": "c7a477d05e873c0b965edecf07c0c3862c94d4e831e151e8393db93cbff4be0f",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S07_03_C1227_F1688_v01.txt",
+      "prompt_sha256": "7d1d19f57553b7cbffc5675479d9ccf2a4d7e4a04858df7a79feeacf420a47f0",
+      "reference_order": [
+        "Fes/F1688",
+        "S07/timing",
+        "draft/S07-01-v01",
+        "identity103/costumes",
+        "Duo01-B"
+      ],
+      "observation": "紫顶光切橙红地纹；右近慈背向、裙向右甩，远处瑠璃乃垂右手回望。两人手麦均被遮，瑠璃乃左手比源帧多藏入裙侧，慈双膝略更并拢。"
+    }
+  ]
+}

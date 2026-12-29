@@ -1,0 +1,105 @@
+{
+  "schema": "identity103.stills/v1",
+  "shot": "S09",
+  "title": "俯身、回转",
+  "scope": "C01",
+  "approval": "approved-still-only",
+  "fps": 30,
+  "c_range": [
+    1402,
+    1540
+  ],
+  "fes_range": [
+    1863,
+    2001
+  ],
+  "blocking": "侧面越过瑠璃乃到慈；双人俯身再转向观众。",
+  "keys": [
+    {
+      "id": "S09-01",
+      "revision": "v01",
+      "c_frame": 1402,
+      "fes_frame": 1863,
+      "shot_frame": 0,
+      "image": "keyframes/S09_01_C1402_F1863_v01.png",
+      "sha256": "8ad2e80550f54a57c4d2a12e74810847bbeca6adc3c2bcef7c21086fcd1eed55",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S09_01_C1402_F1863_v01.txt",
+      "prompt_sha256": "8e9116202cefdf0409d558a16b126e679efac748978030b7b8d8d483c89abad5",
+      "reference_order": [
+        "Fes/F1863",
+        "S09/timing",
+        "S08-02-v01",
+        "identity103/costumes"
+      ],
+      "observation": "切侧后近景，仅瑠璃乃背影，发饰遮眼，右臂屈腕抬袖，另一手麦在画外遮住。粉紫侧光，右袖垂端稍低、指尖较松，袖上可见一个粉坠。"
+    },
+    {
+      "id": "S09-02",
+      "revision": "v02",
+      "c_frame": 1439,
+      "fes_frame": 1900,
+      "shot_frame": 37,
+      "image": "keyframes/S09_02_C1439_F1900_v02.png",
+      "sha256": "f5111d02e3f2aec299dfec15cd5fa42986475f9dc1efedd88effca11b8771596",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S09_02_C1439_F1900_v02.txt",
+      "prompt_sha256": "81964bc38b5a6780e1ce1f3b6892d8c3013dae648ea8846dab3f81aab89e508d",
+      "reference_order": [
+        "Fes/F1900",
+        "S09/timing",
+        "draft/S09-02-v01"
+      ],
+      "observation": "二稿收近人比例，恢复大片橙色上裙及绳结，瑠璃乃右手贴颊和左手握麦保留。头顶留白从约4%增至9%（实录15%）；前人略偏右，右后慈落脚较实录低约6%画高。",
+      "continuity": "连看三张：瑠璃乃从近景转身，遮住后面的慈，再让开。"
+    },
+    {
+      "id": "S09-03",
+      "revision": "v03",
+      "c_frame": 1489,
+      "fes_frame": 1950,
+      "shot_frame": 87,
+      "image": "keyframes/S09_03_C1489_F1950_v03.png",
+      "sha256": "681da04c846d6641d4b67e9757236d05c6130939bddaf01b46028b20a76083df",
+      "size": [
+        1671,
+        941
+      ],
+      "prompt": "prompts/S09_03_C1489_F1950_v03.txt",
+      "prompt_sha256": "76912598780e767c3997a4b3138ef65444cdebed889f2c918407d14365407eb7",
+      "reference_order": [
+        "Fes/F1950",
+        "S09/timing",
+        "draft/S09-03-v02"
+      ],
+      "observation": "三稿回调纵向留白：慈髻顶约19%、瑠璃乃髻顶24%、裙底89%，保留右袖遮脸与身后叠位，麦柄几乎不见。前掌比原帧稍朝镜头，指尖约高2%画幅。"
+    },
+    {
+      "id": "S09-04",
+      "revision": "v02",
+      "c_frame": 1539,
+      "fes_frame": 2000,
+      "shot_frame": 137,
+      "image": "keyframes/S09_04_C1539_F2000_v02.png",
+      "sha256": "82ccf5d8bd596f21ada009aa473c02e514412352102a5ad1285f24d43d9abfba",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S09_04_C1539_F2000_v02.txt",
+      "prompt_sha256": "6716d076907983d4f361a95ca0debe77cfc0e60a589afa447148412bb0d7bf1b",
+      "reference_order": [
+        "Fes/F2000",
+        "S09/timing",
+        "draft/S09-04-v01"
+      ],
+      "observation": "二稿把瑠璃乃右腕收至黑麦柄旁，宽袖横翻上翘；交叉步、慈抬右脚和黄绿灯海保留。袖尖稍高，右指轻贴柄末，前靴完整入画。"
+    }
+  ]
+}

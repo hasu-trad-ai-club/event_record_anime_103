@@ -1,0 +1,105 @@
+{
+  "schema": "identity103.stills/v1",
+  "shot": "S10",
+  "title": "双人蓄力",
+  "scope": "C01",
+  "approval": "approved-still-only",
+  "fps": 30,
+  "c_range": [
+    1540,
+    1590
+  ],
+  "fes_range": [
+    2001,
+    2051
+  ],
+  "blocking": "正面急拉远；黄光转暗，红、绿、蓝灯依次扫过。",
+  "keys": [
+    {
+      "id": "S10-01",
+      "revision": "v01",
+      "c_frame": 1540,
+      "fes_frame": 2001,
+      "shot_frame": 0,
+      "image": "keyframes/S10_01_C1540_F2001_v01.png",
+      "sha256": "43e9003c7ecae9cc962ee800bc8910b239abcf035abe7ec5efcfa1e0dab3af82",
+      "size": [
+        1672,
+        940
+      ],
+      "prompt": "prompts/S10_01_C1540_F2001_v01.txt",
+      "prompt_sha256": "d0f6db778e8c4730a853089a0561163cab6819a449a57eec9637db1f5729dbf0",
+      "reference_order": [
+        "Fes/F2001",
+        "S10/timing",
+        "Duo01-B",
+        "identity103/costumes"
+      ],
+      "observation": "黄光拉远前，瑠璃乃画左开眼收掌贴麦、慈画右闭眼放臂右脚向后踢，中央留空；瑠璃乃右手指较张、袖口向下翻得多，慈下垂的麦露出较多。"
+    },
+    {
+      "id": "S10-02",
+      "revision": "v01",
+      "c_frame": 1553,
+      "fes_frame": 2014,
+      "shot_frame": 13,
+      "image": "keyframes/S10_02_C1553_F2014_v01.png",
+      "sha256": "d70a0d9c4617f82949f8d1fd0ed7a453db121bf58854e9e3c536403122577776",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S10_02_C1553_F2014_v01.txt",
+      "prompt_sha256": "ece85dd4ddbee39625346e641c78c6273822c6df9faef3a047a22d1936eea162",
+      "reference_order": [
+        "Fes/F2014",
+        "S10/timing",
+        "S10-01-v01",
+        "identity103/costumes"
+      ],
+      "observation": "急拉远至花坛与应援棒入画；瑠璃乃闭眼迈步，右掌抬至额侧，慈低头闭目、右掌高举左麦横在肩旁。红侧光照暗台，人物面光比实录少些黄绿，慈双脚落地感更强。"
+    },
+    {
+      "id": "S10-03",
+      "revision": "v02",
+      "c_frame": 1575,
+      "fes_frame": 2036,
+      "shot_frame": 35,
+      "image": "keyframes/S10_03_C1575_F2036_v02.png",
+      "sha256": "e5f181e81415ad395100eed89fb5cd962c81f57267c3de90a2e3046388366a7e",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S10_03_C1575_F2036_v02.txt",
+      "prompt_sha256": "ffdba965c258861e3911351d3b7f0607734d4bc3e42c593b21dff024de085dcc",
+      "reference_order": [
+        "Fes/F2036",
+        "draft/S10-03-v01",
+        "S10-02-v01"
+      ],
+      "observation": "绿光下重画两人约占画高30%，瑠璃乃闭眼握麦右脚轻迈、慈睁眼压身垂麦，已收小踢步和站距。相比实录瑠璃乃右袖、手腕位置稍低，慈上身略直。"
+    },
+    {
+      "id": "S10-04",
+      "revision": "v02",
+      "c_frame": 1589,
+      "fes_frame": 2050,
+      "shot_frame": 49,
+      "image": "keyframes/S10_04_C1589_F2050_v02.png",
+      "sha256": "6f2663f1ff7fb67d1845d1b112db36e53d26730fa87a9b2ef4707c5dcaf05de6",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S10_04_C1589_F2050_v02.txt",
+      "prompt_sha256": "9a6db8853db1f9712fa63b2fe4c3beddf7f81db9b4c2b8e9158c320f76da4087",
+      "reference_order": [
+        "Fes/F2050",
+        "draft/S10-04-v01",
+        "S10-03-v02"
+      ],
+      "observation": "重画蓝光下收步、回麦，已改为两人均画左侧靴稍高，瑠璃乃伸右拳，慈垂右手。瑠璃乃抬脚方向正确但向外伸得稍远，慈身体向画左倾略多。"
+    }
+  ]
+}

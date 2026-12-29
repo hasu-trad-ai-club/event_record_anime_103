@@ -1,0 +1,74 @@
+{
+  "schema": "identity103.stills/v1",
+  "shot": "Duo01",
+  "title": "双人试画",
+  "scope": "pilot-only",
+  "approval": "approved-for-pilot-stills",
+  "fps": 30,
+  "fes_range": [
+    3154,
+    3251
+  ],
+  "keys": [
+    {
+      "id": "A",
+      "fes_frame": 3164,
+      "image": "keyframes/ID103_A_3164.png",
+      "sha256": "71f80e272e7dc5ff51979c1d25df94957ec6260672c9ed0f98341fa71b07ecdb",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/ID103_A_3164.txt",
+      "prompt_sha256": "8f1fed069e7b931aa86136b9585cb3e25ed44fd1f2610ea1ed4b97b1068262a8",
+      "reference_order": [
+        "Fes/F3164",
+        "Duo01/timing",
+        "Duo01-B",
+        "identity103/T02_G",
+        "identity103/costumes"
+      ],
+      "action": "展臂"
+    },
+    {
+      "id": "B",
+      "fes_frame": 3180,
+      "image": "keyframes/ID103_B_3180.png",
+      "sha256": "21eb8408cbc5e68cc2e53810a791544851f10a9c22b2a2a5c8500dde5108813a",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/ID103_B_3180.txt",
+      "prompt_sha256": "b8c7850abe9f953f3f5faee3c48b0727a99f8adb3d4411aae205d28ef06158c2",
+      "reference_order": [
+        "Fes/F3180",
+        "Duo01/timing",
+        "identity103/faces",
+        "identity103/T02_G",
+        "identity103/costumes"
+      ],
+      "action": "眼旁敬礼"
+    },
+    {
+      "id": "C",
+      "fes_frame": 3233,
+      "image": "keyframes/ID103_C_3233.png",
+      "sha256": "4ccbe569de27893516438e1d37be5a54b64a2e5b728f857cf9bdd33cbf7ccc63",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/ID103_C_3233.txt",
+      "prompt_sha256": "26801bd746fb9d557a4d938ec88fa8c4ce5c70f22eaedd87fcf28443c2dd9b53",
+      "reference_order": [
+        "Fes/F3233",
+        "Duo01/timing",
+        "identity103/faces",
+        "Duo01-B",
+        "identity103/costumes"
+      ],
+      "action": "靠近 · 翻掌"
+    }
+  ]
+}

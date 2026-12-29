@@ -1,0 +1,129 @@
+{
+  "schema": "identity103.stills/v1",
+  "shot": "S06",
+  "title": "瑠璃乃抬袖",
+  "scope": "C01",
+  "approval": "approved-still-only",
+  "fps": 30,
+  "c_range": [
+    1051,
+    1176
+  ],
+  "fes_range": [
+    1512,
+    1637
+  ],
+  "blocking": "近景由俯转平，手从镜头前抬高；袖口从脸侧落下。",
+  "keys": [
+    {
+      "id": "S06-01",
+      "revision": "v02",
+      "c_frame": 1051,
+      "fes_frame": 1512,
+      "shot_frame": 0,
+      "image": "keyframes/S06_01_C1051_F1512_v02.png",
+      "sha256": "98f860067db0a0d70eb8aad8caf518254ecec1c0c84bbad404ca4d4b596e0454",
+      "size": [
+        1671,
+        941
+      ],
+      "prompt": "prompts/S06_01_C1051_F1512_v02.txt",
+      "prompt_sha256": "6d42d1dceebe45977a648f09a419db2569fbe11a481f803a08ec43bba5f1734e",
+      "reference_order": [
+        "Fes/F1512",
+        "draft/S06-01-v01",
+        "guide/guide_F1512",
+        "identity103/costumes"
+      ],
+      "observation": "瑠璃乃仰脸直视，右食指伸向左下，左手持麦。去掉了握麦袖口多出的一枚粉坠；前景手和麦比实录稍大，脸部冷青光较淡。",
+      "continuity": "切近景后手指朝镜头前伸，留意与上一张侧向指尖的衔接。"
+    },
+    {
+      "id": "S06-02",
+      "revision": "v01",
+      "c_frame": 1074,
+      "fes_frame": 1535,
+      "shot_frame": 23,
+      "image": "keyframes/S06_02_C1074_F1535_v01.png",
+      "sha256": "64a7c9d6c972bf29796708f5d6689a2f1e0e4a679799542b558228ead6e98db1",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S06_02_C1074_F1535_v01.txt",
+      "prompt_sha256": "a4ce5c4be9066c1764f05da39ba0d24c3ebc547c199d0ded267aa5b6ab48d702",
+      "reference_order": [
+        "Fes/F1535",
+        "S06/timing",
+        "draft/S06-01-v01",
+        "identity103/costumes"
+      ],
+      "observation": "瑠璃乃睁眼开口、右臂向画左上铺开，左手握麦斜向左下；镜距略近，右袖下缘较低、手指较张开，笑口更大。"
+    },
+    {
+      "id": "S06-03",
+      "revision": "v02",
+      "c_frame": 1110,
+      "fes_frame": 1571,
+      "shot_frame": 59,
+      "image": "keyframes/S06_03_C1110_F1571_v02.png",
+      "sha256": "8527e137fdb9a84a66e61a30238264fa4a57248d35cd5a6f93fc7c9d9eb943dd",
+      "size": [
+        1671,
+        941
+      ],
+      "prompt": "prompts/S06_03_C1110_F1571_v02.txt",
+      "prompt_sha256": "10b5299dbdc8f2262397b70bc4314db8a940c0654acc6dd1db74dd61f992e954",
+      "reference_order": [
+        "Fes/F1571",
+        "draft/S06-03-v01",
+        "guide/guide_F1571"
+      ],
+      "observation": "瑠璃乃闭眼轻唱、左手麦靠近下巴。右手翻掌，二稿分开了指尖。头部略大，右袖末端比实录低约一成画高，掌心稍靠左。"
+    },
+    {
+      "id": "S06-04",
+      "revision": "v02",
+      "c_frame": 1138,
+      "fes_frame": 1599,
+      "shot_frame": 87,
+      "image": "keyframes/S06_04_C1138_F1599_v02.png",
+      "sha256": "6cbb9e688289cdeffac6c0601670b56c940a8cd9915ef74d7dc4f8af5d2c2cd5",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S06_04_C1138_F1599_v02.txt",
+      "prompt_sha256": "68ec9875e2ace76d19294add091f61bf7083d272df45fa903db0c0affcdbaa39",
+      "reference_order": [
+        "Fes/F1599",
+        "S06/timing",
+        "draft/S06-03-v01",
+        "identity103/costumes"
+      ],
+      "observation": "重画恢复中线眼位与深色帷幕，瑠璃乃闭眼笑，右手在鬓侧屈指、袖口内衬和上翻粉方坠可见。指尖更贴近发饰，袖尖稍偏左下。"
+    },
+    {
+      "id": "S06-05",
+      "revision": "v01",
+      "c_frame": 1175,
+      "fes_frame": 1636,
+      "shot_frame": 124,
+      "image": "keyframes/S06_05_C1175_F1636_v01.png",
+      "sha256": "fc4c0d523dbd9af63ea8fee6445e6094629488b00b630c47bccd4313ceff16f4",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S06_05_C1175_F1636_v01.txt",
+      "prompt_sha256": "21b5d3c0dec4832681e4a1b7ca50f308c2d07e82b909170099e07c519395c048",
+      "reference_order": [
+        "Fes/F1636",
+        "S06/timing",
+        "S06-04-v02",
+        "identity103/costumes"
+      ],
+      "observation": "平视闭眼轻唱，右掌向画左展开，左手持麦，地面花纹已灭；右袖底边比原帧低约一成画高，嘴形略大，青色脚灯与暖肤色分明。"
+    }
+  ]
+}

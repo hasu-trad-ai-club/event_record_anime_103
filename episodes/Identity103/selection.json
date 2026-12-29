@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "project": "Identity103",
+  "reviewer": "项目负责人",
+  "allowed_use": "仅限本项目团队内部作画与校对，不含公开分发或训练许可。",
+  "motion_approved": false,
+  "source": {
+    "id": "103.09-FesLIVE/RD2C_UVLjQM",
+    "sha256": "f6f7b7cd5b1cf6a7a79353a671101083d40e8cacbc7c2cb8ebc0fd8ddcf04797",
+    "storage": "local-only",
+    "fps": 30,
+    "frame_base": 0,
+    "range": "[in,out)"
+  },
+  "generation": {
+    "requested_size": "1792x1008",
+    "requested_model": "gpt-image-2",
+    "reported_model": "gpt-image-2-codex"
+  },
+  "C01": {
+    "reviewed_on": "2026-12-29",
+    "release": "036ac6cccd4b3c1f",
+    "review_sha256": "9a822b117abcd1d73619be6314880a591cc4e85427046123e70176d0ebba9a49",
+    "selection": {
+      "评审意见": "通过"
+    },
+    "approved_count": 52,
+    "excluded": {
+      "重做": 37,
+      "空白": 29
+    },
+    "c_range": [
+      0,
+      1590
+    ],
+    "shots": [
+      {
+        "shot": "S01",
+        "count": 3,
+        "record": "shots/S01/shot.json"
+      },
+      {
+        "shot": "S02",
+        "count": 4,
+        "record": "shots/S02/shot.json"
+      },
+      {
+        "shot": "S03",
+        "count": 15,
+        "record": "shots/S03/shot.json"
+      },
+      {
+        "shot": "S04",
+        "count": 5,
+        "record": "shots/S04/shot.json"
+      },
+      {
+        "shot": "S05",
+        "count": 5,
+        "record": "shots/S05/shot.json"
+      },
+      {
+        "shot": "S06",
+        "count": 5,
+        "record": "shots/S06/shot.json"
+      },
+      {
+        "shot": "S07",
+        "count": 3,
+        "record": "shots/S07/shot.json"
+      },
+      {
+        "shot": "S08",
+        "count": 4,
+        "record": "shots/S08/shot.json"
+      },
+      {
+        "shot": "S09",
+        "count": 4,
+        "record": "shots/S09/shot.json"
+      },
+      {
+        "shot": "S10",
+        "count": 4,
+        "record": "shots/S10/shot.json"
+      }
+    ]
+  },
+  "Duo01": {
+    "reviewed_on": "2026-12-28",
+    "scope": "pilot-stills-only",
+    "count": 3,
+    "record": "shots/Duo01/shot.json"
+  }
+}

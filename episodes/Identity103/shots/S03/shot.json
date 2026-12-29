@@ -1,0 +1,358 @@
+{
+  "schema": "identity103.stills/v1",
+  "shot": "S03",
+  "title": "双人环绕长镜",
+  "scope": "C01",
+  "approval": "approved-still-only",
+  "fps": 30,
+  "c_range": [
+    118,
+    671
+  ],
+  "fes_range": [
+    579,
+    1132
+  ],
+  "blocking": "先环瑠璃乃，再绕慈，慈收麦起唱。按 714、915 分作画段，画面不断镜；转背和袖口遮眼跟原片。",
+  "keys": [
+    {
+      "id": "S03-01",
+      "revision": "v01",
+      "c_frame": 118,
+      "fes_frame": 579,
+      "shot_frame": 0,
+      "image": "keyframes/S03_01_C0118_F0579_v01.png",
+      "sha256": "4f72a1ad3fac1b00f010db5dcffce49373fea4bb5347d26fc112fbc61f49ff00",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S03_01_C0118_F0579_v01.txt",
+      "prompt_sha256": "069f42517139c71b718353981ef04212f1400346647342a74cd90f0fd906a309",
+      "reference_order": [
+        "Fes/F0579",
+        "S03/timing",
+        "Duo01-B",
+        "identity103/T02_G",
+        "identity103/costumes"
+      ],
+      "observation": "慈居左闭眼、右掌举至额侧，左手斜持麦于胸前；瑠璃乃居右睁眼，左麦举过头、右掌贴胸。中间单管风琴、暖金脚灯；两人笑意较实录稍浓，慈左袖褶稍收。"
+    },
+    {
+      "id": "S03-02",
+      "revision": "v01",
+      "c_frame": 160,
+      "fes_frame": 621,
+      "shot_frame": 42,
+      "image": "keyframes/S03_02_C0160_F0621_v01.png",
+      "sha256": "e766d5691916b4d04a46a07db64646599baabfd6a74120abe052d98a9afd1269",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S03_02_C0160_F0621_v01.txt",
+      "prompt_sha256": "a248606e21ae1dfd0f609057b6bd85787859debb342cf17da98c43c3aee1f510",
+      "reference_order": [
+        "Fes/F0621",
+        "S03/timing",
+        "S03-01-v01",
+        "Duo01-B",
+        "identity103/costumes"
+      ],
+      "observation": "瑠璃乃向画右正侧面，右手横于胸口，左手麦近唇；左下白光、右侧暖金束，无管风琴。麦身比实录露出更长，近侧袖下垂更低、粉坠落在袖上。",
+      "motion_caution": "C160 同帧人物与背景存在偏移；静态图通过，作为运动锚点前另核眼位、金柱和相邻帧。"
+    },
+    {
+      "id": "S03-03",
+      "revision": "v01",
+      "c_frame": 197,
+      "fes_frame": 658,
+      "shot_frame": 79,
+      "image": "keyframes/S03_03_C0197_F0658_v01.png",
+      "sha256": "1d218558afdf2f232bae785327f5ee7b945edd25d03bf062bc0cc412d14d1f7e",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S03_03_C0197_F0658_v01.txt",
+      "prompt_sha256": "3c66a73641c567f943faad9c983e50653c140213ca7064a03fa0ad07739eaa6e",
+      "reference_order": [
+        "Fes/F0658",
+        "S03/timing",
+        "S03-02-v01",
+        "identity103/costumes"
+      ],
+      "observation": "瑠璃乃正背朝应援席，左手麦端正对镜头、右掌向外翻开，背结与发髻居中。交叉金光下应援棒较实录分明，右袖多露一小段；无正脸及管风琴。"
+    },
+    {
+      "id": "S03-04",
+      "revision": "v02",
+      "c_frame": 253,
+      "fes_frame": 714,
+      "shot_frame": 135,
+      "image": "keyframes/S03_04_C0253_F0714_v02.png",
+      "sha256": "38127ae0f6445dc6f884f2e8d9e46e09a31288e619769dc21b7bc21694f69124",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S03_04_C0253_F0714_v02.txt",
+      "prompt_sha256": "13cdee03c6aef521e31ceaab3b0d907554017f603d43855cef949f1664a33c34",
+      "reference_order": [
+        "Fes/F0714",
+        "draft/S03-04-v01",
+        "identity103/costumes"
+      ],
+      "observation": "瑠璃乃退远，左袖弧顶留白、麦藏发后，右手仍过锁骨，橙裙两层与粉坠已露；左后慈遮眉屈膝、右侧单管风琴不变。较实录举袖上方留白略多，裙摆下缘刚到画底。",
+      "continuity": "近景与后方的身高差，尤其右侧举袖的上边界。"
+    },
+    {
+      "id": "S03-05",
+      "revision": "v02",
+      "c_frame": 289,
+      "fes_frame": 750,
+      "shot_frame": 171,
+      "image": "keyframes/S03_05_C0289_F0750_v02.png",
+      "sha256": "96ef372dc22cf3ee8748f444f04cd37d5e7038daa4870a0c67ccf306a85416ec",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S03_05_C0289_F0750_v02.txt",
+      "prompt_sha256": "52ea49e0e51ca1995c7fe341f7f935f24cb2dad390564ba8d6257dd06753e74b",
+      "reference_order": [
+        "Fes/F0750",
+        "draft/S03-05-v01",
+        "identity103/costumes"
+      ],
+      "observation": "慈退远回到中线左侧，头顶约留两成，裙上黄条入画。视线向左上、左掌横托麦头向画右，右手垂指近绿结；暖光、琴管只露画右一角。横麦较实录仍偏外少许，裙上黄条略低。"
+    },
+    {
+      "id": "S03-06",
+      "revision": "v01",
+      "c_frame": 349,
+      "fes_frame": 810,
+      "shot_frame": 231,
+      "image": "keyframes/S03_06_C0349_F0810_v01.png",
+      "sha256": "21e21d9d8053b17d65ff14c40a908416b4b7439478dc206706a640629f5673a7",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S03_06_C0349_F0810_v01.txt",
+      "prompt_sha256": "8decba2db166faedc04801633b0f9596a63ff42e94971f10c59d647e4b0a35b2",
+      "reference_order": [
+        "Fes/F0810",
+        "S03/timing",
+        "draft/S03-05-v01",
+        "S03-03-v01",
+        "identity103/costumes"
+      ],
+      "observation": "慈居中略望画右，两肘外分、右掌上翻微蜷指，左手麦沿纵深只见黑色网头。身后应援席与三束金光，无管风琴；较实录两袖垂得齐、银白方坠更显。"
+    },
+    {
+      "id": "S03-07",
+      "revision": "v01",
+      "c_frame": 398,
+      "fes_frame": 859,
+      "shot_frame": 280,
+      "image": "keyframes/S03_07_C0398_F0859_v01.png",
+      "sha256": "4ec94e2523ec28d8104d01891685f150337a1f50fcc1120705c9107533e72f62",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S03_07_C0398_F0859_v01.txt",
+      "prompt_sha256": "a4e0b4011857a2dd8cd1f2dbc215b4afbb720689e3613f1cc46101fd3542d170",
+      "reference_order": [
+        "Fes/F0859",
+        "S03/timing",
+        "draft/S03-04-v01",
+        "S03-03-v01",
+        "identity103/costumes"
+      ],
+      "observation": "绕至慈右后，慈背结朝镜头，瑠璃乃被挡至只露金发侧脸与肩袖；画右是应援棒，左侧花幕，无管风琴。慈前臂收得更内，手被袖遮去更多、麦仅露黑端。"
+    },
+    {
+      "id": "S03-08",
+      "revision": "v01",
+      "c_frame": 439,
+      "fes_frame": 900,
+      "shot_frame": 321,
+      "image": "keyframes/S03_08_C0439_F0900_v01.png",
+      "sha256": "a3af71032e32ea20462ddde468a70fe774cfd15727304b7a347d484c0b1cfdff",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S03_08_C0439_F0900_v01.txt",
+      "prompt_sha256": "d39ba345ca8da70491c79aa8c547866459e3fa3c5ee92777c14ea3732bd48db7",
+      "reference_order": [
+        "Fes/F0900",
+        "S03/timing",
+        "identity103/T02_G",
+        "draft/S03-05-v01",
+        "identity103/costumes"
+      ],
+      "observation": "回到略俯正面，慈头倾画左、看镜头，右手向左下翻掌留一指伸出，左手高举麦；管风琴正中，脚灯仍暖黄。右掌较实录更平，左袖内缘露得稍多。"
+    },
+    {
+      "id": "S03-09",
+      "revision": "v01",
+      "c_frame": 454,
+      "fes_frame": 915,
+      "shot_frame": 336,
+      "image": "keyframes/S03_09_C0454_F0915_v01.png",
+      "sha256": "a4d54cf77f7a84322cf6da7e8fbcb87b6f0cc23708216166753d54869e05f894",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S03_09_C0454_F0915_v01.txt",
+      "prompt_sha256": "c5d205ea0bab31cccef5e36806bc63958ecb10f6af49c5480876f5c0637082f2",
+      "reference_order": [
+        "Fes/F0915",
+        "S03/timing",
+        "S03-08-v01",
+        "identity103/T02_G",
+        "identity103/costumes"
+      ],
+      "observation": "机位推近，慈仍偏头看镜头，画左手指收拢、画右麦离嘴向外打开，管风琴右移，白束与粉竖灯亮。袖绳银白方坠较实录多露，麦头稍高。"
+    },
+    {
+      "id": "S03-10",
+      "revision": "v02",
+      "c_frame": 484,
+      "fes_frame": 945,
+      "shot_frame": 366,
+      "image": "keyframes/S03_10_C0484_F0945_v02.png",
+      "sha256": "7f1054f49a7c2680edebb6fb18abc121a59aa333ecde874ba672ec9277f551a8",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S03_10_C0484_F0945_v02.txt",
+      "prompt_sha256": "0f851d6f374a60b480af7a688914eb1511b146be9f9f9e80377d0dad163212b2",
+      "reference_order": [
+        "Fes/F0945",
+        "draft/S03-10-v01",
+        "guide/F0945_v01_loc"
+      ],
+      "observation": "已去掉右袖重复垂绳与方坠，保留朝腕侧的一对银白坠。慈右掌五指向画左上展开，左麦收至下巴，睁眼微笑；粉光、右后琴柜未换位。右袖底仍出画，琴管较实录略多露。"
+    },
+    {
+      "id": "S03-11",
+      "revision": "v02",
+      "c_frame": 502,
+      "fes_frame": 963,
+      "shot_frame": 384,
+      "image": "keyframes/S03_11_C0502_F0963_v02.png",
+      "sha256": "16350ded2cb9baba4db841380776555c73db66ad6f6f1cfc5204e86886c82659",
+      "size": [
+        1671,
+        941
+      ],
+      "prompt": "prompts/S03_11_C0502_F0963_v02.txt",
+      "prompt_sha256": "e853fdabafdbffea997c73ed8016918735d795cbc5c02e8405ce28c649afe6fa",
+      "reference_order": [
+        "Fes/F0963",
+        "draft/S03-11-v01",
+        "guide/F0963_v01_loc"
+      ],
+      "observation": "右袖已去掉重复下垂的两根绳和坠，仅留随抬袖向上翻起的一对银白方坠。右手掠额、袖缘贴画左眼外角，双眼可见，左手麦在下巴；青粉地花与右后琴柜延续。景别仍较实录稍近，袖缘外展较长。",
+      "continuity": "这拍袖口掠过眼角，接下来慈闭眼、撤手。"
+    },
+    {
+      "id": "S03-12",
+      "revision": "v01",
+      "c_frame": 526,
+      "fes_frame": 987,
+      "shot_frame": 408,
+      "image": "keyframes/S03_12_C0526_F0987_v01.png",
+      "sha256": "c24554902e769af0eddba21fbaaca38cb95710595f1d2a497132aa78428afd02",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S03_12_C0526_F0987_v01.txt",
+      "prompt_sha256": "5df86539822e8cb42006f487cf783da2e82574a984c75148fad4b9173fbe8c0d",
+      "reference_order": [
+        "Fes/F0987",
+        "S03/timing",
+        "draft/S03-11-v01",
+        "identity103/T02_G",
+        "identity103/costumes"
+      ],
+      "observation": "慈闭眼俯首微张嘴，左麦近唇，右手撤出眉前转掌心朝上、指尖向画左，袖落下。青粉投影与右后琴柜延续；较实录笑口稍开、袖口偏低、裙摆少露。"
+    },
+    {
+      "id": "S03-13",
+      "revision": "v01",
+      "c_frame": 553,
+      "fes_frame": 1014,
+      "shot_frame": 435,
+      "image": "keyframes/S03_13_C0553_F1014_v01.png",
+      "sha256": "14b43e2f8b603bc4bd918d93a234a0a45597fda177f39629409cbf5e82f61417",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S03_13_C0553_F1014_v01.txt",
+      "prompt_sha256": "d3e654d7703638d4419d2768eb1ef533710c8743b428655014040bf1af7e38e1",
+      "reference_order": [
+        "Fes/F1014",
+        "S03/timing",
+        "S03-07-v01",
+        "S03-12-v01",
+        "identity103/costumes"
+      ],
+      "observation": "慈向画右转到侧背，不露脸，麦仍在唇边，右手腕回落搭在身前，背结与银绳外露。青色发缘和青粉地花，琴柜右后。人物较实录稍近、右袖下落，裙下层出画。"
+    },
+    {
+      "id": "S03-14",
+      "revision": "v01",
+      "c_frame": 607,
+      "fes_frame": 1068,
+      "shot_frame": 489,
+      "image": "keyframes/S03_14_C0607_F1068_v01.png",
+      "sha256": "abbcb24c7f73b26b7abb70076c4c69b8f499f2890ce949d353f4a4156d3553c6",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S03_14_C0607_F1068_v01.txt",
+      "prompt_sha256": "af6df57b2a0222dec32bcbf517d697d1accdbfc1214a6343f5e2746e801b67bc",
+      "reference_order": [
+        "Fes/F1068",
+        "S03/timing",
+        "S03-12-v01",
+        "identity103/T02_G",
+        "identity103/costumes"
+      ],
+      "observation": "慈退到画左三分之一，前后步回正，睁眼微张口，右掌竖在脸旁，左手竖麦，画右留出青白地花及后方琴柜。头比实录稍高，视线更正，后脚仅露靴口。"
+    },
+    {
+      "id": "S03-15",
+      "revision": "v01",
+      "c_frame": 670,
+      "fes_frame": 1131,
+      "shot_frame": 552,
+      "image": "keyframes/S03_15_C0670_F1131_v01.png",
+      "sha256": "508cd0d10b61e8b32d101a381f623c1bd1c514d2b4429abe9426c7851333d975",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S03_15_C0670_F1131_v01.txt",
+      "prompt_sha256": "f9dcc3af1094ef5d61ecd32699986531649bcf21573fe69f988eb5836f602b68",
+      "reference_order": [
+        "Fes/F1131",
+        "S03/timing",
+        "S03-14-v01",
+        "S03-12-v01",
+        "identity103/costumes"
+      ],
+      "observation": "慈居中全身，闭眼笑唱、右掌平托向画左，右脚向外点地。青粉地花下瑠璃乃只从最右缘露出裙角、麦尾及鞋尖。慈开口比实录稍大、右腿伸得更直，脚下留白稍少。"
+    }
+  ]
+}

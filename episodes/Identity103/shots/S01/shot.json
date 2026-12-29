@@ -1,0 +1,85 @@
+{
+  "schema": "identity103.stills/v1",
+  "shot": "S01",
+  "title": "蓝幕下相望",
+  "scope": "C01",
+  "approval": "approved-still-only",
+  "fps": 30,
+  "c_range": [
+    0,
+    38
+  ],
+  "fes_range": [
+    461,
+    499
+  ],
+  "blocking": "蓝光中两人互指，灯条先亮；保留第一声前的准备。",
+  "keys": [
+    {
+      "id": "S01-01",
+      "revision": "v01",
+      "c_frame": 21,
+      "fes_frame": 482,
+      "shot_frame": 21,
+      "image": "keyframes/S01_01_C0021_F0482_v01.png",
+      "sha256": "84797e593f8648aa595bdf8364a539afc34735491610d2a250f8160997711b0b",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S01_01_C0021_F0482_v01.txt",
+      "prompt_sha256": "eded6746d0c5e66608a289c796efaec96f0b67bbf177c5999c4ce1e9b3b28253",
+      "reference_order": [
+        "Fes/F0482",
+        "S01/timing",
+        "S01-02-v01",
+        "identity103/costumes"
+      ],
+      "observation": "双人相向屈膝停住，慈指尖叠到竖灯，瑠璃乃平递麦，管风琴脚灯尚暗；手指略齐，袖口下垂略深，深蓝轮廓比实录利落。"
+    },
+    {
+      "id": "S01-02",
+      "revision": "v01",
+      "c_frame": 33,
+      "fes_frame": 494,
+      "shot_frame": 33,
+      "image": "keyframes/S01_02_C0033_F0494_v01.png",
+      "sha256": "10602fb687a7af3ccc2276b09bf4425b42ce5045c673e9f40c373af380658f3c",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S01_02_C0033_F0494_v01.txt",
+      "prompt_sha256": "369670cdca42a4bfed32f825f9321b76af5bbf276d90c1e7d7b37ac46ec8cba4",
+      "reference_order": [
+        "Fes/F0494",
+        "S01/timing",
+        "Duo01-B",
+        "identity103/costumes"
+      ],
+      "observation": "深蓝暗台，左慈右掌平伸、右瑠璃乃左手平举麦，屈膝相望，靴底切边；慈指缝略展，眼部比实录稍清晰，竖灯边缘较实。"
+    },
+    {
+      "id": "S01-03",
+      "revision": "v01",
+      "c_frame": 37,
+      "fes_frame": 498,
+      "shot_frame": 37,
+      "image": "keyframes/S01_03_C0037_F0498_v01.png",
+      "sha256": "badd51618882e821914c8b4bb06b5457b40f7df989f8157015167035a2fdce89",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S01_03_C0037_F0498_v01.txt",
+      "prompt_sha256": "c383117278d60faa015df35171db1ad064d8853c94c04fbdf73b39e79a4ef6bb",
+      "reference_order": [
+        "Fes/F0498",
+        "S01/timing",
+        "S01-02-v01",
+        "identity103/costumes"
+      ],
+      "observation": "慈指尖离开竖灯，瑠璃乃侧身平举麦，维持屈膝相望；两粒青灯起星芒，麦柄较实录略直，手臂轮廓光更集中。"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "schema": "identity103.stills/v1",
+  "shot": "S08",
+  "title": "慈走到前景",
+  "scope": "C01",
+  "approval": "approved-still-only",
+  "fps": 30,
+  "c_range": [
+    1228,
+    1402
+  ],
+  "fes_range": [
+    1689,
+    1863
+  ],
+  "blocking": "回正面，瑠璃乃转背，慈横向指向观众；暖光切紫。",
+  "keys": [
+    {
+      "id": "S08-01",
+      "revision": "v01",
+      "c_frame": 1228,
+      "fes_frame": 1689,
+      "shot_frame": 0,
+      "image": "keyframes/S08_01_C1228_F1689_v01.png",
+      "sha256": "4aaaca129b96f6901403ce98ee740a1edc58a5b2631744a0700bb8830f530028",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S08_01_C1228_F1689_v01.txt",
+      "prompt_sha256": "c314a072f754ff812cee5c05ec07cbfd5f982a4acd39b3b98c3c18bf4d574e24",
+      "reference_order": [
+        "Fes/F1689",
+        "S08/timing",
+        "S08-02-v01",
+        "identity103/costumes"
+      ],
+      "observation": "切正面远景，慈闭眼收右手贴胸，瑠璃乃转背低横持麦、左靴离地；保留右侧斜白光。瑠璃乃右指完全隐在袖后，左靴底更外翻。"
+    },
+    {
+      "id": "S08-02",
+      "revision": "v01",
+      "c_frame": 1290,
+      "fes_frame": 1751,
+      "shot_frame": 62,
+      "image": "keyframes/S08_02_C1290_F1751_v01.png",
+      "sha256": "a553cbda46a805e212748e133a8ae2515f9becaadb8e58d1f0791811a74a2508",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S08_02_C1290_F1751_v01.txt",
+      "prompt_sha256": "c994611e640625b2377c5fccc266c7b82e1fb2686292b2fcfd77c17232d50134",
+      "reference_order": [
+        "Fes/F1751",
+        "S08/timing",
+        "Duo01-B",
+        "identity103/costumes",
+        "identity103/T02_G"
+      ],
+      "observation": "暖灯叠紫地纹，慈左前闭眼唱、右掌向上，瑠璃乃右后背向、垂麦举掌提左脚；慈口形较开，右掌更向画左伸，前花对靴遮挡稍少。"
+    },
+    {
+      "id": "S08-03",
+      "revision": "v01",
+      "c_frame": 1351,
+      "fes_frame": 1812,
+      "shot_frame": 123,
+      "image": "keyframes/S08_03_C1351_F1812_v01.png",
+      "sha256": "15de8c58601d9fad1a0669f2c83521a027586203c96ac78cda8ab9abaab33bf3",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S08_03_C1351_F1812_v01.txt",
+      "prompt_sha256": "847db10f6fbeb373d8ae1a45449654d6efda6daf7a72804f11b61c7bbd485bd4",
+      "reference_order": [
+        "Fes/F1812",
+        "S08/timing",
+        "S08-02-v01",
+        "identity103/costumes",
+        "Duo01-B"
+      ],
+      "observation": "粉紫地纹下慈正面横展右臂，袖子挡住后方瑠璃乃颈肩，裙靴重叠保留。右指比实录向左多伸少许，有两指叠线，慈眼神偏正，幕帘偏暖。"
+    },
+    {
+      "id": "S08-04",
+      "revision": "v02",
+      "c_frame": 1401,
+      "fes_frame": 1862,
+      "shot_frame": 173,
+      "image": "keyframes/S08_04_C1401_F1862_v02.png",
+      "sha256": "89b5d23c75215669a934dcc37dd465307e4d2be1df2a694160b59ae851f48eea",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S08_04_C1401_F1862_v02.txt",
+      "prompt_sha256": "c998acdaed4bb311de7e9560bd57267b8479d66043827900d15f84eba54bba93",
+      "reference_order": [
+        "Fes/F1862",
+        "S08/timing",
+        "S08-03-v01",
+        "identity103/costumes"
+      ],
+      "observation": "二稿恢复膝下取景和前后间距；慈右指贴额角蓝结，紫白光下瑠璃乃右臂横胸。瑠璃乃手腕更下垂、双脚并紧，慈左麦略低。"
+    }
+  ]
+}

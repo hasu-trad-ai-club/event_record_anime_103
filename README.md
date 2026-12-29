@@ -4,6 +4,8 @@
 
 ## 先看一镜
 
+[103 期《アイデンティティ》· C01 通过原画与提示词](<episodes/Identity103/README.md>)：S01–S10 共 52 张，另列双人试画 A/B/C。仅确认静态作画，动画需另审。人设和模板使用[本曲依赖锁](<episodes/Identity103/dependencies.lock.json>)，不沿用 E00 版本。
+
 [E00 巴士 T01](<episodes/E00/shots/T01/README.md>) 是内部试验记录，不是正式集数或画风定稿。两行分镜实际是一次连续拉远。仓内保留 [分镜摘录](<episodes/E00/storyboard/shots.csv>)、[镜头卡](<episodes/E00/shots/T01/shot.json>) 和实际执行过的 [ComfyUI API 图](<episodes/E00/shots/T01/workflow.api.json>)。**不附音视频、原始参考图、未审原画和模型**，不具备开箱即渲染的输入条件。
 
 将三个仓库并排克隆，安装 Git LFS 和 Python 3.10+。在本仓根目录运行：

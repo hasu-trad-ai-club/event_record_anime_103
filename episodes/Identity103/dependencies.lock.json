@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "organization": "hasu-trad-ai-club",
+  "repositories": {
+    "hasu_pipeline": "b69d3dae7dccff6aeff274b804c79e69112c378a",
+    "hasu_art_library": "68163876c6ca41231e4b4d8588e70a18114f8661"
+  }
+}

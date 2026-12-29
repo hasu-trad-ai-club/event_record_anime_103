@@ -1,0 +1,130 @@
+{
+  "schema": "identity103.stills/v1",
+  "shot": "S05",
+  "title": "前后换位",
+  "scope": "C01",
+  "approval": "approved-still-only",
+  "fps": 30,
+  "c_range": [
+    834,
+    1051
+  ],
+  "fes_range": [
+    1295,
+    1512
+  ],
+  "blocking": "瑠璃乃到前景、慈退后，留出两人错身时的纵深。",
+  "keys": [
+    {
+      "id": "S05-01",
+      "revision": "v01",
+      "c_frame": 834,
+      "fes_frame": 1295,
+      "shot_frame": 0,
+      "image": "keyframes/S05_01_C0834_F1295_v01.png",
+      "sha256": "3f5d6841c83c5989c213a9bd89eab3a930e494d8c85be725cbda56a60f8446f3",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S05_01_C0834_F1295_v01.txt",
+      "prompt_sha256": "1067764019b9fb54d90e9e915025e367900119c102073be2ec1935b24c0ae1fd",
+      "reference_order": [
+        "Fes/F1295",
+        "S05/timing",
+        "S04-05-v01",
+        "identity103/costumes"
+      ],
+      "observation": "切斜机位，瑠璃乃右前闭眼托掌、双鞋出画，慈在左后闭眼举掌、并脚全身；瑠璃乃掌心摊得较平，慈的发饰少遮脸。"
+    },
+    {
+      "id": "S05-02",
+      "revision": "v01",
+      "c_frame": 879,
+      "fes_frame": 1340,
+      "shot_frame": 45,
+      "image": "keyframes/S05_02_C0879_F1340_v01.png",
+      "sha256": "8319879e91285050f4760746c88b95973a18ab8fb5e3bc53c245fa1a8c31a380",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S05_02_C0879_F1340_v01.txt",
+      "prompt_sha256": "0ec8f449f1272783302d61cef5964e58d1f9c6409b7d2064855ab0e818c3ecad",
+      "reference_order": [
+        "Fes/F1340",
+        "S05/timing",
+        "S05-01-v01",
+        "identity103/costumes"
+      ],
+      "observation": "换青紫光，慈背身交步，瑠璃乃在右前屈膝、竖右手食指开口唱；指尖略高，前景人物偏大，实录下沿露出的鞋口未入画。"
+    },
+    {
+      "id": "S05-03",
+      "revision": "v02",
+      "c_frame": 949,
+      "fes_frame": 1410,
+      "shot_frame": 115,
+      "image": "keyframes/S05_03_C0949_F1410_v02.png",
+      "sha256": "c575dc4e566051bd94884dd3c8482f29c64a74593c26ae2d31321c32a2609116",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S05_03_C0949_F1410_v02.txt",
+      "prompt_sha256": "3dc777c7763b6a19cf34168aa8e2c4597048711bcd947870c81765675dd74a4d",
+      "reference_order": [
+        "Fes/F1410",
+        "S05/timing",
+        "S05-02-v01",
+        "identity103/costumes"
+      ],
+      "observation": "重画将瑠璃乃收回画面中央，右袖挡慈肩，慈背身露一腿、麦被遮。瑠璃乃右手较松、翘指更明显，笑口略大，头顶留白略少。",
+      "continuity": "瑠璃乃经过画面中央，慈的手麦随遮挡消失。"
+    },
+    {
+      "id": "S05-04",
+      "revision": "v02",
+      "c_frame": 1007,
+      "fes_frame": 1468,
+      "shot_frame": 173,
+      "image": "keyframes/S05_04_C1007_F1468_v02.png",
+      "sha256": "017f070a7ffedb68db5f53fd97bf3a28ca2090c790c6ed164587fa65cfdb04d2",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S05_04_C1007_F1468_v02.txt",
+      "prompt_sha256": "808435173a19b65645987258dae8a3d46fa5f93572006937f6a2a13362495c7e",
+      "reference_order": [
+        "Fes/F1468",
+        "S05/timing",
+        "S05-03-v02",
+        "identity103/costumes"
+      ],
+      "observation": "重画收窄站距、举高手形改为拇指小指张开、中间三指蜷起；瑠璃乃正面持麦微笑，慈背身跨步。指尖比实录更张开，暖肤色较明显。"
+    },
+    {
+      "id": "S05-05",
+      "revision": "v01",
+      "c_frame": 1050,
+      "fes_frame": 1511,
+      "shot_frame": 216,
+      "image": "keyframes/S05_05_C1050_F1511_v01.png",
+      "sha256": "9944411c3693b58c1bada3fdd364a46a1694d85e420d4cf188b9bd7cd70ed8c4",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S05_05_C1050_F1511_v01.txt",
+      "prompt_sha256": "09ad116471e48e03d87cf932c431a7dfb50200513de7735c3ec9dc628a4011a3",
+      "reference_order": [
+        "Fes/F1511",
+        "S05/timing",
+        "S05-04-v02",
+        "identity103/costumes"
+      ],
+      "observation": "慈在左后侧背跨步，瑠璃乃右前歪头，右食指水平向左、拇指上翘。前景比实录略大，切在小腿而非鞋口，右袖仅露一枚粉方坠。"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "schema": "identity103.stills/v1",
+  "shot": "S02",
+  "title": "双人亮相",
+  "scope": "C01",
+  "approval": "approved-still-only",
+  "fps": 30,
+  "c_range": [
+    38,
+    118
+  ],
+  "fes_range": [
+    499,
+    579
+  ],
+  "blocking": "正面全身推近，蓝、粉、金三次换光；两边手势对称。",
+  "keys": [
+    {
+      "id": "S02-01",
+      "revision": "v02",
+      "c_frame": 38,
+      "fes_frame": 499,
+      "shot_frame": 0,
+      "image": "keyframes/S02_01_C0038_F0499_v02.png",
+      "sha256": "739efd20a9bbc3ce408029971c17fb3f006aa14688f5d782c346a5ac61a9eeb4",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S02_01_C0038_F0499_v02.txt",
+      "prompt_sha256": "ed7d7361cce02e300ad1c292ea7ef5541f641cb10e302834c6af14fdc7f79e83",
+      "reference_order": [
+        "Fes/F0499",
+        "S01-03-v01",
+        "identity103/costumes"
+      ],
+      "observation": "按实录重画切远，慈发髻贴竖灯下缘，靴底在画高76%，两人屈膝相对，左掌高于右麦，前景暗蓝花带；脚灯画成对称四点，肤色与裙面较实录略暖。"
+    },
+    {
+      "id": "S02-02",
+      "revision": "v03",
+      "c_frame": 65,
+      "fes_frame": 526,
+      "shot_frame": 27,
+      "image": "keyframes/S02_02_C0065_F0526_v03.png",
+      "sha256": "8b2a2ee42ee5a56a354b92ef137472f63ae13bf3d008b2d7a404d889c0b1524f",
+      "size": [
+        1671,
+        941
+      ],
+      "prompt": "prompts/S02_02_C0065_F0526_v03.txt",
+      "prompt_sha256": "ced1d3217b96d759e086f71987c6e78f2e400501931f9d05ee0f4c052ea91efb",
+      "reference_order": [
+        "Fes/F0526",
+        "draft/S02-02-v02",
+        "guide/F0526_silver_targets"
+      ],
+      "observation": "修正左慈裙摆两枚方坠为冷银白，右瑠璃乃仍为粉色。相向伸臂、慈右掌微展而瑠璃乃左手举麦，均开眼屈膝。青色面光与暗粉背景保留，脚灯比实录更对称、衣面略亮。"
+    },
+    {
+      "id": "S02-03",
+      "revision": "v02",
+      "c_frame": 85,
+      "fes_frame": 546,
+      "shot_frame": 47,
+      "image": "keyframes/S02_03_C0085_F0546_v02.png",
+      "sha256": "0f043b4a9f4ec4b48b001fea5faacea3d956e0da42165f4ec2db8a36050bb7cf",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S02_03_C0085_F0546_v02.txt",
+      "prompt_sha256": "b2e5181e8977f392f6a968cebbe2c87e4d57ef9565e7c10e3783cf14eba41bd8",
+      "reference_order": [
+        "Fes/F0546",
+        "draft/S02-02-v01",
+        "draft/S02-03-v01"
+      ],
+      "observation": "校正到举手至鞋底占画高55%的全身机位。两人睁眼，慈右手抬过头、左手收麦，瑠璃乃左手举麦到额上、右手抚胸；相比实录慈头略向外倾，瑠璃乃袖口露额稍多。"
+    },
+    {
+      "id": "S02-04",
+      "revision": "v01",
+      "c_frame": 117,
+      "fes_frame": 578,
+      "shot_frame": 79,
+      "image": "keyframes/S02_04_C0117_F0578_v01.png",
+      "sha256": "0d6e8707c2b597206e3d4d4516295d7a5dd1b6c8fbf9bb7519261185ffe53dac",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S02_04_C0117_F0578_v01.txt",
+      "prompt_sha256": "db3d8b90ae6c1fdd2001685697dca85800bfeb53b7ba702b75c437a6a9692942",
+      "reference_order": [
+        "Fes/F0578",
+        "S02/timing",
+        "draft/S02-03-v01",
+        "identity103/costumes"
+      ],
+      "observation": "正面继续推近。慈闭眼、右掌离开发髻，瑠璃乃睁眼、左麦横在额顶，屈膝团身，地面切入金色投影；两肘向外打开略大，脚跟重叠，金色脚灯更对称。"
+    }
+  ]
+}

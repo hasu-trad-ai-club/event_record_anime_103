@@ -1,0 +1,131 @@
+{
+  "schema": "identity103.stills/v1",
+  "shot": "S04",
+  "title": "相望、对唱",
+  "scope": "C01",
+  "approval": "approved-still-only",
+  "fps": 30,
+  "c_range": [
+    671,
+    834
+  ],
+  "fes_range": [
+    1132,
+    1295
+  ],
+  "blocking": "慈左、瑠璃乃右。抬臂后相向俯身，再回正面；保持视线高度。",
+  "keys": [
+    {
+      "id": "S04-01",
+      "revision": "v01",
+      "c_frame": 671,
+      "fes_frame": 1132,
+      "shot_frame": 0,
+      "image": "keyframes/S04_01_C0671_F1132_v01.png",
+      "sha256": "de52c8a63c4bbc381ae99de3893208dc29a86dfc17f501d92a3c62e56b4a406f",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S04_01_C0671_F1132_v01.txt",
+      "prompt_sha256": "db9a4d2a7769fc3cc27feb105b14714b9c2e2c79c148341ecd532ee3b69e0271",
+      "reference_order": [
+        "Fes/F1132",
+        "S04/timing",
+        "Duo01-B",
+        "identity103/costumes",
+        "identity103/T02_G"
+      ],
+      "observation": "慈在左闭眼唱、右手托掌，瑠璃乃在右背身左手低持麦、右脚点地；慈的笑口比原帧稍大，幕光偏紫。"
+    },
+    {
+      "id": "S04-02",
+      "revision": "v01",
+      "c_frame": 704,
+      "fes_frame": 1165,
+      "shot_frame": 33,
+      "image": "keyframes/S04_02_C0704_F1165_v01.png",
+      "sha256": "a94d6bc58289b5846e9da4b3b690c9539e84b1cb965e03c4fb09186aec13101d",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S04_02_C0704_F1165_v01.txt",
+      "prompt_sha256": "a5e1f6ac2eece6408fefdbb6c2c0cd87ea4223f0d691e46c3e2799a314eafd97",
+      "reference_order": [
+        "Fes/F1165",
+        "S04/timing",
+        "S04-01-v01",
+        "identity103/costumes"
+      ],
+      "observation": "慈抬右臂挡嘴、左手持麦，瑠璃乃在右把麦竖起，隔袖对望；瑠璃乃侧眼比实录露出多，右手小指与无名指轮廓较并，抬跟略高。"
+    },
+    {
+      "id": "S04-03",
+      "revision": "v02",
+      "c_frame": 748,
+      "fes_frame": 1209,
+      "shot_frame": 77,
+      "image": "keyframes/S04_03_C0748_F1209_v02.png",
+      "sha256": "8facf7f530824c4c0ebd74a2e05364058cdaf7534a8c03f08b851c2c6670dde2",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S04_03_C0748_F1209_v02.txt",
+      "prompt_sha256": "97832d0505f3c23ff3cfb07c2e1917a7223d4c1ee4eac075cbfc11005d546c3d",
+      "reference_order": [
+        "Fes/F1209",
+        "S04/timing",
+        "S04-02-v01",
+        "identity103/costumes"
+      ],
+      "observation": "重画恢复到脚踝的双侧面；慈持麦睁眼唱，瑠璃乃闭眼、左手收麦在身后。瑠璃乃仰头偏高，眼线接近慈，二人间隔略宽。",
+      "continuity": "瑠璃乃闭眼迎上去，下一张才睁眼对唱。看两人眼线和相隔的距离。"
+    },
+    {
+      "id": "S04-04",
+      "revision": "v01",
+      "c_frame": 805,
+      "fes_frame": 1266,
+      "shot_frame": 134,
+      "image": "keyframes/S04_04_C0805_F1266_v01.png",
+      "sha256": "f031449b0361831510dd5358a76410b45e0331329e73f25cb4f4b4f2b21651c3",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S04_04_C0805_F1266_v01.txt",
+      "prompt_sha256": "670084484e068eb87cbcab83b0a0732d773faed5dcb79b0e2638671648721189",
+      "reference_order": [
+        "Fes/F1266",
+        "S04/timing",
+        "S04-03-v02",
+        "identity103/costumes"
+      ],
+      "observation": "暖金光中相向俯身，慈左、瑠璃乃右，双方睁眼、各持麦，宽袖抬在胸前；瑠璃乃右手较原帧靠外，遮嘴较少，慈指尖与麦头略重叠。"
+    },
+    {
+      "id": "S04-05",
+      "revision": "v01",
+      "c_frame": 833,
+      "fes_frame": 1294,
+      "shot_frame": 162,
+      "image": "keyframes/S04_05_C0833_F1294_v01.png",
+      "sha256": "f3b11d1e977f9e89f21d31362dcd95ea51f38e1edf3d5dcc73f97beb74b7375b",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": "prompts/S04_05_C0833_F1294_v01.txt",
+      "prompt_sha256": "7c48b8c480cffb5ba290ff6ffb01f97843ef2bc9a99abe402d9e8640d84e2c60",
+      "reference_order": [
+        "Fes/F1294",
+        "S04/timing",
+        "S04-04-v01",
+        "identity103/costumes"
+      ],
+      "observation": "两人转回正面闭眼微笑，慈右掌向观众，瑠璃乃右臂斜伸向中间、左手麦落到肩前；瑠璃乃右手指尖较分开，金色面光较实录柔和。"
+    }
+  ]
+}
