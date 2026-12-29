@@ -1,0 +1,38 @@
+{
+ "takes": [
+  {
+   "source": "B09_release.mp4",
+   "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1024,
+    "height": 576,
+    "avg_frame_rate": "24/1",
+    "duration": "5.166667",
+    "nb_frames": "124"
+   },
+   "sha256": "deaccc91318ecd06b35266816b6ef94a08f532349e7b0476398e6b121c47a640"
+  },
+  {
+   "source": "B09_release_hi.mp4",
+   "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1536,
+    "height": 864,
+    "avg_frame_rate": "24/1",
+    "duration": "5.166667",
+    "nb_frames": "124"
+   },
+   "sha256": "dbeaa575ac6566158d6320cccea849dc6941377c14c43ce5cb83c76695129ba5"
+  }
+ ],
+ "shots": [
+  {
+   "c": "B09",
+   "start": 0,
+   "n": 124,
+   "link": false
+  }
+ ]
+}

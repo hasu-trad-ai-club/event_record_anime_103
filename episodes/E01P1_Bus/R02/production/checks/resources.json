@@ -1,0 +1,15 @@
+{
+  "samples": 9783,
+  "limits": {
+    "vram_floor_mib": 6144,
+    "ram_floor_mib": 14336,
+    "idle_start_mib": [
+      13312,
+      23552
+    ],
+    "vram_headroom_gib": 8.1
+  },
+  "min_vram_mib": 7740,
+  "min_ram_mib": 19662,
+  "runs": 11
+}

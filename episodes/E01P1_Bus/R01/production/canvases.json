@@ -1,0 +1,425 @@
+{
+  "frontend_widgets": {
+    "CreateVideo": {
+      "chroma_subsampling": "auto",
+      "codec": "none"
+    },
+    "SaveVideo": {
+      "format.codec": "auto",
+      "codec.encoding": "auto"
+    },
+    "LoadVideo": {
+      "video-preview": ""
+    }
+  },
+  "records": [
+    {
+      "id": "A01",
+      "name": "A01_fix",
+      "api": "production/A01_fix.api.json",
+      "api_sha256": "acf051e946dd50283c188c799ba56e5075e03d7f56f290452d47cd156ec73295",
+      "canvas": "workflows/A01.ui.json",
+      "canvas_sha256": "27db9d359e64bddd60fa9ab696194050621902644efef4d4122ed124287af0b5",
+      "nodes": 32,
+      "links": 39,
+      "fixed_random_noise_nodes": [
+        12,
+        87
+      ],
+      "differences": [],
+      "source_canvas_sha256": "22d4181f4de98cae3f78b05b466d3f2e11c3a7dac26bef51de1c16c966cd44a9",
+      "named_widgets_synced": 9
+    },
+    {
+      "id": "A02",
+      "name": "A02_brief",
+      "api": "production/A02_brief.api.json",
+      "api_sha256": "95ed530a1a7cdb859c6bb173c6a1f2c27028cb9ab679007d1979b1706e6e0834",
+      "canvas": "workflows/A02.ui.json",
+      "canvas_sha256": "d31afdcbe764bb800d4a9b50f03466113e4f202a13b7bbbec2b5e8424059e9a1",
+      "nodes": 32,
+      "links": 39,
+      "fixed_random_noise_nodes": [
+        12,
+        87
+      ],
+      "differences": [],
+      "source_canvas_sha256": "d1a75a0d381f8eeae23decfb1940b88778d01379043fb571dc2036d8b39ff9f1",
+      "named_widgets_synced": 9
+    },
+    {
+      "id": "A03",
+      "name": "A03_fix",
+      "api": "production/A03_fix.api.json",
+      "api_sha256": "bd4102fdcd6307065d752b040353362c665ee4da887f262397b7710650b93b7a",
+      "canvas": "workflows/A03.ui.json",
+      "canvas_sha256": "bb60c186aa8fedf85d418c5bf577f5a428c9a6af188cac4ecc79028172b2f4f5",
+      "nodes": 32,
+      "links": 39,
+      "fixed_random_noise_nodes": [
+        12,
+        87
+      ],
+      "differences": [],
+      "source_canvas_sha256": "0c4484c96b895894cd2ec000cfc924444122b4d71aa259592abec53584de79c2",
+      "named_widgets_synced": 10
+    },
+    {
+      "id": "A04",
+      "name": "A04_fix",
+      "api": "production/A04_fix.api.json",
+      "api_sha256": "6a9ce43f32ac9d8960019b72be37ccb3404870706d8dee1d0f648f3670418c80",
+      "canvas": "workflows/A04.ui.json",
+      "canvas_sha256": "e05e08ebe94ebc02160eb2b81616c3308b3539c39012d7d62f80041b6c062af9",
+      "nodes": 32,
+      "links": 39,
+      "fixed_random_noise_nodes": [
+        12,
+        87
+      ],
+      "differences": [],
+      "source_canvas_sha256": "a536210f423cc0a112be4fd21842e9f7a14e4c6afdeb0fe7373da7ac06ba0a99",
+      "named_widgets_synced": 10
+    },
+    {
+      "id": "A05",
+      "name": "A05_handoff",
+      "api": "production/A05_handoff.api.json",
+      "api_sha256": "8cd0d09087cc33cc1f91ea32fed8d3b314202cfbd908a42c2e5ccc205e35dc85",
+      "canvas": "workflows/A05.ui.json",
+      "canvas_sha256": "7880f9d2120e5b8f7a2ced8d7c3005a1ce4ead714217f48902342603abd9e34c",
+      "nodes": 32,
+      "links": 39,
+      "fixed_random_noise_nodes": [
+        12,
+        87
+      ],
+      "differences": [],
+      "source_canvas_sha256": "953396eaf6256923a789cfccb8c17ff218a62bba22f24635d30c92f8ddfc41ba",
+      "named_widgets_synced": 9
+    },
+    {
+      "id": "A06",
+      "name": "A06_handoff",
+      "api": "production/A06_handoff.api.json",
+      "api_sha256": "cc125f31c08d8311cbc3c38b8dd7d96d9eab5943897340f76998e9ab3ea087d8",
+      "canvas": "workflows/A06.ui.json",
+      "canvas_sha256": "6a33b873f55f5e0b166d11e58848f466b010b16e489a5b0bd239ddff4c14fa48",
+      "nodes": 32,
+      "links": 39,
+      "fixed_random_noise_nodes": [
+        12,
+        87
+      ],
+      "differences": [],
+      "source_canvas_sha256": "01da7b2e547b6ac73c50fea08bf4048fb1930fae690cbc80160022ac9db5132f",
+      "named_widgets_synced": 9
+    },
+    {
+      "id": "A07",
+      "name": "A07_fix",
+      "api": "production/A07_fix.api.json",
+      "api_sha256": "d381fcf5349952f6eed32030749c2836f92887bbc864e8594ee2558edb9fbb4b",
+      "canvas": "workflows/A07.ui.json",
+      "canvas_sha256": "5aa41622e21dc9152159003d203fa1374270e7ced7f7e97ef5cedbeaa5709323",
+      "nodes": 32,
+      "links": 39,
+      "fixed_random_noise_nodes": [
+        12,
+        87
+      ],
+      "differences": [],
+      "source_canvas_sha256": "3767e6ca67d708769b6a5f8637daa604d86347be4e8b2500898ac762a5844e83",
+      "named_widgets_synced": 10
+    },
+    {
+      "id": "A08",
+      "name": "A08_fix",
+      "api": "production/A08_fix.api.json",
+      "api_sha256": "1d4aa25434731acde5680c7027be2be2ff5441c658c57330a00daaf4af6ad4d5",
+      "canvas": "workflows/A08.ui.json",
+      "canvas_sha256": "f6b9fd3e045b48c59c00cb3a4e5a79d1571612973232cd4dc0ab8dbd3a609bb6",
+      "nodes": 32,
+      "links": 39,
+      "fixed_random_noise_nodes": [
+        12,
+        87
+      ],
+      "differences": [],
+      "source_canvas_sha256": "beff778ff37ba425431cc2fb593db0363e81834440e429a059d0f128675188f2",
+      "named_widgets_synced": 10
+    },
+    {
+      "id": "B09",
+      "name": "B09_portrait",
+      "api": "production/B09_portrait.api.json",
+      "api_sha256": "c74f59aa4615e89a9b0fa029400a1a38f72feecb38f725e76b6a6ceb7a037bf4",
+      "canvas": "workflows/B09.ui.json",
+      "canvas_sha256": "83c0aef40fbea23be0d296ddfb4785e4183437233862b55fb73817463f7464b2",
+      "nodes": 32,
+      "links": 39,
+      "fixed_random_noise_nodes": [
+        12,
+        87
+      ],
+      "differences": [],
+      "source_canvas_sha256": "e22b6f84d78cd16bc927f0ccd08dbd75f488aa9a4d76ad1b1fee5503b08187db",
+      "named_widgets_synced": 10
+    },
+    {
+      "id": "B10",
+      "name": "B10_boardfix",
+      "api": "production/B10_boardfix.api.json",
+      "api_sha256": "807b56f7d3e20967207568d7f60064c12c33dc8eda8011b6228e819634be2335",
+      "canvas": "workflows/B10.ui.json",
+      "canvas_sha256": "ee7c8bdc0b3ca94ea9155e6f68d674388e4229d86609da27217a0a79d5958b5a",
+      "nodes": 32,
+      "links": 39,
+      "fixed_random_noise_nodes": [
+        12,
+        87
+      ],
+      "differences": [],
+      "source_canvas_sha256": "43ab57a2515dc03449cad3fd6080befc877c3af644af02e709264032b6f064ef",
+      "named_widgets_synced": 10
+    },
+    {
+      "id": "B11",
+      "name": "B11_dual",
+      "api": "production/B11_dual.api.json",
+      "api_sha256": "2a281db3c525106310f56f6f150b2b0fa4b0f0b945d65b762ba717da04e5415d",
+      "canvas": "workflows/B11.ui.json",
+      "canvas_sha256": "68db20b7cb1887a7c823448a6d97200d30149e960f0609aae2856af822a623a3",
+      "nodes": 32,
+      "links": 39,
+      "fixed_random_noise_nodes": [
+        12,
+        87
+      ],
+      "differences": [],
+      "source_canvas_sha256": "a67ff03dbb0bf2eace3da14e9d422482b5cc97aa33d2cd405720e45b66e8774f",
+      "named_widgets_synced": 10
+    },
+    {
+      "id": "B12",
+      "name": "B12_dual",
+      "api": "production/B12_dual.api.json",
+      "api_sha256": "aa50926d530d45df080d96deeee271f9df22f6c5cc7db52ff00134dbf9022df3",
+      "canvas": "workflows/B12.ui.json",
+      "canvas_sha256": "18d02fbd535ebefd32000df11ee96c47867d1a362705040e2a0b07692e8a291d",
+      "nodes": 32,
+      "links": 39,
+      "fixed_random_noise_nodes": [
+        12,
+        87
+      ],
+      "differences": [],
+      "source_canvas_sha256": "1a10c24913e31c60061b78ee29f6211e25225eb2648ebcc7aa71813c36257811",
+      "named_widgets_synced": 9
+    },
+    {
+      "id": "C13",
+      "name": "C13_fix",
+      "api": "production/C13_fix.api.json",
+      "api_sha256": "092f536ac7beb04aed6a78512c6025bf36c6df3d38fbe9cb2b5e0ba506ae1b4e",
+      "canvas": "workflows/C13.ui.json",
+      "canvas_sha256": "a21f4368cf46b3196fde6624aa476ec99cc96d134e7515dc7408ac78a3b533e5",
+      "nodes": 32,
+      "links": 39,
+      "fixed_random_noise_nodes": [
+        12,
+        87
+      ],
+      "differences": [],
+      "source_canvas_sha256": "af0ff131fdcba59f81c7652192586add497776f4f7b15384b14aad141fe40343",
+      "named_widgets_synced": 10
+    },
+    {
+      "id": "C14",
+      "name": "C14_cue",
+      "api": "production/C14_cue.api.json",
+      "api_sha256": "e449237ccea06a9b4462f4ffa7afe523d2ddb31cd55427c6d2136a5689f3d128",
+      "canvas": "workflows/C14.ui.json",
+      "canvas_sha256": "d05bbe002f78fe38172817e6ef46c97c582947234d74efeb29dbcadf9c753af0",
+      "nodes": 32,
+      "links": 39,
+      "fixed_random_noise_nodes": [
+        12,
+        87
+      ],
+      "differences": [],
+      "source_canvas_sha256": "b5be9fa95ef17237d388fe5f6c1e15628d3ae5c4670cb44fa46fe607a13ba6e5",
+      "named_widgets_synced": 3
+    },
+    {
+      "id": "C15",
+      "name": "C15_fix",
+      "api": "production/C15_fix.api.json",
+      "api_sha256": "83e2eec4352484762da0d84159ba3e9278294513c3630a87bc8fee8d173326df",
+      "canvas": "workflows/C15.ui.json",
+      "canvas_sha256": "e8bc424ed619d2fef3e9f0ee741ef33a579125675a96969e5591ab88074a366b",
+      "nodes": 32,
+      "links": 39,
+      "fixed_random_noise_nodes": [
+        12,
+        87
+      ],
+      "differences": [],
+      "source_canvas_sha256": "5886f7e5ae3a02755c10025c4f0045265bbbc7730c72f36ce2bea2fe97a6b6a6",
+      "named_widgets_synced": 10
+    },
+    {
+      "id": "C16",
+      "name": "C16_expressive",
+      "api": "production/C16_expressive.api.json",
+      "api_sha256": "f24f2dc5e961cf1b87c73142a9ba23707aa68cccb54672dcda10b662a98f6e74",
+      "canvas": "workflows/C16.ui.json",
+      "canvas_sha256": "82f541fb53b537ad73ba0fd73e64301206bd3935463647e132610bbbd7a7d402",
+      "nodes": 32,
+      "links": 39,
+      "fixed_random_noise_nodes": [
+        12,
+        87
+      ],
+      "differences": [],
+      "source_canvas_sha256": "1b80239ccc84120b1e50d59058c576b52ce8f83af5be0e5094a2b9ea29aac40b",
+      "named_widgets_synced": 10
+    },
+    {
+      "id": "D17",
+      "name": "D17_reply",
+      "api": "production/D17_reply.api.json",
+      "api_sha256": "0fa6405c1557eab7bdd8f4c8d68fc582e77515c742092fc7b8d70a833e5757e4",
+      "canvas": "workflows/D17.ui.json",
+      "canvas_sha256": "7b9f5786e1bcbfc8fc1b669b4051e8f7553c045de163d92ecf43ab249d6d2bc5",
+      "nodes": 32,
+      "links": 39,
+      "fixed_random_noise_nodes": [
+        12,
+        87
+      ],
+      "differences": [],
+      "source_canvas_sha256": "70db77357c831de22dc57b99b9ed8657c4c1cb062146141cf322eb8848d650c0",
+      "named_widgets_synced": 9
+    },
+    {
+      "id": "D18",
+      "name": "D18_dual",
+      "api": "production/D18_dual.api.json",
+      "api_sha256": "5a4c00034e23ee6cb6e4f3700654df8847b00ef3215d067ef33165626a277e7b",
+      "canvas": "workflows/D18.ui.json",
+      "canvas_sha256": "e2388bf079b804a2c765b577dcdbb1060c375630ee437e4dc574288b631b27f0",
+      "nodes": 32,
+      "links": 39,
+      "fixed_random_noise_nodes": [
+        12,
+        87
+      ],
+      "differences": [],
+      "source_canvas_sha256": "fe29c1a084aaf29848f05be10e2c63dd6b288403563797e66250c4b381361817",
+      "named_widgets_synced": 10
+    },
+    {
+      "id": "D19",
+      "name": "D19_dual",
+      "api": "production/D19_dual.api.json",
+      "api_sha256": "5c3ac9dcb218554d6879f49a43e5618e8628319f8b3ff71d9dc339819f660346",
+      "canvas": "workflows/D19.ui.json",
+      "canvas_sha256": "06177a41ba3c491e3731bf1f0c84928e44bd9f48b6222d33f12223383d7dbc4f",
+      "nodes": 32,
+      "links": 39,
+      "fixed_random_noise_nodes": [
+        12,
+        87
+      ],
+      "differences": [],
+      "source_canvas_sha256": "5fedcae4f4ceb53bdbaf3f4f79d84bc19393d30f839349f49c8b24e5bcb83d8c",
+      "named_widgets_synced": 10
+    },
+    {
+      "id": "D20",
+      "name": "D20_dual",
+      "api": "production/D20_dual.api.json",
+      "api_sha256": "322e16befa2e230774fc38a69e9cc498159a8de106cce2b58a74c3067617e0f0",
+      "canvas": "workflows/D20.ui.json",
+      "canvas_sha256": "f3b169a3b808d64e85247fc033089195c2cea89f93e4a73449b2a019e58e1003",
+      "nodes": 32,
+      "links": 39,
+      "fixed_random_noise_nodes": [
+        12,
+        87
+      ],
+      "differences": [],
+      "source_canvas_sha256": "dbd1676e6358f9bd76045709db0c944f5b1c6a8a7123dc1e1379253d4dde2f64",
+      "named_widgets_synced": 9
+    },
+    {
+      "id": "E21",
+      "name": "E21_cue",
+      "api": "production/E21_cue.api.json",
+      "api_sha256": "e5b83cfb53bcd4b6acb363e20daff69122f10fc6d9678fd7049bbf430a712484",
+      "canvas": "workflows/E21.ui.json",
+      "canvas_sha256": "870c2a2b3992ebf516d87081357d2de28123361d8c5f765caf1674638da1bf0f",
+      "nodes": 32,
+      "links": 39,
+      "fixed_random_noise_nodes": [
+        12,
+        87
+      ],
+      "differences": [],
+      "source_canvas_sha256": "12b2e1800980362b5ad59cf3f46feb41400946ca46b9fca6f604b07c23fa63b4",
+      "named_widgets_synced": 10
+    },
+    {
+      "id": "E22",
+      "name": "E22_cue",
+      "api": "production/E22_cue.api.json",
+      "api_sha256": "616753572117607b3ca374c64408fed403e65ff28cafe9921e7749bf25fa0663",
+      "canvas": "workflows/E22.ui.json",
+      "canvas_sha256": "a43590d3ff88eee69e99de7ee755a533e8fcd313c112f0935fd1adffc3ecf8fc",
+      "nodes": 32,
+      "links": 39,
+      "fixed_random_noise_nodes": [
+        12,
+        87
+      ],
+      "differences": [],
+      "source_canvas_sha256": "50e9ae26967a5e55afedbd4b61874798ab1356fb2973572a7ec17d7073cb50d1",
+      "named_widgets_synced": 10
+    },
+    {
+      "id": "E23",
+      "name": "E23_boardfix",
+      "api": "production/E23_boardfix.api.json",
+      "api_sha256": "f5c41febb74833c566292f235e2e491a3d812d511b1ad34e1266193dea7a6eb3",
+      "canvas": "workflows/E23.ui.json",
+      "canvas_sha256": "5c1bfb54a4f72bec05b7ed7be2b680dddacc33e592c77ed9c211df84b4f1ba6a",
+      "nodes": 32,
+      "links": 39,
+      "fixed_random_noise_nodes": [
+        12,
+        87
+      ],
+      "differences": [],
+      "source_canvas_sha256": "731fe21a0ce42d28a1f4371ce631114537c4b213eaacfbc4d457c4e12d67a4be",
+      "named_widgets_synced": 9
+    },
+    {
+      "id": "E24",
+      "name": "E24_brief",
+      "api": "production/E24_brief.api.json",
+      "api_sha256": "aa4abb4d61d25252f4d8bac033af3e1f7ac5117cb4c0cbb0a1cf30649cd731d2",
+      "canvas": "workflows/E24.ui.json",
+      "canvas_sha256": "ea818ec4716fd4c2c19ff23346595a4f24d32c9eced0ce9f4b85a1923c284c2e",
+      "nodes": 32,
+      "links": 39,
+      "fixed_random_noise_nodes": [
+        12,
+        87
+      ],
+      "differences": [],
+      "source_canvas_sha256": "d825a1cd810f85d8031bc0400a4fae2b2005aa9451e9bdbe6fc3a11208d611e0",
+      "named_widgets_synced": 10
+    }
+  ]
+}

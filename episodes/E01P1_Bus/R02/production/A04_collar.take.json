@@ -1,0 +1,38 @@
+{
+ "takes": [
+  {
+   "source": "A04_collar.mp4",
+   "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1024,
+    "height": 576,
+    "avg_frame_rate": "24/1",
+    "duration": "4.458333",
+    "nb_frames": "107"
+   },
+   "sha256": "737190275d7d16b70d7177758c9a20f2035609e3c128aff82bdab862b252a7fe"
+  },
+  {
+   "source": "A04_collar_hi.mp4",
+   "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1536,
+    "height": 864,
+    "avg_frame_rate": "24/1",
+    "duration": "4.458333",
+    "nb_frames": "107"
+   },
+   "sha256": "173419d49e42e1450e6c1eb470dfc958e070db5ee444c12197de502ed7aac1be"
+  }
+ ],
+ "shots": [
+  {
+   "c": "A04",
+   "start": 0,
+   "n": 107,
+   "link": false
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "version": 5,
+ "editMode": "segment",
+ "timelineMode": "prompt_batch",
+ "totalFrames": 163,
+ "frameRate": 24,
+ "width": 1024,
+ "height": 576,
+ "refMaxSize": 768,
+ "output": {
+  "mode": "fixed",
+  "aspectRatio": "16:9 (宽屏)",
+  "megapixels": 0.5625,
+  "multiple": 32,
+  "longEdge": 1024,
+  "width": 1024,
+  "height": 576,
+  "maxExportFrames": 0,
+  "exportMode": "all",
+  "audioMode": "source",
+  "continuityEnabled": true,
+  "continuityOverlapFrames": 5,
+  "continuityMode": "guide",
+  "continuityKeepTail": false
+ },
+ "videoClips": [],
+ "video": {
+  "fileName": "",
+  "videoFile": "",
+  "subfolder": "",
+  "type": "input",
+  "frames": [],
+  "frameMap": [],
+  "sourceFrameCount": 163,
+  "deletedSourceRanges": []
+ },
+ "segments": [
+  {
+   "id": "E21",
+   "name": "E21 回到左端 · 先说名字",
+   "start": 0,
+   "end": 56,
+   "length": 56,
+   "frameCount": 56,
+   "prompt": "日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。画面只有一人。<Picture 1>锁定沙耶香的深蓝低双马尾、浅蓝发带、蓝眼睛、米色开衫和酒红制服。<Video 1>提供构图、表演和窗外新绿，线稿完全转成全彩的二维动画，所有画面色彩完整。单人中景。沙耶香起初站在车窗前朝右，轻声说出自己的名字。俯身屈膝，臀部向后坐到蓝紫色长椅上，头部降到窗台高度，双马尾和发带慢一拍落下。坐稳后望向右上方。复现<Audio 1>日语对白的节奏和停顿。小口型短开短合，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。浅灰车壁，银窗框，蓝紫座椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。<Picture 2>锁定本镜的起幅、人物相对位置、衣装和白色晨光。完整的高调配色，银灰色窗框与长椅的蓝紫色持续不变。",
+   "taskType": "r2v — 参考主体生视频(Reference to Video)",
+   "refs": [
+    {
+     "index": 0,
+     "type": "input",
+     "fileName": "Asa_S5.png",
+     "subfolder": "",
+     "imageFile": "Asa_S5.png"
+    },
+    {
+     "index": 1,
+     "type": "input",
+     "fileName": "Asa_E21_key_7b024e47.png",
+     "subfolder": "",
+     "imageFile": "Asa_E21_key_7b024e47.png"
+    }
+   ],
+   "refVideos": [
+    {
+     "index": 0,
+     "type": "input",
+     "fileName": "Asa_E21_v2cell_timebase.mp4",
+     "subfolder": "",
+     "videoFile": "Asa_E21_v2cell_timebase.mp4",
+     "sourceFrameCount": 56,
+     "frameRate": 24,
+     "width": 640,
+     "height": 360
+    }
+   ],
+   "refAudios": [
+    {
+     "index": 0,
+     "type": "input",
+     "fileName": "Asa_E21.wav",
+     "subfolder": "",
+     "audioFile": "Asa_E21.wav",
+     "durationSec": 2.3333333333333335
+    }
+   ],
+   "negativePrompt": "",
+   "continuityFromPrev": false,
+   "asaLead": 0
+  },
+  {
+   "id": "E22",
+   "name": "E22 相邻 · 眼线降下来",
+   "start": 56,
+   "end": 163,
+   "length": 107,
+   "frameCount": 107,
+   "prompt": "切换到新机位，直接从参考视频的第一帧构图开始。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。<Picture 1>锁定画面左边沙耶香的深蓝低双马尾、浅蓝发带、蓝眼睛、米色开衫和酒红制服。<Picture 2>锁定画面右边花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Video 1>提供构图、表演和窗外新绿，线稿完全转成全彩的二维动画，所有画面色彩完整。双人全景。左边沙耶香已经坐好，双手放在自己的百褶裙上。她仰头看右侧的花帆，试探地称呼日野下同学。右边的花帆安静倾听，转身屈膝，坐到右端，裙摆轻轻铺开。两个人在同一排座位上相视。复现<Audio 1>日语对白的节奏和停顿。小口型短开短合，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。浅灰车壁，银窗框，蓝紫座椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。<Picture 3>锁定本镜的起幅、人物相对位置、衣装和白色晨光。完整的高调配色，银灰色窗框与长椅的蓝紫色持续不变。",
+   "taskType": "r2v — 参考主体生视频(Reference to Video)",
+   "refs": [
+    {
+     "index": 0,
+     "type": "input",
+     "fileName": "Asa_S2.png",
+     "subfolder": "",
+     "imageFile": "Asa_S2.png"
+    },
+    {
+     "index": 1,
+     "type": "input",
+     "fileName": "Asa_K1.png",
+     "subfolder": "",
+     "imageFile": "Asa_K1.png"
+    },
+    {
+     "index": 2,
+     "type": "input",
+     "fileName": "Asa_E22_key_98e1a001.png",
+     "subfolder": "",
+     "imageFile": "Asa_E22_key_98e1a001.png"
+    }
+   ],
+   "refVideos": [
+    {
+     "index": 0,
+     "type": "input",
+     "fileName": "Asa_E22_v2cell_head17_timebase.mp4",
+     "subfolder": "",
+     "videoFile": "Asa_E22_v2cell_head17_timebase.mp4",
+     "sourceFrameCount": 107,
+     "frameRate": 24,
+     "width": 640,
+     "height": 360
+    }
+   ],
+   "refAudios": [
+    {
+     "index": 0,
+     "type": "input",
+     "fileName": "Asa_E22_head17.wav",
+     "subfolder": "",
+     "audioFile": "Asa_E22_head17.wav",
+     "durationSec": 4.458333333333333
+    }
+   ],
+   "negativePrompt": "",
+   "continuityFromPrev": true,
+   "asaLead": 17
+  }
+ ],
+ "gen": {
+  "defaultFrameCount": 56
+ },
+ "runSelectEnabled": false,
+ "runSelection": [],
+ "global": {
+  "taskType": "r2v — 参考主体生视频(Reference to Video)",
+  "prompt": "",
+  "refs": [],
+  "refVideos": [],
+  "refAudios": [],
+  "commonEnabled": false
+ }
+}

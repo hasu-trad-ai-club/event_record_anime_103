@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Native24",
+    "sha256": {
+      "api": "269097cc8d6784d21e332332bb68707ebdbc3cce3e9924454ce007f275c7e960",
+      "ui": "60dc15030a752c3a86c2f8b5258fcf10eb3dc004e7c82e26af2d27dbcaf436e8"
+    },
+    "segments": 4,
+    "fps": 24
+  },
+  {
+    "name": "A01",
+    "sha256": {
+      "api": "2492d5d42d635853673dcf3cffca56a3fdf92fe676e7b5ec589410d9f91058dc",
+      "ui": "99e5d9090eeed7df802db185886fcbc60c0f09c0c76f3fdad2c30b143c81967a"
+    },
+    "segments": 4,
+    "fps": 24
+  },
+  {
+    "name": "A02",
+    "sha256": {
+      "api": "50fb8ad0a0a553a23b11d1282ee43ddfca53cb6a8425c41bc606a7669a00fc74",
+      "ui": "f68cdc84abd1e037e58d44c559c95f85f61638047160ec769aca99bf362c8bb0"
+    },
+    "segments": 4,
+    "fps": 24
+  },
+  {
+    "name": "B01",
+    "sha256": {
+      "api": "074dd2c1f4204c3c1331e35f8ab397148303ba1b22469307b2ebc9e52c435a43",
+      "ui": "264c8db60603107ed6fbbf6c206bcd12c23c46d01635e3d5785962ceb60d5ee4"
+    },
+    "segments": 4,
+    "fps": 24
+  },
+  {
+    "name": "C01",
+    "sha256": {
+      "api": "7b6edbe3de8dca25844c08a4073aab400326e07732fe02adb5d6341b1abd5e33",
+      "ui": "efa0c30aaf518123d65b525721ea7b32417d75f2a083ed6ebe0bbb416b88a0f8"
+    },
+    "segments": 4,
+    "fps": 24
+  },
+  {
+    "name": "C02",
+    "sha256": {
+      "api": "7e070bda03e7dce177ec163f9590bbcd0f12efb2cbe22d5461ed0bb8e90496bf",
+      "ui": "d6fbc9f366d847aceee4c1a76a928e6252b4bb483b4c7916b911d885af16f3f8"
+    },
+    "segments": 4,
+    "fps": 24
+  },
+  {
+    "name": "D01",
+    "sha256": {
+      "api": "500b1401906e8890af679a56f2ac356e170f55f2abae7537b342d4cfda27bc83",
+      "ui": "db4c3095e47543f80c6d44c1b485ded42a48a7acd51768ff2fba14b56324adc0"
+    },
+    "segments": 4,
+    "fps": 24
+  },
+  {
+    "name": "D02",
+    "sha256": {
+      "api": "f083a4aef663ecd3b81f8e80c45711a6f9d9e5867ad97ed056aa10ab8e5c4137",
+      "ui": "abe68747b07fb6f0cf38cc4d272bdb472675f860a1c5d41c3fb7bee22ba48fa2"
+    },
+    "segments": 4,
+    "fps": 24
+  },
+  {
+    "name": "E01",
+    "sha256": {
+      "api": "d57f46b3979d8e4e4265f2c61b0b8750551dc9d56d5dd35612ee900f0afe7c95",
+      "ui": "93ef11455b08a6361cc1a10f60e7e19ac20de9fc4550c554416f798ae1c60008"
+    },
+    "segments": 4,
+    "fps": 24
+  }
+]

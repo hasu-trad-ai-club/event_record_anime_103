@@ -1,0 +1,197 @@
+{
+ "1": {
+  "class_type": "UNETLoader",
+  "inputs": {
+   "unet_name": "Minimax-h3_Singularity_ref2va_v3_pruned_int8.safetensors",
+   "weight_dtype": "default"
+  }
+ },
+ "18": {
+  "class_type": "LoraLoaderModelOnly",
+  "inputs": {
+   "model": [
+    "1",
+    0
+   ],
+   "lora_name": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+   "strength_model": 1.0
+  }
+ },
+ "2": {
+  "class_type": "MiniMaxH3MemoryEfficientSageAttentionPatch",
+  "inputs": {
+   "model": [
+    "18",
+    0
+   ]
+  }
+ },
+ "60": {
+  "class_type": "MiniMaxLowVRAMAttention",
+  "inputs": {
+   "model": [
+    "2",
+    0
+   ],
+   "head_chunks": 14
+  }
+ },
+ "61": {
+  "class_type": "MiniMaxChunkFeedForward",
+  "inputs": {
+   "model": [
+    "60",
+    0
+   ],
+   "chunks": 16,
+   "seq_threshold": 4096
+  }
+ },
+ "4": {
+  "class_type": "CLIPLoader",
+  "inputs": {
+   "clip_name": "qwen3vl_32b_minimax_h3_ultra_uncensored_heretic_int8_convrot.safetensors",
+   "type": "minimax",
+   "device": "default"
+  }
+ },
+ "5": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+  }
+ },
+ "6": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+  }
+ },
+ "16": {
+  "class_type": "CreateVideo",
+  "inputs": {
+   "images": [
+    "40",
+    6
+   ],
+   "fps": 24,
+   "bit_depth": 8,
+   "color_space": "sRGB"
+  }
+ },
+ "17": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "video": [
+    "16",
+    0
+   ],
+   "format": "mp4",
+   "codec": "h264",
+   "filename_prefix": "video/Hasu_Asa/E_Seat"
+  }
+ },
+ "40": {
+  "class_type": "MiniMaxH3Director",
+  "inputs": {
+   "model": [
+    "61",
+    0
+   ],
+   "video_vae": [
+    "5",
+    0
+   ],
+   "audio_vae": [
+    "6",
+    0
+   ],
+   "clip": [
+    "4",
+    0
+   ],
+   "task_type": "r2v — 参考主体生视频(Reference to Video)",
+   "global_prompt": "",
+   "bd_grp_sample": "采样设置",
+   "cfg": 1.0,
+   "seed": 25063241,
+   "frame_rate": 24.0,
+   "width": 1024,
+   "height": 576,
+   "ref_max_size": 768,
+   "total_frames": 163,
+   "timeline_data": "{\"version\":5,\"editMode\":\"segment\",\"timelineMode\":\"prompt_batch\",\"totalFrames\":163,\"frameRate\":24,\"width\":1024,\"height\":576,\"refMaxSize\":768,\"output\":{\"mode\":\"fixed\",\"aspectRatio\":\"16:9 (宽屏)\",\"megapixels\":0.5625,\"multiple\":32,\"longEdge\":1024,\"width\":1024,\"height\":576,\"maxExportFrames\":0,\"exportMode\":\"all\",\"audioMode\":\"source\",\"continuityEnabled\":true,\"continuityOverlapFrames\":5,\"continuityMode\":\"guide\",\"continuityKeepTail\":false},\"videoClips\":[],\"video\":{\"fileName\":\"\",\"videoFile\":\"\",\"subfolder\":\"\",\"type\":\"input\",\"frames\":[],\"frameMap\":[],\"sourceFrameCount\":163,\"deletedSourceRanges\":[]},\"segments\":[{\"id\":\"E21\",\"name\":\"E21 回到左端 · 先说名字\",\"start\":0,\"end\":56,\"length\":56,\"frameCount\":56,\"prompt\":\"日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。画面只有一人。<Picture 1>锁定沙耶香的深蓝低双马尾、浅蓝发带、蓝眼睛、米色开衫和酒红制服。<Video 1>提供构图、表演和窗外新绿，线稿完全转成全彩的二维动画，所有画面色彩完整。单人中景。沙耶香起初站在车窗前朝右，轻声说出自己的名字。俯身屈膝，臀部向后坐到蓝紫色长椅上，头部降到窗台高度，双马尾和发带慢一拍落下。坐稳后望向右上方。复现<Audio 1>日语对白的节奏和停顿。小口型短开短合，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。浅灰车壁，银窗框，蓝紫座椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。<Picture 2>锁定本镜的起幅、人物相对位置、衣装和白色晨光。完整的高调配色，银灰色窗框与长椅的蓝紫色持续不变。\",\"taskType\":\"r2v — 参考主体生视频(Reference to Video)\",\"refs\":[{\"index\":0,\"type\":\"input\",\"fileName\":\"Asa_S5.png\",\"subfolder\":\"\",\"imageFile\":\"Asa_S5.png\"},{\"index\":1,\"type\":\"input\",\"fileName\":\"Asa_E21_key_7b024e47.png\",\"subfolder\":\"\",\"imageFile\":\"Asa_E21_key_7b024e47.png\"}],\"refVideos\":[{\"index\":0,\"type\":\"input\",\"fileName\":\"Asa_E21_v2cell_timebase.mp4\",\"subfolder\":\"\",\"videoFile\":\"Asa_E21_v2cell_timebase.mp4\",\"sourceFrameCount\":56,\"frameRate\":24,\"width\":640,\"height\":360}],\"refAudios\":[{\"index\":0,\"type\":\"input\",\"fileName\":\"Asa_E21.wav\",\"subfolder\":\"\",\"audioFile\":\"Asa_E21.wav\",\"durationSec\":2.3333333333333335}],\"negativePrompt\":\"\",\"continuityFromPrev\":false,\"asaLead\":0},{\"id\":\"E22\",\"name\":\"E22 相邻 · 眼线降下来\",\"start\":56,\"end\":163,\"length\":107,\"frameCount\":107,\"prompt\":\"切换到新机位，直接从参考视频的第一帧构图开始。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。<Picture 1>锁定画面左边沙耶香的深蓝低双马尾、浅蓝发带、蓝眼睛、米色开衫和酒红制服。<Picture 2>锁定画面右边花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Video 1>提供构图、表演和窗外新绿，线稿完全转成全彩的二维动画，所有画面色彩完整。双人全景。左边沙耶香已经坐好，双手放在自己的百褶裙上。她仰头看右侧的花帆，试探地称呼日野下同学。右边的花帆安静倾听，转身屈膝，坐到右端，裙摆轻轻铺开。两个人在同一排座位上相视。复现<Audio 1>日语对白的节奏和停顿。小口型短开短合，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。浅灰车壁，银窗框，蓝紫座椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。<Picture 3>锁定本镜的起幅、人物相对位置、衣装和白色晨光。完整的高调配色，银灰色窗框与长椅的蓝紫色持续不变。\",\"taskType\":\"r2v — 参考主体生视频(Reference to Video)\",\"refs\":[{\"index\":0,\"type\":\"input\",\"fileName\":\"Asa_S2.png\",\"subfolder\":\"\",\"imageFile\":\"Asa_S2.png\"},{\"index\":1,\"type\":\"input\",\"fileName\":\"Asa_K1.png\",\"subfolder\":\"\",\"imageFile\":\"Asa_K1.png\"},{\"index\":2,\"type\":\"input\",\"fileName\":\"Asa_E22_key_98e1a001.png\",\"subfolder\":\"\",\"imageFile\":\"Asa_E22_key_98e1a001.png\"}],\"refVideos\":[{\"index\":0,\"type\":\"input\",\"fileName\":\"Asa_E22_v2cell_head17_timebase.mp4\",\"subfolder\":\"\",\"videoFile\":\"Asa_E22_v2cell_head17_timebase.mp4\",\"sourceFrameCount\":107,\"frameRate\":24,\"width\":640,\"height\":360}],\"refAudios\":[{\"index\":0,\"type\":\"input\",\"fileName\":\"Asa_E22_head17.wav\",\"subfolder\":\"\",\"audioFile\":\"Asa_E22_head17.wav\",\"durationSec\":4.458333333333333}],\"negativePrompt\":\"\",\"continuityFromPrev\":true,\"asaLead\":17}],\"gen\":{\"defaultFrameCount\":56},\"runSelectEnabled\":false,\"runSelection\":[],\"global\":{\"taskType\":\"r2v — 参考主体生视频(Reference to Video)\",\"prompt\":\"\",\"refs\":[],\"refVideos\":[],\"refAudios\":[],\"commonEnabled\":false}}",
+   "steps": 4,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift_video": 12.0,
+   "shift_audio": 3.0,
+   "clear_vram_between_segments": true,
+   "clear_vram_before_refine": true,
+   "export_source_images": false,
+   "refine": [
+    "41",
+    0
+   ]
+  }
+ },
+ "41": {
+  "class_type": "MiniMaxH3DirectorRefine",
+  "inputs": {
+   "mode": "upscale",
+   "upscale_method": "h3_latent",
+   "latent_upscale_model": "minimax_h3_latent_upscaler_3d_v1_bf16.safetensors",
+   "sampler": "res_multistep",
+   "passes": 1,
+   "sigmas": [
+    "86",
+    0
+   ],
+   "seed_mode": "offset",
+   "aspect_ratio": "跟随导演台",
+   "megapixels": 1.265625,
+   "width": 1536,
+   "height": 864,
+   "confirm_first_pass": false
+  }
+ },
+ "86": {
+  "class_type": "ManualSigmas",
+  "inputs": {
+   "sigmas": "0.28, 0.13, 0.0"
+  }
+ },
+ "90": {
+  "class_type": "CreateVideo",
+  "inputs": {
+   "images": [
+    "40",
+    0
+   ],
+   "fps": 24,
+   "bit_depth": 8,
+   "color_space": "sRGB"
+  }
+ },
+ "91": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "video": [
+    "90",
+    0
+   ],
+   "format": "mp4",
+   "codec": "h264",
+   "filename_prefix": "video/Hasu_Asa/E_Seat_hi"
+  }
+ },
+ "42": {
+  "class_type": "PreviewAny",
+  "inputs": {
+   "source": [
+    "40",
+    5
+   ]
+  }
+ }
+}

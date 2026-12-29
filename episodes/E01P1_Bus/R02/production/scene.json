@@ -1,0 +1,251 @@
+{
+ "sun": [
+  -0.31257095368521126,
+  0.8204987534236795,
+  0.4786242728304797
+ ],
+ "up": "Z",
+ "road": "+X",
+ "window_normal": "+Y",
+ "fps": 24,
+ "shaders": {
+  "stagepass.py": "4e0edebe59670e96cac4f39f81ec533fc1b00b82fb60bd2f56518cfea00a6f3c",
+  "sun.glsl": "4bacb059ce01da60cadd21aa25b9834dd61957d34c73d937ea252a69ea478d7b",
+  "road.glsl": "aafda6c8408ae792e975ebe700b3b9d85de930ec65bf8a01cbb88c2bde719048"
+ },
+ "world_m": "u=(source_frame-762)/24. x=8.72u+3.1sin(.167u)",
+ "depths_m": [
+  5.75,
+  8.6,
+  11.7,
+  33,
+  540
+ ],
+ "first": 762,
+ "out": 2376,
+ "alpha_codes": {
+  "0": "cabin",
+  "41": "seat",
+  "92": "view",
+  "181": "S",
+  "255": "K"
+ },
+ "shots": [
+  {
+   "c": "A01",
+   "source": 762,
+   "start_m": 0.0,
+   "end_m": 26.119359326179193,
+   "n": 68,
+   "camera": "FIX",
+   "hash": "8027ac7ef05d8a1e7bfe94a2f9d1c89e1e53db29e334045484d11d8c7f1cc262"
+  },
+  {
+   "c": "A02",
+   "source": 830,
+   "start_m": 26.119359326179193,
+   "end_m": 57.17931910345706,
+   "n": 82,
+   "camera": "FIX",
+   "hash": "de46bcb3076edd3ac4bf3fd976fafe7b2b99a5904bbe0779523ae2ab3404823b"
+  },
+  {
+   "c": "A03",
+   "source": 912,
+   "start_m": 57.17931910345706,
+   "end_m": 87.02792633226247,
+   "n": 81,
+   "camera": "FIX",
+   "hash": "8ee62fbf9a8c7fa9e2d77b0b56ef169db244318cdc40586e698298e5c39757d4"
+  },
+  {
+   "c": "A04",
+   "source": 993,
+   "start_m": 87.02792633226247,
+   "end_m": 121.52114656765036,
+   "n": 97,
+   "camera": "FIX",
+   "hash": "cd885025dc721b2ce5a08f8c56424a59b6acac26f362d7fab31dcfcbfc7ad3d0"
+  },
+  {
+   "c": "A05",
+   "source": 1090,
+   "start_m": 121.52114656765036,
+   "end_m": 135.4079412578011,
+   "n": 40,
+   "camera": "FIX",
+   "hash": "64278586a12bc4ba0bdb6bb14810cea1063d8aa9a4e8e3f9cc5102de5d7b5396"
+  },
+  {
+   "c": "A06",
+   "source": 1130,
+   "start_m": 135.4079412578011,
+   "end_m": 156.35307297263503,
+   "n": 61,
+   "camera": "FIX",
+   "hash": "2bbddbe0d29be3c950b513533f0bec1995ca70ac5185ae087e14cb5bebbabf24"
+  },
+  {
+   "c": "A07",
+   "source": 1191,
+   "start_m": 156.35307297263503,
+   "end_m": 170.02648412475799,
+   "n": 40,
+   "camera": "FIX",
+   "hash": "b8efc5de7229318ce09d66e0000f1bf593f95a020ff854affaea8376b361c6d5"
+  },
+  {
+   "c": "A08",
+   "source": 1231,
+   "start_m": 170.02648412475799,
+   "end_m": 198.564330708256,
+   "n": 83,
+   "camera": "FIX",
+   "hash": "cbf62853fc95e527581e93550de275afe8f6226e4a50dd89e142f0b7deba7ead"
+  },
+  {
+   "c": "B09",
+   "source": 1314,
+   "start_m": 198.564330708256,
+   "end_m": 238.1664591354745,
+   "n": 112,
+   "camera": "FIX",
+   "hash": "32324763818ab5479675b5c72dcc147321e8a74594596f5e7678f7a8a412b789"
+  },
+  {
+   "c": "B10",
+   "source": 1426,
+   "start_m": 238.1664591354745,
+   "end_m": 271.2852281172129,
+   "n": 90,
+   "camera": "FIX",
+   "hash": "c6e7e2e4160a4ad4df54f561da35d6b9358d687ae2e7beb5c69e7e0ba582e370"
+  },
+  {
+   "c": "B11",
+   "source": 1516,
+   "start_m": 271.2852281172129,
+   "end_m": 283.326315663931,
+   "n": 32,
+   "camera": "FIX",
+   "hash": "a92bb3257e73db7b802beedc6608e6773d54539a12d85dbb635f2307cdf1747a"
+  },
+  {
+   "c": "B12",
+   "source": 1548,
+   "start_m": 283.326315663931,
+   "end_m": 310.7856565996252,
+   "n": 72,
+   "camera": "FIX",
+   "hash": "526621247b7806df65c88694210d6a9a1013b04a5773cbee7dd1dba083f7c6c7"
+  },
+  {
+   "c": "C13",
+   "source": 1620,
+   "start_m": 310.7856565996252,
+   "end_m": 329.24529571864326,
+   "n": 48,
+   "camera": "FIX",
+   "hash": "69c5d14043663c214af3c3962c4e6419c1addbee4e3f586e8b4c02916a8c698e"
+  },
+  {
+   "c": "C14",
+   "source": 1668,
+   "start_m": 329.24529571864326,
+   "end_m": 354.9748092655398,
+   "n": 67,
+   "camera": "FIX",
+   "hash": "bd7a8c5e0521ffb7e47005dc6abf8da25d006363c605d7d88be48cd7ed56e6bb"
+  },
+  {
+   "c": "C15",
+   "source": 1735,
+   "start_m": 354.9748092655398,
+   "end_m": 372.476298431247,
+   "n": 46,
+   "camera": "FIX",
+   "hash": "9523fd3c46f3edbf42f43d4900cecf24f83874836c7a56a5fc8d5b1249a6d5f2"
+  },
+  {
+   "c": "C16",
+   "source": 1781,
+   "start_m": 372.476298431247,
+   "end_m": 401.96946325381344,
+   "n": 79,
+   "camera": "FIX",
+   "hash": "49ee096014297e41fc5cec6ca6ab140dbbc62405adef022bb92bca7d25c4c63f"
+  },
+  {
+   "c": "D17",
+   "source": 1860,
+   "start_m": 401.96946325381344,
+   "end_m": 425.2105633171102,
+   "n": 64,
+   "camera": "FIX",
+   "hash": "c9a81b0bc7ff5f6ab8ff32bfbb91a71893b844d9bae6fe85b8a55d7a1460df5e"
+  },
+  {
+   "c": "D18",
+   "source": 1924,
+   "start_m": 425.2105633171102,
+   "end_m": 444.35893636114645,
+   "n": 54,
+   "camera": "保留原镜推进",
+   "hash": "a58313e57324697a69c7dd06407f7844cd00775ae5d7458640dc169d8b15dc1e"
+  },
+  {
+   "c": "D19",
+   "source": 1978,
+   "start_m": 444.35893636114645,
+   "end_m": 470.0442826665876,
+   "n": 74,
+   "camera": "FIX",
+   "hash": "7fcb7248c9a46e38493b369c818648f8dce3fd571e70aa9a45578c1d15ff0472"
+  },
+  {
+   "c": "D20",
+   "source": 2052,
+   "start_m": 470.0442826665876,
+   "end_m": 498.1159004450171,
+   "n": 82,
+   "camera": "FIX",
+   "hash": "b80b6b9b70ee7a852ee7d36325888f1ddba2b94f11335761341826eb16f54165"
+  },
+  {
+   "c": "E21",
+   "source": 2134,
+   "start_m": 498.1159004450171,
+   "end_m": 516.6330882349514,
+   "n": 54,
+   "camera": "FIX",
+   "hash": "59c409d2c2525afc98f295564f9041bf1b74ffb3b33133595a8e21093fcde8c0"
+  },
+  {
+   "c": "E22",
+   "source": 2188,
+   "start_m": 516.6330882349514,
+   "end_m": 547.6636211650209,
+   "n": 89,
+   "camera": "FIX",
+   "hash": "d42d6680e7faec3fa02d9724f10f31bbed59e26b1fc60300a3549bb0c7c9973a"
+  },
+  {
+   "c": "E23",
+   "source": 2277,
+   "start_m": 547.6636211650209,
+   "end_m": 572.0572540653314,
+   "n": 68,
+   "camera": "FIX",
+   "hash": "1b667ac5a57a2fe14937f3566443f101726f97b6642cb315e620412b01bae0c1"
+  },
+  {
+   "c": "E24",
+   "source": 2345,
+   "start_m": 572.0572540653314,
+   "end_m": 583.4053324199741,
+   "n": 31,
+   "camera": "FIX",
+   "hash": "ce77d512f88a378fb16f3390c419fa34f15ef4602f377518bff7f6cbfdfc4ca0"
+  }
+ ]
+}

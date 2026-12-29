@@ -8,3 +8,9 @@
 *.kra filter=lfs diff=lfs merge=lfs -text
 *.clip filter=lfs diff=lfs merge=lfs -text
 *.blend filter=lfs diff=lfs merge=lfs -text
+
+# E01P1 bus · preserve original export hashes across checkouts
+episodes/E01P1_Bus/**/*.json -text !eol whitespace=cr-at-eol
+episodes/E01P1_Bus/**/*.csv -text !eol whitespace=cr-at-eol
+episodes/E01P1_Bus/R02/work/*.py -text !eol whitespace=cr-at-eol
+episodes/E01P1_Bus/R02/stage_source/*.glsl -text !eol whitespace=cr-at-eol

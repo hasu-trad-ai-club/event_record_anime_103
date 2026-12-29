@@ -1,0 +1,38 @@
+{
+ "takes": [
+  {
+   "source": "B10_daylight.mp4",
+   "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1024,
+    "height": 576,
+    "avg_frame_rate": "24/1",
+    "duration": "3.750000",
+    "nb_frames": "90"
+   },
+   "sha256": "d74b6286e9c315e364d24c412e9cd3b08ec9bf4f219a7c61b246a54d3ab150ee"
+  },
+  {
+   "source": "B10_daylight_hi.mp4",
+   "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1536,
+    "height": 864,
+    "avg_frame_rate": "24/1",
+    "duration": "3.750000",
+    "nb_frames": "90"
+   },
+   "sha256": "bb9eaee9b00b8f27377fcbb05fd697e8646c273abc84e737a4ec5e140f560018"
+  }
+ ],
+ "shots": [
+  {
+   "c": "B10",
+   "start": 0,
+   "n": 90,
+   "link": false
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "verified": true,
+ "archive": "c5ec57c189478eff221ce3c9c16b22803a478431cd2324b8c43339916635e960",
+ "frames": 358,
+ "shots": {
+  "C13": {
+   "sha256_decoded_bgr24": "3d5faab5abaae3b1d18312f5e2774b2cff2f380bb96522ecc7954b649ac3710a",
+   "frames": 48
+  },
+  "C14": {
+   "sha256_decoded_bgr24": "bb610425a59bdd563006669cc643834f6e355af614a5b64f967ab7322cdffe85",
+   "frames": 67
+  },
+  "C15": {
+   "sha256_decoded_bgr24": "185e2bc7d927428ca6056b72c2dfaaa9acd0fee6f272f0d3ea086d6e713f7958",
+   "frames": 46
+  },
+  "C16": {
+   "sha256_decoded_bgr24": "a05fc45fd9e377647cd2e9edd1077de4d7953b069f691159d404fad6059e642c",
+   "frames": 79
+  },
+  "D17": {
+   "sha256_decoded_bgr24": "d3dd1eced87ebc106fc128b61d064db6af78e1c4221b6129970e92703ba07f0c",
+   "frames": 64
+  },
+  "D18": {
+   "sha256_decoded_bgr24": "f999a5538b63e26e7bed81c0ea076f4ed928164d3f5345587527a605726b4b65",
+   "frames": 54
+  }
+ },
+ "preview": {
+  "ZH": {
+   "file": "Preview_C13_D18_ZH.mp4",
+   "sha256": "080954cb02346862c47a216f60c60c60f7d373c901e797f73bd2c037ac6c0b0e",
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 1280,
+     "height": 720,
+     "avg_frame_rate": "24/1",
+     "duration": "14.916667",
+     "nb_frames": "358"
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio",
+     "sample_rate": "48000",
+     "channels": 2,
+     "avg_frame_rate": "0/0",
+     "duration": "14.916000",
+     "nb_frames": "701"
+    }
+   ]
+  }
+ },
+ "six_verified": true,
+ "full_hd": "364f9b5a6bd782f58dd603c76d95a179164041bcc49dff3d49f950be34105fe3",
+ "bit_exact": true
+}

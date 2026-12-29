@@ -1,0 +1,46 @@
+{
+ "takes": [
+  {
+   "source": "C_Goodbye.mp4",
+   "sha256": "135334a7339b3f53f822e4f73258e113331e641a79d5670c413ac082bc734f15",
+   "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1024,
+    "height": 576,
+    "avg_frame_rate": "24/1",
+    "duration": "6.083333",
+    "nb_frames": "146"
+   }
+  },
+  {
+   "source": "C_Goodbye_hi.mp4",
+   "sha256": "a586aeb1e2763177088193cf34807e30cc234b71a40dd820a9de5c8a4a3cea4f",
+   "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1536,
+    "height": 864,
+    "avg_frame_rate": "24/1",
+    "duration": "6.083333",
+    "nb_frames": "146"
+   }
+  }
+ ],
+ "shots": [
+  {
+   "c": "C13",
+   "start": 0,
+   "n": 56,
+   "head": 0,
+   "link": false
+  },
+  {
+   "c": "C14",
+   "start": 56,
+   "n": 90,
+   "head": 17,
+   "link": true
+  }
+ ]
+}

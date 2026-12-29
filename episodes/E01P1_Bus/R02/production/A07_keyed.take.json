@@ -1,0 +1,38 @@
+{
+ "takes": [
+  {
+   "source": "A07_keyed.mp4",
+   "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1024,
+    "height": 576,
+    "avg_frame_rate": "24/1",
+    "duration": "2.333333",
+    "nb_frames": "56"
+   },
+   "sha256": "147a732497f53bb91b13aeb7187ce99f03056179f3b49d68b24010ebad52b7d0"
+  },
+  {
+   "source": "A07_keyed_hi.mp4",
+   "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1536,
+    "height": 864,
+    "avg_frame_rate": "24/1",
+    "duration": "2.333333",
+    "nb_frames": "56"
+   },
+   "sha256": "5398b47bbc5ae91d3acd8a1c7052230901be36e5ff65f7cdbca8c5a2d1a77ede"
+  }
+ ],
+ "shots": [
+  {
+   "c": "A07",
+   "start": 0,
+   "n": 56,
+   "link": false
+  }
+ ]
+}

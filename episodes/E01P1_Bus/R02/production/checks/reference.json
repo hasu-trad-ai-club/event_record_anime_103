@@ -1,0 +1,212 @@
+{
+  "approved_K1": {
+    "file": "01.png",
+    "source": "4fc07d1a7406c7723673ec7d24f1381405f0a0721bb8071af95d6571f4972b01",
+    "mouth_h": 0.1444,
+    "score": 0.989,
+    "frontal": 0.954
+  },
+  "approved_K2": {
+    "file": "02.png",
+    "source": "1f3b9c0d69bfc9acd937e2553437a6857cecef791683e6d5f40afc452f1b813d",
+    "mouth_h": 0.0754,
+    "score": 0.963,
+    "frontal": 1.043
+  },
+  "approved_K3": {
+    "file": "03.png",
+    "source": "279645f791f39c19c7647ec31ca070971740dfae89f8e08225e855aa95243abc",
+    "mouth_h": 0.2075,
+    "score": 0.932,
+    "frontal": 1.0
+  },
+  "approved_K4": {
+    "file": "04.png",
+    "source": "538d9eeb27034ef2ee19ed13e5a5c68596fface30ebbb2c2836d6df9f4ba773a",
+    "mouth_h": 0.0831,
+    "score": 0.96,
+    "frontal": 0.935
+  },
+  "approved_K5": {
+    "file": "05.png",
+    "source": "a4a77d62c86c8e740bea33d4ecf17bfa0f82a60657b359c2c36ac2ac12949dd3",
+    "mouth_h": 0.0051,
+    "score": 0.843,
+    "frontal": 1.062
+  },
+  "approved_K6": {
+    "file": "06.png",
+    "source": "39108e9135202f3e2acb1939c6c5c79f8cff554dae6a92a5122f2488a11be697",
+    "mouth_h": 0.1382,
+    "score": 0.7,
+    "frontal": 0.977
+  },
+  "approved_K7": {
+    "file": "07.png",
+    "source": "a0fd0539e62610a6da91c5eae6531b47f3d0c13eaa1d39c7b5d6cba8d45686f3",
+    "mouth_h": 0.0865,
+    "score": 0.858,
+    "frontal": 0.991
+  },
+  "approved_K8": {
+    "file": "08.png",
+    "source": "9e6f2150fa0ba00afb645fb938b09ad03e5ab0e84ae39ed0a16fa74614582a95",
+    "mouth_h": 0.1144,
+    "score": 0.985,
+    "frontal": 1.004
+  },
+  "approved_K9": {
+    "file": "09.png",
+    "source": "ac9fbfc8d2cd2990e16d6b6418969e386061a6d9356d04eb4904c137bd200bc0",
+    "mouth_h": 0.0019,
+    "score": 0.999,
+    "frontal": 1.01
+  },
+  "supplement_K1": {
+    "file": "Asa_K1.png",
+    "source": "2dd5dbccb3b838f9a06def8c73f6635c8adca144b62ebd183f7f5ff53b83a023",
+    "mouth_h": 0.0029,
+    "score": 0.991,
+    "frontal": 0.979
+  },
+  "supplement_K2": {
+    "file": "Asa_K2.png",
+    "source": "8628d31430f1f9d7127ac338806cbdec64632fc0fc59bbbfe740d799c17ec7b5",
+    "mouth_h": 0.0857,
+    "score": 0.965,
+    "frontal": 0.935
+  },
+  "supplement_K3": {
+    "file": "Asa_K3.png",
+    "source": "4afd4fc1e835cf790d304c76cdbbe3ebba93f00275030d7fab7e6e779dd968f4",
+    "mouth_h": 0.0053,
+    "score": 0.953,
+    "frontal": 1.058
+  },
+  "supplement_K4": {
+    "file": "Asa_K4.png",
+    "source": "7d4780c33b9e9856bd9573bd3b63f92af728d01c4748c0716523e5ca97965827",
+    "mouth_h": 0.0464,
+    "score": 0.972,
+    "frontal": 0.949
+  },
+  "supplement_K5": {
+    "file": "Asa_K5.png",
+    "source": "b44404547b30c94faf1144fb4859e654d243d967252c4b965444c1d71444cac9",
+    "mouth_h": 0.0531,
+    "score": 0.972,
+    "frontal": 0.958
+  },
+  "supplement_K6": {
+    "file": "Asa_K6.png",
+    "source": "d00802c17237b054037bf247354b3afc16fda33cca468a49054642d017068008",
+    "mouth_h": 0.004,
+    "score": 0.971,
+    "frontal": 1.0
+  },
+  "approved_S1": {
+    "file": "01.png",
+    "source": "40936e0de49104029cbe58a992cc79ab312f782685c5a24436e070cad0aafbbf",
+    "mouth_h": 0.0029,
+    "score": 0.979,
+    "frontal": 0.987
+  },
+  "approved_S2": {
+    "file": "02.png",
+    "source": "a4776dbbb6d9031ff74bc39096a66aa02152ce706c8a6dc3ac7d63ba520a2133",
+    "mouth_h": 0.0025,
+    "score": 0.979,
+    "frontal": 0.986
+  },
+  "approved_S3": {
+    "file": "03.png",
+    "source": "830d12c0b73033ac29a5a94411ac65a193b6c5405ea81acf94a525976d613de4",
+    "mouth_h": 0.1494,
+    "score": 0.896,
+    "frontal": 0.972
+  },
+  "approved_S4": {
+    "file": "04.png",
+    "source": "a71a57cb6632c9ecae0ad363a7db0f4d25bddf5eb727c74c78a2ed8f4bf3e6c2",
+    "mouth_h": 0.008,
+    "score": 0.963,
+    "frontal": 0.975
+  },
+  "approved_S5": {
+    "file": "05.png",
+    "source": "1845381fd6de727bd3767bbe8825187940493c9c141fe1eda4acdc31ed5c53b4",
+    "mouth_h": 0.218,
+    "score": 0.769,
+    "frontal": 0.977
+  },
+  "approved_S6": {
+    "file": "06.png",
+    "source": "718da4608d0b519943117c792cc9f9139a9bdff4a83db958a63d0eed66e65023",
+    "mouth_h": 0.0674,
+    "score": 0.937,
+    "frontal": 0.978
+  },
+  "approved_S7": {
+    "file": "07.png",
+    "source": "a5826b95b853ecdea1ecd662b68c7869336a9aa1bcf7f06864bc724adeb69c21",
+    "mouth_h": 0.0026,
+    "score": 0.853,
+    "frontal": 1.086
+  },
+  "approved_S8": {
+    "file": "08.png",
+    "source": "140a3f325441337d79b861934e2e0952793d6afd1828d079cae6fc08f6c5dc08",
+    "mouth_h": 0.0052,
+    "score": 0.98,
+    "frontal": 1.084
+  },
+  "approved_S9": {
+    "file": "09.png",
+    "source": "9e704d9045d6f344579bab8e6bbea016efd5a1bfcf271dd6afd546cd958732f7",
+    "mouth_h": 0.1388,
+    "score": 0.981,
+    "frontal": 0.964
+  },
+  "supplement_S1": {
+    "file": "Asa_S1.png",
+    "source": "b28565f72090c88ef3b1328f2759558915e1ff78d2ffe2f97f7ca9fbebfbc134",
+    "mouth_h": 0.056,
+    "score": 0.984,
+    "frontal": 0.949
+  },
+  "supplement_S2": {
+    "file": "Asa_S2.png",
+    "source": "eed14749d7b01cfaee1f3f6d886b622ddab51d57df2269277241e2242f56d9a3",
+    "mouth_h": 0.059,
+    "score": 0.99,
+    "frontal": 0.898
+  },
+  "supplement_S3": {
+    "file": "Asa_S3.png",
+    "source": "0f809884d12d5c6fe014fe5f6363a11e538f8286cc135a7f024a1037ec932c03",
+    "mouth_h": 0.002,
+    "score": 0.973,
+    "frontal": 0.959
+  },
+  "supplement_S4": {
+    "file": "Asa_S4.png",
+    "source": "751c9d07bb749b8288e3d4b2806e057dc942f7c6173e2db0c192c370f04cc3f1",
+    "mouth_h": 0.0025,
+    "score": 0.948,
+    "frontal": 0.936
+  },
+  "supplement_S5": {
+    "file": "Asa_S5.png",
+    "source": "6cd9608d7f27401956e0ee74b523b7d67aa11c5e716f5573d0dc3e0b179bdbea",
+    "mouth_h": 0.0585,
+    "score": 0.966,
+    "frontal": 0.882
+  },
+  "supplement_S6": {
+    "file": "Asa_S6.png",
+    "source": "f16055ae7d92b5f10713cdb629568785d04f8458c66a554fc5b2ce60bb1dd2a7",
+    "mouth_h": 0.0067,
+    "score": 1.011,
+    "frontal": 0.918
+  }
+}

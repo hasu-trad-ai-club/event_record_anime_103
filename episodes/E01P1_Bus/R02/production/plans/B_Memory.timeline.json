@@ -1,0 +1,170 @@
+{
+ "version": 5,
+ "editMode": "segment",
+ "timelineMode": "prompt_batch",
+ "totalFrames": 231,
+ "frameRate": 24,
+ "width": 1024,
+ "height": 576,
+ "refMaxSize": 768,
+ "output": {
+  "mode": "fixed",
+  "aspectRatio": "16:9 (宽屏)",
+  "megapixels": 0.5625,
+  "multiple": 32,
+  "longEdge": 1024,
+  "width": 1024,
+  "height": 576,
+  "maxExportFrames": 0,
+  "exportMode": "all",
+  "audioMode": "source",
+  "continuityEnabled": true,
+  "continuityOverlapFrames": 5,
+  "continuityMode": "guide",
+  "continuityKeepTail": false
+ },
+ "videoClips": [],
+ "video": {
+  "fileName": "",
+  "videoFile": "",
+  "subfolder": "",
+  "type": "input",
+  "frames": [],
+  "frameMap": [],
+  "sourceFrameCount": 231,
+  "deletedSourceRanges": []
+ },
+ "segments": [
+  {
+   "id": "B09",
+   "name": "B09 解放感 · 朝着车窗伸展",
+   "start": 0,
+   "end": 124,
+   "length": 124,
+   "frameCount": 124,
+   "prompt": "日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。画面只有一人。<Picture 1>锁定花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Picture 2>是她说完时的表情上限。<Video 1>提供构图、表演和窗外新绿，线稿完全转成全彩的二维动画，所有画面色彩完整。中景，花帆站在座位前，轻快点一下头说「うん」。她笑着朝车窗的白色晨光舒展双臂，掌心朝外，睁开眼睛，一边说身体很轻松，一边慢慢把手收回。笑意在眼角，脸颊放松。复现<Audio 1>日语对白的节奏和停顿。小口型短开短合，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。浅灰车壁，银窗框，蓝紫座椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。<Picture 3>是花帆的正面服装设定。白领金色双线，领巾扣是带菱格的小金扣，腰带上的两颗小金扣。",
+   "taskType": "r2v — 参考主体生视频(Reference to Video)",
+   "refs": [
+    {
+     "index": 0,
+     "type": "input",
+     "fileName": "Asa_K2.png",
+     "subfolder": "",
+     "imageFile": "Asa_K2.png"
+    },
+    {
+     "index": 1,
+     "type": "input",
+     "fileName": "Asa_K1.png",
+     "subfolder": "",
+     "imageFile": "Asa_K1.png"
+    },
+    {
+     "index": 2,
+     "type": "input",
+     "fileName": "Asa_front_735fce98.png",
+     "subfolder": "",
+     "imageFile": "Asa_front_735fce98.png"
+    }
+   ],
+   "refVideos": [
+    {
+     "index": 0,
+     "type": "input",
+     "fileName": "Asa_B09_v2cell.mp4",
+     "subfolder": "",
+     "videoFile": "Asa_B09_v2cell.mp4",
+     "sourceFrameCount": 124,
+     "frameRate": 24,
+     "width": 640,
+     "height": 360
+    }
+   ],
+   "refAudios": [
+    {
+     "index": 0,
+     "type": "input",
+     "fileName": "Asa_B09.wav",
+     "subfolder": "",
+     "audioFile": "Asa_B09.wav",
+     "durationSec": 5.166666666666667
+    }
+   ],
+   "negativePrompt": "",
+   "continuityFromPrev": false,
+   "asaLead": 0
+  },
+  {
+   "id": "B10",
+   "name": "B10 仓房 · 眼神从窗外移回",
+   "start": 124,
+   "end": 231,
+   "length": 107,
+   "frameCount": 107,
+   "prompt": "切换到新机位，直接从参考视频的第一帧构图开始。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。画面只有一人。<Picture 1>锁定花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Picture 2>是她说完时的表情上限。<Video 1>提供构图、表演和窗外新绿，线稿完全转成全彩的二维动画，所有画面色彩完整。偏右单人近景。花帆垂下眼睫，双手从身边收拢到胸前，像回忆往事，轻声打比喻，说像在仓房里关了许久。末尾合唇短暂停住，目光落向左下方。复现<Audio 1>日语对白的节奏和停顿。小口型短开短合，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。浅灰车壁，银窗框，蓝紫座椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。<Picture 3>是花帆的正面服装设定。白领金色双线，领巾扣是带菱格的小金扣，腰带上的两颗小金扣。",
+   "taskType": "r2v — 参考主体生视频(Reference to Video)",
+   "refs": [
+    {
+     "index": 0,
+     "type": "input",
+     "fileName": "Asa_K3.png",
+     "subfolder": "",
+     "imageFile": "Asa_K3.png"
+    },
+    {
+     "index": 1,
+     "type": "input",
+     "fileName": "Asa_K1.png",
+     "subfolder": "",
+     "imageFile": "Asa_K1.png"
+    },
+    {
+     "index": 2,
+     "type": "input",
+     "fileName": "Asa_front_735fce98.png",
+     "subfolder": "",
+     "imageFile": "Asa_front_735fce98.png"
+    }
+   ],
+   "refVideos": [
+    {
+     "index": 0,
+     "type": "input",
+     "fileName": "Asa_B10_v2cell_head17_timebase.mp4",
+     "subfolder": "",
+     "videoFile": "Asa_B10_v2cell_head17_timebase.mp4",
+     "sourceFrameCount": 107,
+     "frameRate": 24,
+     "width": 640,
+     "height": 360
+    }
+   ],
+   "refAudios": [
+    {
+     "index": 0,
+     "type": "input",
+     "fileName": "Asa_B10_head17.wav",
+     "subfolder": "",
+     "audioFile": "Asa_B10_head17.wav",
+     "durationSec": 4.458333333333333
+    }
+   ],
+   "negativePrompt": "",
+   "continuityFromPrev": true,
+   "asaLead": 17
+  }
+ ],
+ "gen": {
+  "defaultFrameCount": 124
+ },
+ "runSelectEnabled": false,
+ "runSelection": [],
+ "global": {
+  "taskType": "r2v — 参考主体生视频(Reference to Video)",
+  "prompt": "",
+  "refs": [],
+  "refVideos": [],
+  "refAudios": [],
+  "commonEnabled": false
+ }
+}

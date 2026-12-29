@@ -1,0 +1,291 @@
+{
+  "files": {
+    "clean": {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "color_space": "bt709",
+          "avg_frame_rate": "24/1",
+          "duration": "14.916667",
+          "nb_frames": "358"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "14.916000",
+          "nb_frames": "701"
+        }
+      ],
+      "sha256": "1d250c8a76fbb1f9dbeb97db3ed6d1fb04f8857b9c4fe15bebc4022a67235120",
+      "decoded_frames": 358,
+      "luma_range": [
+        131.629375,
+        174.33708333333334
+      ],
+      "offset_samples": 0,
+      "normalized_correlation": 0.9999502301216125
+    },
+    "zh": {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "color_space": "bt709",
+          "avg_frame_rate": "24/1",
+          "duration": "14.916667",
+          "nb_frames": "358"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "14.916000",
+          "nb_frames": "701"
+        }
+      ],
+      "sha256": "5c2d052af32a4e5cbb3d7b9152179838b37e1d30915a070b017e345333582922",
+      "decoded_frames": 358,
+      "luma_range": [
+        132.85059027777777,
+        174.33114583333332
+      ],
+      "offset_samples": 0,
+      "normalized_correlation": 0.9999502301216125
+    },
+    "auto": {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1536,
+          "height": 864,
+          "pix_fmt": "yuv420p",
+          "color_space": "bt709",
+          "avg_frame_rate": "24/1",
+          "duration": "14.916667",
+          "nb_frames": "358"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "14.916000",
+          "nb_frames": "701"
+        }
+      ],
+      "sha256": "1c81afb4f320941a84de69cc9f0db887209f68acb66f8c948d94221e9670ae22",
+      "decoded_frames": 358,
+      "luma_range": [
+        129.478515625,
+        170.80330403645834
+      ],
+      "offset_samples": 0,
+      "normalized_correlation": 0.9999502301216125
+    },
+    "four": {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1168,
+          "pix_fmt": "yuv420p",
+          "color_space": "bt709",
+          "avg_frame_rate": "24/1",
+          "duration": "14.916667",
+          "nb_frames": "358"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "14.916000",
+          "nb_frames": "701"
+        }
+      ],
+      "sha256": "451986a3bcc7495c6a656ed7ba5fa8c01bc5fdfb53a17ad35b224e211e4c97bb",
+      "decoded_frames": 358,
+      "luma_range": [
+        123.69270833333333,
+        161.95217948717948
+      ],
+      "offset_samples": 0,
+      "normalized_correlation": 0.9999502301216125
+    },
+    "context": {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720,
+          "pix_fmt": "yuv420p",
+          "color_space": "bt709",
+          "avg_frame_rate": "24/1",
+          "duration": "67.250000",
+          "nb_frames": "1614"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "67.250000",
+          "nb_frames": "3154"
+        }
+      ],
+      "sha256": "78749b423950f62747c6723112ef2fd8d3e798d9895b3674b0c89e7f45ff7d77",
+      "decoded_frames": 1614,
+      "luma_range": [
+        126.29653426791278,
+        192.66666666666666
+      ]
+    }
+  },
+  "context_offset_search_m3_p3": [
+    15.941338539123535,
+    13.777331352233887,
+    11.087932586669922,
+    6.028378963470459,
+    10.8990478515625,
+    13.540425300598145,
+    15.706385612487793
+  ],
+  "shot_stats": {
+    "C13": {
+      "auto": {
+        "mean_luma": 141.4,
+        "mean_change": 1.58,
+        "peak_change_frame": 2,
+        "peak_change": 6.28,
+        "edge_proxy": 3191.0
+      },
+      "clean": {
+        "mean_luma": 139.6,
+        "mean_change": 1.88,
+        "peak_change_frame": 32,
+        "peak_change": 4.75,
+        "edge_proxy": 1397.7
+      },
+      "caption_max_diff": 1.776
+    },
+    "C14": {
+      "auto": {
+        "mean_luma": 143.0,
+        "mean_change": 2.96,
+        "peak_change_frame": 66,
+        "peak_change": 11.81,
+        "edge_proxy": 3102.8
+      },
+      "clean": {
+        "mean_luma": 142.4,
+        "mean_change": 3.66,
+        "peak_change_frame": 66,
+        "peak_change": 10.76,
+        "edge_proxy": 1329.3
+      },
+      "caption_max_diff": 3.312
+    },
+    "C15": {
+      "auto": {
+        "mean_luma": 162.6,
+        "mean_change": 6.52,
+        "peak_change_frame": 144,
+        "peak_change": 19.97,
+        "edge_proxy": 3673.2
+      },
+      "clean": {
+        "mean_luma": 164.9,
+        "mean_change": 9.03,
+        "peak_change_frame": 142,
+        "peak_change": 20.61,
+        "edge_proxy": 1577.6
+      },
+      "caption_max_diff": 3.717
+    },
+    "C16": {
+      "auto": {
+        "mean_luma": 140.5,
+        "mean_change": 2.16,
+        "peak_change_frame": 220,
+        "peak_change": 9.03,
+        "edge_proxy": 3309.4
+      },
+      "clean": {
+        "mean_luma": 143.2,
+        "mean_change": 2.47,
+        "peak_change_frame": 184,
+        "peak_change": 8.34,
+        "edge_proxy": 1438.9
+      },
+      "caption_max_diff": 3.507
+    },
+    "D17": {
+      "auto": {
+        "mean_luma": 132.9,
+        "mean_change": 5.73,
+        "peak_change_frame": 256,
+        "peak_change": 15.12,
+        "edge_proxy": 2952.4
+      },
+      "clean": {
+        "mean_luma": 135.1,
+        "mean_change": 7.77,
+        "peak_change_frame": 289,
+        "peak_change": 12.99,
+        "edge_proxy": 1328.7
+      },
+      "caption_max_diff": 7.169
+    },
+    "D18": {
+      "auto": {
+        "mean_luma": 152.0,
+        "mean_change": 7.4,
+        "peak_change_frame": 340,
+        "peak_change": 35.24,
+        "edge_proxy": 2185.8
+      },
+      "clean": {
+        "mean_luma": 158.2,
+        "mean_change": 10.8,
+        "peak_change_frame": 339,
+        "peak_change": 28.01,
+        "edge_proxy": 1058.2
+      },
+      "caption_max_diff": 3.372
+    }
+  },
+  "baseline_changed_nodes": [
+    "1",
+    "17"
+  ],
+  "limits": [
+    {
+      "ram_available_min_mib": 25777,
+      "vram_free_min_mib": 6926,
+      "gpu_peak_pct": 100
+    },
+    {
+      "ram_available_min_mib": 28104,
+      "vram_free_min_mib": 8109,
+      "gpu_peak_pct": 100
+    }
+  ]
+}

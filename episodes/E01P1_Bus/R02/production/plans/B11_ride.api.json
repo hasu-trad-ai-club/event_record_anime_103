@@ -1,0 +1,402 @@
+{
+ "1": {
+  "class_type": "UNETLoader",
+  "inputs": {
+   "unet_name": "Minimax-h3_Singularity_ref2va_v3_pruned_int8.safetensors",
+   "weight_dtype": "default"
+  }
+ },
+ "2": {
+  "class_type": "MiniMaxH3MemoryEfficientSageAttentionPatch",
+  "inputs": {
+   "model": [
+    "18",
+    0
+   ]
+  }
+ },
+ "4": {
+  "class_type": "CLIPLoader",
+  "inputs": {
+   "clip_name": "qwen3vl_32b_minimax_h3_ultra_uncensored_heretic_int8_convrot.safetensors",
+   "type": "minimax",
+   "device": "default"
+  }
+ },
+ "5": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+  }
+ },
+ "10": {
+  "class_type": "KSamplerSelect",
+  "inputs": {
+   "sampler_name": "res_multistep"
+  }
+ },
+ "11": {
+  "class_type": "BasicScheduler",
+  "inputs": {
+   "model": [
+    "61",
+    0
+   ],
+   "scheduler": "simple",
+   "steps": 4,
+   "denoise": 1.0
+  }
+ },
+ "12": {
+  "class_type": "RandomNoise",
+  "inputs": {
+   "noise_seed": 728824277
+  }
+ },
+ "13": {
+  "class_type": "BasicGuider",
+  "inputs": {
+   "model": [
+    "61",
+    0
+   ],
+   "conditioning": [
+    "53",
+    0
+   ]
+  }
+ },
+ "14": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "12",
+    0
+   ],
+   "guider": [
+    "13",
+    0
+   ],
+   "sampler": [
+    "10",
+    0
+   ],
+   "sigmas": [
+    "11",
+    0
+   ],
+   "latent_image": [
+    "9",
+    1
+   ]
+  }
+ },
+ "15": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "14",
+    0
+   ],
+   "vae": [
+    "5",
+    0
+   ]
+  }
+ },
+ "16": {
+  "class_type": "CreateVideo",
+  "inputs": {
+   "images": [
+    "15",
+    0
+   ],
+   "fps": 24,
+   "bit_depth": 8,
+   "color_space": "sRGB"
+  }
+ },
+ "17": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "video": [
+    "16",
+    0
+   ],
+   "format": "mp4",
+   "codec": "h264",
+   "filename_prefix": "video/Hasu_Asa/B11_ride"
+  }
+ },
+ "60": {
+  "class_type": "MiniMaxLowVRAMAttention",
+  "inputs": {
+   "model": [
+    "2",
+    0
+   ],
+   "head_chunks": 14
+  }
+ },
+ "61": {
+  "class_type": "MiniMaxChunkFeedForward",
+  "inputs": {
+   "model": [
+    "60",
+    0
+   ],
+   "chunks": 16,
+   "seq_threshold": 4096
+  }
+ },
+ "18": {
+  "class_type": "LoraLoaderModelOnly",
+  "inputs": {
+   "model": [
+    "1",
+    0
+   ],
+   "lora_name": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+   "strength_model": 1.0
+  }
+ },
+ "7": {
+  "class_type": "LoadVideo",
+  "inputs": {
+   "file": "Asa_B11_v2cell.mp4"
+  }
+ },
+ "8": {
+  "class_type": "GetVideoComponents",
+  "inputs": {
+   "video": [
+    "7",
+    0
+   ]
+  }
+ },
+ "9": {
+  "class_type": "MiniMaxH3ReferenceToVideo",
+  "inputs": {
+   "clip": [
+    "4",
+    0
+   ],
+   "vae": [
+    "5",
+    0
+   ],
+   "prompt": "日系二维手绘动画，固定摄影机。清晨接驳巴士内，朝下的静物插入镜头。保持参考构图，<Picture 1>和<Video 1>仅提供座椅扶手的空间关系。蓝紫绒面上完整镶嵌着一块红色矩形铭牌，和底座严丝合缝始终紧贴在一起，尺寸、位置和颜色不变。右侧米色针织袖口自然垂下。只有窗外树叶向左掠过，淡淡的叶影扫过扶手，天光清澈，整体保持明亮。",
+   "width": 1024,
+   "height": 576,
+   "length": 39,
+   "ref_image_size": "match",
+   "ref_videos.ref_video_0": [
+    "8",
+    0
+   ],
+   "ref_images.ref_image_0": [
+    "30",
+    0
+   ]
+  }
+ },
+ "6": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+  }
+ },
+ "51": {
+  "class_type": "LoadAudio",
+  "inputs": {
+   "audio": "Asa_B11.wav"
+  }
+ },
+ "52": {
+  "class_type": "MiniMaxH3AddGuide",
+  "inputs": {
+   "positive": [
+    "9",
+    0
+   ],
+   "latent": [
+    "9",
+    1
+   ],
+   "frame_idx": 0,
+   "audio": [
+    "51",
+    0
+   ],
+   "audio_vae": [
+    "6",
+    0
+   ]
+  }
+ },
+ "80": {
+  "class_type": "LatentUpscaleModelLoader",
+  "inputs": {
+   "model_name": "minimax_h3_latent_upscaler_3d_v1_bf16.safetensors"
+  }
+ },
+ "81": {
+  "class_type": "MiniMaxH3LatentUpscaleWithModel",
+  "inputs": {
+   "model": [
+    "80",
+    0
+   ],
+   "samples": [
+    "14",
+    0
+   ],
+   "width": 1536,
+   "height": 864
+  }
+ },
+ "85": {
+  "class_type": "BasicGuider",
+  "inputs": {
+   "model": [
+    "61",
+    0
+   ],
+   "conditioning": [
+    "84",
+    0
+   ]
+  }
+ },
+ "86": {
+  "class_type": "ManualSigmas",
+  "inputs": {
+   "sigmas": "0.28, 0.13, 0.0"
+  }
+ },
+ "87": {
+  "class_type": "RandomNoise",
+  "inputs": {
+   "noise_seed": 728824278
+  }
+ },
+ "88": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "87",
+    0
+   ],
+   "guider": [
+    "85",
+    0
+   ],
+   "sampler": [
+    "10",
+    0
+   ],
+   "sigmas": [
+    "86",
+    0
+   ],
+   "latent_image": [
+    "81",
+    0
+   ]
+  }
+ },
+ "89": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "88",
+    0
+   ],
+   "vae": [
+    "5",
+    0
+   ]
+  }
+ },
+ "90": {
+  "class_type": "CreateVideo",
+  "inputs": {
+   "images": [
+    "89",
+    0
+   ],
+   "fps": 24,
+   "bit_depth": 8,
+   "color_space": "sRGB"
+  }
+ },
+ "91": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "video": [
+    "90",
+    0
+   ],
+   "format": "mp4",
+   "codec": "h264",
+   "filename_prefix": "video/Hasu_Asa/B11_ride_hi"
+  }
+ },
+ "30": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "Asa_B11_layout_a8b5e959.png"
+  }
+ },
+ "39": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "Asa_B11_morning_B11_0.png"
+  }
+ },
+ "53": {
+  "class_type": "MiniMaxH3AddGuide",
+  "inputs": {
+   "positive": [
+    "52",
+    0
+   ],
+   "latent": [
+    "9",
+    1
+   ],
+   "image": [
+    "39",
+    0
+   ],
+   "vae": [
+    "5",
+    0
+   ],
+   "frame_idx": 15
+  }
+ },
+ "84": {
+  "class_type": "MiniMaxH3AddGuide",
+  "inputs": {
+   "positive": [
+    "52",
+    0
+   ],
+   "latent": [
+    "81",
+    0
+   ],
+   "image": [
+    "39",
+    0
+   ],
+   "vae": [
+    "5",
+    0
+   ],
+   "frame_idx": 15
+  }
+ }
+}

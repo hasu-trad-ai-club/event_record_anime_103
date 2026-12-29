@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "organization": "hasu-trad-ai-club",
+  "scope": "E01P1_Bus",
+  "repositories": {
+    "hasu_pipeline": "26f1188921be887e603427728cd63c2a2884a1fa",
+    "hasu_art_library": "721653306673ad1373966831e036260e707b9e2c"
+  },
+  "recorded_at": "2026-12-29",
+  "art_base": {
+    "revision": "winter_v02",
+    "commit": "315eeb629258cfd5ba50100e85cc4fd4f3000beb"
+  },
+  "art_supplement": {
+    "revision": "winter_v02/dialogue_r02",
+    "status": "review",
+    "manifest": "styles/winter_v02/dialogue_r02/catalog.json",
+    "sha256": "24853b1ee651fcb0f317ce58a85e12b343391de7f5538e2160ad520bbd4aa31f"
+  },
+  "profile": {
+    "path": "profiles/h3-sv3-motion.json",
+    "sha256": "71261ab5c9e060312136f92567631c06d2be33dbc44c4e46979b0bc420151176"
+  },
+  "comfyui": "0.45.2",
+  "nodes": [
+    "comfyui-KJNodes",
+    "ComfyUI_MiniMaxH3_Director"
+  ],
+  "timebase": {
+    "fps": [
+      24,
+      1
+    ],
+    "sample_rate": 48000,
+    "source_range": [
+      762,
+      2376
+    ],
+    "highlight_range": [
+      858,
+      1216
+    ]
+  },
+  "notes": "本次归档与校验的仓库版本，保留 R02 原始生成参数。节点版本以已有安装为准。"
+}

@@ -1,0 +1,38 @@
+{
+ "takes": [
+  {
+   "source": "E23_introduce.mp4",
+   "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1024,
+    "height": 576,
+    "avg_frame_rate": "24/1",
+    "duration": "3.041667",
+    "nb_frames": "73"
+   },
+   "sha256": "cb2cca8dec11d4b8e3874dd13d69427193b15a48e38729d84ae9105db35442d1"
+  },
+  {
+   "source": "E23_introduce_hi.mp4",
+   "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1536,
+    "height": 864,
+    "avg_frame_rate": "24/1",
+    "duration": "3.041667",
+    "nb_frames": "73"
+   },
+   "sha256": "ddefb9fe9927b70468332ff62bbfd6bf2c67d57c99cd345864c1db5f3c1b44af"
+  }
+ ],
+ "shots": [
+  {
+   "c": "E23",
+   "start": 0,
+   "n": 73,
+   "link": false
+  }
+ ]
+}

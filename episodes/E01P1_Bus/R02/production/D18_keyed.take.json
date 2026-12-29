@@ -1,0 +1,38 @@
+{
+ "takes": [
+  {
+   "source": "D18_keyed.mp4",
+   "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1024,
+    "height": 576,
+    "avg_frame_rate": "24/1",
+    "duration": "2.333333",
+    "nb_frames": "56"
+   },
+   "sha256": "50d445b9fc8daa301eca586349d758491ed4e8b8a5dd38e3d8077432587f5d06"
+  },
+  {
+   "source": "D18_keyed_hi.mp4",
+   "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1536,
+    "height": 864,
+    "avg_frame_rate": "24/1",
+    "duration": "2.333333",
+    "nb_frames": "56"
+   },
+   "sha256": "3b4162db11f5477d55b4cb9d07bd0b55f658b1d2a22c827b7d3df821b6a69d57"
+  }
+ ],
+ "shots": [
+  {
+   "c": "D18",
+   "start": 0,
+   "n": 56,
+   "link": false
+  }
+ ]
+}

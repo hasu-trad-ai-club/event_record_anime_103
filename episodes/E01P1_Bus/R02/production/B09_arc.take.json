@@ -1,0 +1,38 @@
+{
+ "takes": [
+  {
+   "source": "B09_arc.mp4",
+   "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1024,
+    "height": 576,
+    "avg_frame_rate": "24/1",
+    "duration": "5.166667",
+    "nb_frames": "124"
+   },
+   "sha256": "47b1d9260b9513a6df3fb86f7c9ecba892532e72e95b1073c9923c2bfa993de0"
+  },
+  {
+   "source": "B09_arc_hi.mp4",
+   "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1536,
+    "height": 864,
+    "avg_frame_rate": "24/1",
+    "duration": "5.166667",
+    "nb_frames": "124"
+   },
+   "sha256": "6ce5adc823ab7b0fa78868234ffcbbcbb7de2cc4361e96b98f812822557e0e77"
+  }
+ ],
+ "shots": [
+  {
+   "c": "B09",
+   "start": 0,
+   "n": 124,
+   "link": false
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "takes": [
+  {
+   "source": "E_Seat.mp4",
+   "sha256": "850d382cd2ce65b256323faa1c1bf5542b37a207925f42d1a783ef402ddaf4e6",
+   "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1024,
+    "height": 576,
+    "avg_frame_rate": "24/1",
+    "duration": "6.791667",
+    "nb_frames": "163"
+   }
+  },
+  {
+   "source": "E_Seat_hi.mp4",
+   "sha256": "fa9203a9ade24ffac891c3bd67ea16f7748548ea588c8b4b804dee9cdea09aab",
+   "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1536,
+    "height": 864,
+    "avg_frame_rate": "24/1",
+    "duration": "6.791667",
+    "nb_frames": "163"
+   }
+  }
+ ],
+ "shots": [
+  {
+   "c": "E21",
+   "start": 0,
+   "n": 56,
+   "head": 0,
+   "link": false
+  },
+  {
+   "c": "E22",
+   "start": 56,
+   "n": 107,
+   "head": 17,
+   "link": true
+  }
+ ]
+}

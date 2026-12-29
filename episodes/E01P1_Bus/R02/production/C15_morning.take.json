@@ -1,0 +1,38 @@
+{
+ "takes": [
+  {
+   "source": "C15_morning.mp4",
+   "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1024,
+    "height": 576,
+    "avg_frame_rate": "24/1",
+    "duration": "2.333333",
+    "nb_frames": "56"
+   },
+   "sha256": "60aeb1c72a5119a9f6932223bba89c3c4ffb639074df380b17f9e12701022959"
+  },
+  {
+   "source": "C15_morning_hi.mp4",
+   "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1536,
+    "height": 864,
+    "avg_frame_rate": "24/1",
+    "duration": "2.333333",
+    "nb_frames": "56"
+   },
+   "sha256": "51bec804b9ba45e0a97145d8f1017df8229501e872a0027d323934350a469cd8"
+  }
+ ],
+ "shots": [
+  {
+   "c": "C15",
+   "start": 0,
+   "n": 56,
+   "link": false
+  }
+ ]
+}

@@ -1,0 +1,3446 @@
+{
+  "id": "36a798d2-63a9-5c0c-ba5a-95c33db42af6",
+  "revision": 1,
+  "last_node_id": 65,
+  "last_link_id": 33,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "UNETLoader",
+      "pos": [
+        40,
+        110
+      ],
+      "size": [
+        478,
+        90
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "showAdvanced": null,
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "unet_name",
+          "locked": null,
+          "name": "unet_name",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "COMBO",
+          "widget": {
+            "name": "unet_name"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "weight_dtype",
+          "locked": null,
+          "name": "weight_dtype",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "COMBO",
+          "widget": {
+            "name": "weight_dtype"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "MODEL",
+          "locked": null,
+          "name": "MODEL",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "MODEL",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            1
+          ]
+        }
+      ],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "cnr_id": "comfy-core",
+        "ver": "0.45.2",
+        "Node name for S&R": "UNETLoader"
+      },
+      "widgets_values": [
+        "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "default"
+      ],
+      "widgets_values_named": {
+        "unet_name": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "weight_dtype": "default"
+      },
+      "title": "H3   /   Ref2VA 模型",
+      "color": "#2f4961",
+      "bgcolor": "#1d3041"
+    },
+    {
+      "id": 2,
+      "type": "MiniMaxH3MemoryEfficientSageAttentionPatch",
+      "pos": [
+        40,
+        308
+      ],
+      "size": [
+        478,
+        42
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "showAdvanced": null,
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "model",
+          "locked": null,
+          "name": "model",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "MODEL",
+          "pos": null,
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "model",
+          "locked": null,
+          "name": "model",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "MODEL",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            2
+          ]
+        }
+      ],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "cnr_id": "comfyui-kjnodes",
+        "ver": "073efb07419f56cc714e099a82e49fbc23ad9263",
+        "Node name for S&R": "MiniMaxH3MemoryEfficientSageAttentionPatch"
+      },
+      "title": "Sage Attention   /   显存优化",
+      "color": "#2f4961",
+      "bgcolor": "#1d3041"
+    },
+    {
+      "id": 3,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        40,
+        455
+      ],
+      "size": [
+        478,
+        98
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "showAdvanced": null,
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "model",
+          "locked": null,
+          "name": "model",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "MODEL",
+          "pos": null,
+          "link": 2
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "lora_name",
+          "locked": null,
+          "name": "lora_name",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "COMBO",
+          "widget": {
+            "name": "lora_name"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "strength_model",
+          "locked": null,
+          "name": "strength_model",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "FLOAT",
+          "widget": {
+            "name": "strength_model"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "MODEL",
+          "locked": null,
+          "name": "MODEL",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "MODEL",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            3
+          ]
+        }
+      ],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "cnr_id": "comfy-core",
+        "ver": "0.45.2",
+        "Node name for S&R": "LoraLoaderModelOnly"
+      },
+      "widgets_values": [
+        "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+        0.85
+      ],
+      "widgets_values_named": {
+        "lora_name": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+        "strength_model": 0.85
+      },
+      "title": "Turbo LoRA   /   0.85",
+      "color": "#2f4961",
+      "bgcolor": "#1d3041"
+    },
+    {
+      "id": 4,
+      "type": "CLIPLoader",
+      "pos": [
+        40,
+        1010
+      ],
+      "size": [
+        478,
+        120
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "showAdvanced": null,
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "clip_name",
+          "locked": null,
+          "name": "clip_name",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "COMBO",
+          "widget": {
+            "name": "clip_name"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "type",
+          "locked": null,
+          "name": "type",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "COMBO",
+          "widget": {
+            "name": "type"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "device",
+          "locked": null,
+          "name": "device",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "device"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "CLIP",
+          "locked": null,
+          "name": "CLIP",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "CLIP",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            6
+          ]
+        }
+      ],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "cnr_id": "comfy-core",
+        "ver": "0.45.2",
+        "Node name for S&R": "CLIPLoader"
+      },
+      "widgets_values": [
+        "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "minimax",
+        "default"
+      ],
+      "widgets_values_named": {
+        "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "type": "minimax",
+        "device": "default"
+      },
+      "title": "Qwen3-VL   /   提示词编码",
+      "color": "#2f4961",
+      "bgcolor": "#1d3041"
+    },
+    {
+      "id": 5,
+      "type": "VAELoader",
+      "pos": [
+        40,
+        670
+      ],
+      "size": [
+        478,
+        70
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "showAdvanced": null,
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "vae_name",
+          "locked": null,
+          "name": "vae_name",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "COMBO",
+          "widget": {
+            "name": "vae_name"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "VAE",
+          "locked": null,
+          "name": "VAE",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "VAE",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            4
+          ]
+        }
+      ],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "cnr_id": "comfy-core",
+        "ver": "0.45.2",
+        "Node name for S&R": "VAELoader"
+      },
+      "widgets_values": [
+        "minimax_h3_video_vae_int8_convrot.safetensors"
+      ],
+      "widgets_values_named": {
+        "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+      },
+      "title": "视频 VAE",
+      "color": "#2f4961",
+      "bgcolor": "#1d3041"
+    },
+    {
+      "id": 6,
+      "type": "VAELoader",
+      "pos": [
+        40,
+        840
+      ],
+      "size": [
+        478,
+        70
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "showAdvanced": null,
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "vae_name",
+          "locked": null,
+          "name": "vae_name",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "COMBO",
+          "widget": {
+            "name": "vae_name"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "VAE",
+          "locked": null,
+          "name": "VAE",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "VAE",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            5
+          ]
+        }
+      ],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "cnr_id": "comfy-core",
+        "ver": "0.45.2",
+        "Node name for S&R": "VAELoader"
+      },
+      "widgets_values": [
+        "minimax_h3_audio_vae_fp32.safetensors"
+      ],
+      "widgets_values_named": {
+        "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+      },
+      "title": "音频 VAE",
+      "color": "#2f4961",
+      "bgcolor": "#1d3041"
+    },
+    {
+      "id": 10,
+      "type": "MiniMaxH3Director",
+      "pos": [
+        682,
+        110
+      ],
+      "size": [
+        1144,
+        1610
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "showAdvanced": null,
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "model",
+          "locked": null,
+          "name": "model",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "MODEL",
+          "pos": null,
+          "link": 3
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "video_vae",
+          "locked": null,
+          "name": "video_vae",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "VAE",
+          "pos": null,
+          "link": 4
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "audio_vae",
+          "locked": null,
+          "name": "audio_vae",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "VAE",
+          "pos": null,
+          "link": 5
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "clip",
+          "locked": null,
+          "name": "clip",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "CLIP",
+          "pos": null,
+          "link": 6
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "i2v_groups",
+          "locked": null,
+          "name": "i2v_groups",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "MMX_DIR_GROUP",
+          "pos": null,
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "r2v_groups",
+          "locked": null,
+          "name": "r2v_groups",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "MMX_DIR_GROUP",
+          "pos": null,
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "semantic_bridge",
+          "locked": null,
+          "name": "semantic_bridge",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "MMX_DIR_SEMANTIC_BRIDGE",
+          "pos": null,
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "selflift",
+          "locked": null,
+          "name": "selflift",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "MMX_DIR_SELFLIFT",
+          "pos": null,
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "refine",
+          "locked": null,
+          "name": "refine",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "MMX_DIR_REFINE",
+          "pos": null,
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "face_refine",
+          "locked": null,
+          "name": "face_refine",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "MMX_DIR_FACE_REFINE",
+          "pos": null,
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "sigmas",
+          "locked": null,
+          "name": "sigmas",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "SIGMAS",
+          "pos": null,
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "task_type",
+          "locked": null,
+          "name": "task_type",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "COMBO",
+          "widget": {
+            "name": "task_type"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "global_prompt",
+          "locked": null,
+          "name": "global_prompt",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "STRING",
+          "widget": {
+            "name": "global_prompt"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "bd_grp_sample",
+          "locked": null,
+          "name": "bd_grp_sample",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "BDGROUP",
+          "widget": {
+            "name": "bd_grp_sample"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "cfg",
+          "locked": null,
+          "name": "cfg",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "FLOAT",
+          "widget": {
+            "name": "cfg"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "seed",
+          "locked": null,
+          "name": "seed",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "frame_rate",
+          "locked": null,
+          "name": "frame_rate",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "FLOAT",
+          "widget": {
+            "name": "frame_rate"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "width",
+          "locked": null,
+          "name": "width",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "height",
+          "locked": null,
+          "name": "height",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "ref_max_size",
+          "locked": null,
+          "name": "ref_max_size",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "INT",
+          "widget": {
+            "name": "ref_max_size"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "total_frames",
+          "locked": null,
+          "name": "total_frames",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "INT",
+          "widget": {
+            "name": "total_frames"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "timeline_data",
+          "locked": null,
+          "name": "timeline_data",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "STRING",
+          "widget": {
+            "name": "timeline_data"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "bd_grp_advanced",
+          "locked": null,
+          "name": "bd_grp_advanced",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "BDGROUP",
+          "widget": {
+            "name": "bd_grp_advanced"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "steps",
+          "locked": null,
+          "name": "steps",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "INT",
+          "widget": {
+            "name": "steps"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "sampler",
+          "locked": null,
+          "name": "sampler",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "sampler"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "scheduler",
+          "locked": null,
+          "name": "scheduler",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "scheduler"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "shift_video",
+          "locked": null,
+          "name": "shift_video",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "FLOAT",
+          "widget": {
+            "name": "shift_video"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "shift_audio",
+          "locked": null,
+          "name": "shift_audio",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "FLOAT",
+          "widget": {
+            "name": "shift_audio"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "bd_grp_perf",
+          "locked": null,
+          "name": "bd_grp_perf",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "BDGROUP",
+          "widget": {
+            "name": "bd_grp_perf"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "clear_vram_between_segments",
+          "locked": null,
+          "name": "clear_vram_between_segments",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "clear_vram_between_segments"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "clear_vram_before_refine",
+          "locked": null,
+          "name": "clear_vram_before_refine",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "clear_vram_before_refine"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "clear_vram_before_face_refine",
+          "locked": null,
+          "name": "clear_vram_before_face_refine",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "clear_vram_before_face_refine"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "export_source_images",
+          "locked": null,
+          "name": "export_source_images",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "export_source_images"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "export_pre_face_refine",
+          "locked": null,
+          "name": "export_pre_face_refine",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "export_pre_face_refine"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "images",
+          "locked": null,
+          "name": "images",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 6,
+          "type": "IMAGE",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "audio",
+          "locked": null,
+          "name": "audio",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 6,
+          "type": "AUDIO",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            21,
+            22,
+            23,
+            24
+          ]
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "fps",
+          "locked": null,
+          "name": "fps",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "FLOAT",
+          "pos": null,
+          "slot_index": null,
+          "links": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "frame_count",
+          "locked": null,
+          "name": "frame_count",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "INT",
+          "pos": null,
+          "slot_index": null,
+          "links": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "source_images",
+          "locked": null,
+          "name": "source_images",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 6,
+          "type": "IMAGE",
+          "pos": null,
+          "slot_index": null,
+          "links": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "report",
+          "locked": null,
+          "name": "report",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "STRING",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            7
+          ]
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "images_pre_refine",
+          "locked": null,
+          "name": "images_pre_refine",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 6,
+          "type": "IMAGE",
+          "pos": null,
+          "slot_index": null,
+          "links": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "images_pre_face_refine",
+          "locked": null,
+          "name": "images_pre_face_refine",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 6,
+          "type": "IMAGE",
+          "pos": null,
+          "slot_index": null,
+          "links": null
+        }
+      ],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "cnr_id": "minimax-h3-director",
+        "ver": "576424fb252b2b4a538e792027f7db1a5ef376e4",
+        "Node name for S&R": "MiniMaxH3Director"
+      },
+      "widgets_values": [
+        "r2v — 参考主体生视频(Reference to Video)",
+        "<Picture 1>是花帆，杏桃色齐肩发，浅薄荷蓝兔耳形发夹，绿眼，酒红色长袖水手服，白领双道金线和红领巾。<Picture 2>是沙耶香，靛蓝低双马尾，浅蓝丝带，蓝眼，同款校服外穿敞开的米杏开衫。两人同乘春日金泽市内巴士，只有这两人。花帆始终站在画面右侧大窗前。沙耶香在左侧小窗和橙杆旁。<Picture 3>是车厢透视与光影参考。",
+        "采样设置",
+        1.0,
+        817630,
+        "fixed",
+        24.0,
+        864,
+        480,
+        864,
+        275,
+        "{\"version\": 5, \"editMode\": \"segment\", \"timelineMode\": \"prompt_batch\", \"frameRate\": 24, \"width\": 864, \"height\": 480, \"refMaxSize\": 864, \"videoClips\": [], \"video\": {\"fileName\": \"\", \"videoFile\": \"\", \"type\": \"input\", \"frames\": [], \"frameMap\": [], \"subfolder\": \"\"}, \"output\": {\"mode\": \"fixed\", \"longEdge\": 864, \"width\": 864, \"height\": 480, \"exportMode\": \"all\", \"maxExportFrames\": 0, \"continuityEnabled\": false, \"continuityOverlapFrames\": 22}, \"segments\": [{\"id\": \"bus1\", \"start\": 0, \"frameCount\": 56, \"length\": 56, \"durationSec\": 1.9166666666666667, \"taskType\": \"r2v — 参考主体生视频(Reference to Video)\", \"prompt\": \"从画面右侧花帆肩膀斜后上方向下俯拍。右前景的杏发花帆站在大窗前，双手一直交握在白色衣领下方，安静地垂眼看着左边的同伴，嘴唇合拢。蓝发沙耶香坐在左端按钮旁，双手并在膝上。只有她一人开口。先歪着头仰看花帆的脸，0.5 秒她小声说「そうですか。」嘴唇由小圆变扁，轻启两次，说完合上。1.5 秒时笑意收住，两眼垂向膝盖，脸随目光低下，下巴微收，肩头刚开始前倾就保持坐姿，准备起身。\\n春日金泽，日系二维手绘动画，纤细的线、两层赛璐璐明暗。近树掠过车窗，远山缓缓移动。固定单一机位，无切镜、字幕、水印、第三人。<Audio 1>完整使用原速日语对白和车内环境声，台词每次停顿都合嘴，表演按人声节拍进行。\", \"negativePrompt\": \"\", \"refs\": [{\"index\": 0, \"imageFile\": \"Bus_H3_native24_817630/K.png\", \"type\": \"input\", \"fileName\": \"K.png\"}, {\"index\": 1, \"imageFile\": \"Bus_H3_native24_817630/S.png\", \"type\": \"input\", \"fileName\": \"S.png\"}, {\"index\": 2, \"imageFile\": \"Bus_H3_native24_817630/Stop.png\", \"type\": \"input\", \"fileName\": \"Stop.png\"}], \"refAudios\": [{\"index\": 0, \"audioFile\": \"Bus_H3_native24_817630/C1.wav\", \"type\": \"input\", \"fileName\": \"C1.wav\"}], \"referenceVideo\": {}, \"refVideos\": [], \"continuousReference\": false}, {\"id\": \"bus2\", \"start\": 56, \"frameCount\": 73, \"length\": 73, \"durationSec\": 2.875, \"taskType\": \"r2v — 参考主体生视频(Reference to Video)\", \"prompt\": \"从花帆肩后略偏右侧的过道斜拍，花帆的杏色侧脸和双手在右前景。她站在右边大窗旁，双手一直交握在胸前，嘴唇合拢。左侧的蓝发少女沙耶香坐在小窗下的长椅左端，开场她已经低下头、上身微向前倾。双腿伸直从椅子上迅速站起来，镜头跟着她的脸向上摇。只有蓝发沙耶香说话。她一边起身一边转头朝向画面右边的花帆，露出<Picture 4>的侧脸，站起的同时就用清澈冷静的少女音连贯地说「では、私はこれで。」说话时唇形有小幅度抑扬变化。两人眼睛齐平。她把一只手抬到两个人之间，掌心朝右向花帆告辞，说完闭上嘴巴，表情平静。一直站在左边，末尾垂下手。单镜头，无切镜或字幕。\\\\n自然的日系二维手绘动画，纤细柔和的线条和清爽赛璐璐平涂，窗外近树掠过，光线从窗边投下。<Audio 1>中的日语对白只由左侧沙耶香说出一次，逐字跟随其原声与停顿，保持原声的语气、音色和配乐。\", \"negativePrompt\": \"\", \"refs\": [{\"index\": 0, \"imageFile\": \"Bus_H3_native24_817630/Kside.png\", \"type\": \"input\", \"fileName\": \"Kside.png\"}, {\"index\": 1, \"imageFile\": \"Bus_H3_native24_817630/S.png\", \"type\": \"input\", \"fileName\": \"S.png\"}, {\"index\": 2, \"imageFile\": \"Bus_H3_native24_817630/Sbench.png\", \"type\": \"input\", \"fileName\": \"Sbench.png\"}, {\"index\": 3, \"imageFile\": \"Bus_H3_native24_817630/Sside.png\", \"type\": \"input\", \"fileName\": \"Sside.png\"}], \"refAudios\": [{\"index\": 0, \"audioFile\": \"Bus_H3_native24_817630/C2.wav\", \"type\": \"input\", \"fileName\": \"C2.wav\"}], \"referenceVideo\": {}, \"refVideos\": [], \"continuousReference\": false}, {\"id\": \"bus3\", \"start\": 129, \"frameCount\": 56, \"length\": 56, \"durationSec\": 1.9166666666666667, \"taskType\": \"r2v — 参考主体生视频(Reference to Video)\", \"prompt\": \"两人都已在窗前站定。越过沙耶香左肩看花帆，前景虚焦的深蓝发梢和米色肩膀紧贴左画边，花帆在画面右侧胸上近景。花帆直视左边同高的同伴，开始双手合在衣领下，眉毛突然抬起。只有花帆开口。她在0.3秒睁大眼急喊「待って！」双手瞬间分开往下落。刚刚闭了一下嘴，马上在第1秒侧头望左追问「どこ行くの？」张口、收圆、合上。语速快，神情是意外和挽留。到1.7秒她已经合上嘴，双手落在身体两侧，保持眼神。<Picture 4>参考她的眼睛和发夹，眉心放松。\\n春日金泽，日系二维手绘动画，纤细的线、两层赛璐璐明暗。近树掠过车窗，远山缓缓移动。固定单一机位，无切镜、字幕、水印、第三人。<Audio 1>完整使用原速日语对白和车内环境声，台词每次停顿都合嘴，表演按人声节拍进行。\", \"negativePrompt\": \"\", \"refs\": [{\"index\": 0, \"imageFile\": \"Bus_H3_native24_817630/K.png\", \"type\": \"input\", \"fileName\": \"K.png\"}, {\"index\": 1, \"imageFile\": \"Bus_H3_native24_817630/S.png\", \"type\": \"input\", \"fileName\": \"S.png\"}, {\"index\": 2, \"imageFile\": \"Bus_H3_native24_817630/Kwindow.png\", \"type\": \"input\", \"fileName\": \"Kwindow.png\"}, {\"index\": 3, \"imageFile\": \"Bus_H3_native24_817630/Klook.png\", \"type\": \"input\", \"fileName\": \"Klook.png\"}], \"refAudios\": [{\"index\": 0, \"audioFile\": \"Bus_H3_native24_817630/B3.wav\", \"type\": \"input\", \"fileName\": \"B3.wav\"}], \"referenceVideo\": {}, \"refVideos\": [], \"continuousReference\": false}, {\"id\": \"bus4\", \"start\": 185, \"frameCount\": 90, \"length\": 90, \"durationSec\": 3.2916666666666665, \"taskType\": \"r2v — 参考主体生视频(Reference to Video)\", \"prompt\": \"严格沿用<Picture 3>向右延伸的低角度透视，左边缘是一根近处虚焦的橙色扶杆，顶杆与吊环从左上斜向右下方消失，近处左边的小窗后是远处右边的大窗。镜头从左侧低处沿过道向右斜仰拍，两位少女并排站在窗边，身高相同、头顶齐平，相距半步。左近景蓝发沙耶香穿米杏开衫，站在左边小窗前，露出朝右的侧脸，双手自然垂下，合嘴看着花帆。右边杏发花帆站在大窗前，脸朝左，平视对方，神情从惊讶变为焦急。两人始终直立。花帆先喊「えーっ！」短促吸气，双臂垂在裙子两侧握紧小拳头，向左微微倾身，话锋一转撒娇挽留「もっとおしゃべりしようよ！」只有花帆开口，沙耶香静静听她说话。树影掠过，两个人的发际和肩膀透出一抹温暖的轮廓光。\\n自然的日系二维手绘动画，纤细柔和的线条和清爽赛璐璐平涂，窗外近树快速向左掠过，远山缓移，车身轻轻摇晃，窗光落在发梢。单一斜向机位，保持窗框透视和人物左右位置，不看镜头，无平视正面排排站，无切镜、字幕、水印、分屏、旁人、白底、厚涂、水彩、三维感或装饰滤镜。对白口型和停顿跟随<Audio 1>日语原声，保留环境声，不另配音。\", \"negativePrompt\": \"\", \"refs\": [{\"index\": 0, \"imageFile\": \"Bus_H3_native24_817630/Kside.png\", \"type\": \"input\", \"fileName\": \"Kside.png\"}, {\"index\": 1, \"imageFile\": \"Bus_H3_native24_817630/S.png\", \"type\": \"input\", \"fileName\": \"S.png\"}, {\"index\": 2, \"imageFile\": \"Bus_H3_native24_817630/Aisle.png\", \"type\": \"input\", \"fileName\": \"Aisle.png\"}, {\"index\": 3, \"imageFile\": \"Bus_H3_native24_817630/Sside.png\", \"type\": \"input\", \"fileName\": \"Sside.png\"}], \"refAudios\": [{\"index\": 0, \"audioFile\": \"Bus_H3_native24_817630/B4.wav\", \"type\": \"input\", \"fileName\": \"B4.wav\"}], \"referenceVideo\": {}, \"refVideos\": [], \"continuousReference\": false}], \"gen\": {\"defaultFrameCount\": 73}, \"runSelectEnabled\": false, \"runSelection\": [], \"global\": {\"taskType\": \"r2v — 参考主体生视频(Reference to Video)\", \"prompt\": \"<Picture 1>是花帆，杏桃色齐肩发，浅薄荷蓝兔耳形发夹，绿眼，酒红色长袖水手服，白领双道金线和红领巾。<Picture 2>是沙耶香，靛蓝低双马尾，浅蓝丝带，蓝眼，同款校服外穿敞开的米杏开衫。两人同乘春日金泽市内巴士，只有这两人。花帆始终站在画面右侧大窗前。沙耶香在左侧小窗和橙杆旁。<Picture 3>是车厢透视与光影参考。\", \"commonEnabled\": true, \"refs\": [], \"refAudios\": [], \"referenceVideo\": {}, \"continuousReference\": false}, \"totalFrames\": 275, \"durationSec\": 10}",
+        "高级采样",
+        7,
+        "euler",
+        "beta",
+        12.0,
+        3.0,
+        false,
+        false,
+        "性能",
+        false,
+        false,
+        false,
+        ""
+      ],
+      "widgets_values_named": {
+        "task_type": "r2v — 参考主体生视频(Reference to Video)",
+        "bd_grp_sample": "采样设置",
+        "cfg": 1.0,
+        "seed": 817630,
+        "control_after_generate": "fixed",
+        "frame_rate": 24.0,
+        "width": 864,
+        "height": 480,
+        "ref_max_size": 864,
+        "total_frames": 275,
+        "bd_grp_advanced": "高级采样",
+        "steps": 7,
+        "sampler": "euler",
+        "scheduler": "beta",
+        "shift_video": 12.0,
+        "shift_audio": 3.0,
+        "export_source_images": false,
+        "export_pre_face_refine": false,
+        "bd_grp_perf": "性能",
+        "clear_vram_between_segments": false,
+        "clear_vram_before_refine": false,
+        "clear_vram_before_face_refine": false
+      },
+      "title": "MiniMax H3 Director     ·     花帆与沙耶香     /     864 × 480     /     24 fps",
+      "color": "#624455",
+      "bgcolor": "#332933"
+    },
+    {
+      "id": 11,
+      "type": "PreviewAny",
+      "pos": [
+        1990,
+        2000
+      ],
+      "size": [
+        985,
+        577
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "showAdvanced": null,
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "source",
+          "locked": null,
+          "name": "source",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "*",
+          "pos": null,
+          "link": 7
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "STRING",
+          "locked": null,
+          "name": "STRING",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "STRING",
+          "pos": null,
+          "slot_index": null,
+          "links": null
+        }
+      ],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "cnr_id": "comfy-core",
+        "ver": "0.45.2",
+        "Node name for S&R": "PreviewAny"
+      },
+      "widgets_values": [],
+      "widgets_values_named": {},
+      "title": "导演台报告    /    采样与缓存",
+      "color": "#354356",
+      "bgcolor": "#222d3c"
+    },
+    {
+      "id": 20,
+      "type": "ImageFromBatch",
+      "pos": [
+        1990,
+        120
+      ],
+      "size": [
+        291,
+        100
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "showAdvanced": null,
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "image",
+          "locked": null,
+          "name": "image",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "IMAGE",
+          "pos": null,
+          "link": 8
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "batch_index",
+          "locked": null,
+          "name": "batch_index",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "INT",
+          "widget": {
+            "name": "batch_index"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "length",
+          "locked": null,
+          "name": "length",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "INT",
+          "widget": {
+            "name": "length"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "IMAGE",
+          "locked": null,
+          "name": "IMAGE",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "IMAGE",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            12
+          ]
+        }
+      ],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "cnr_id": "comfy-core",
+        "ver": "0.45.2",
+        "Node name for S&R": "ImageFromBatch"
+      },
+      "widgets_values": [
+        0,
+        46
+      ],
+      "widgets_values_named": {
+        "batch_index": 0,
+        "length": 46
+      },
+      "title": "01    斜俯拍 · 一坐一站",
+      "color": "#315457",
+      "bgcolor": "#20383b"
+    },
+    {
+      "id": 21,
+      "type": "ImageFromBatch",
+      "pos": [
+        1990,
+        315
+      ],
+      "size": [
+        291,
+        100
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "showAdvanced": null,
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "image",
+          "locked": null,
+          "name": "image",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "IMAGE",
+          "pos": null,
+          "link": 9
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "batch_index",
+          "locked": null,
+          "name": "batch_index",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "INT",
+          "widget": {
+            "name": "batch_index"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "length",
+          "locked": null,
+          "name": "length",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "INT",
+          "widget": {
+            "name": "length"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "IMAGE",
+          "locked": null,
+          "name": "IMAGE",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "IMAGE",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            13
+          ]
+        }
+      ],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "cnr_id": "comfy-core",
+        "ver": "0.45.2",
+        "Node name for S&R": "ImageFromBatch"
+      },
+      "widgets_values": [
+        56,
+        69
+      ],
+      "widgets_values_named": {
+        "batch_index": 56,
+        "length": 69
+      },
+      "title": "02    起身 · 抬手告辞",
+      "color": "#315457",
+      "bgcolor": "#20383b"
+    },
+    {
+      "id": 22,
+      "type": "ImageFromBatch",
+      "pos": [
+        1990,
+        510
+      ],
+      "size": [
+        291,
+        100
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "showAdvanced": null,
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "image",
+          "locked": null,
+          "name": "image",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "IMAGE",
+          "pos": null,
+          "link": 10
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "batch_index",
+          "locked": null,
+          "name": "batch_index",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "INT",
+          "widget": {
+            "name": "batch_index"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "length",
+          "locked": null,
+          "name": "length",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "INT",
+          "widget": {
+            "name": "length"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "IMAGE",
+          "locked": null,
+          "name": "IMAGE",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "IMAGE",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            15
+          ]
+        }
+      ],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "cnr_id": "comfy-core",
+        "ver": "0.45.2",
+        "Node name for S&R": "ImageFromBatch"
+      },
+      "widgets_values": [
+        131,
+        46
+      ],
+      "widgets_values_named": {
+        "batch_index": 131,
+        "length": 46
+      },
+      "title": "03    越肩 · 花帆挽留",
+      "color": "#315457",
+      "bgcolor": "#20383b"
+    },
+    {
+      "id": 23,
+      "type": "ImageFromBatch",
+      "pos": [
+        1990,
+        705
+      ],
+      "size": [
+        291,
+        100
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "showAdvanced": null,
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "image",
+          "locked": null,
+          "name": "image",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "IMAGE",
+          "pos": null,
+          "link": 11
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "batch_index",
+          "locked": null,
+          "name": "batch_index",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "INT",
+          "widget": {
+            "name": "batch_index"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "length",
+          "locked": null,
+          "name": "length",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "INT",
+          "widget": {
+            "name": "length"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "IMAGE",
+          "locked": null,
+          "name": "IMAGE",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "IMAGE",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            17
+          ]
+        }
+      ],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "cnr_id": "comfy-core",
+        "ver": "0.45.2",
+        "Node name for S&R": "ImageFromBatch"
+      },
+      "widgets_values": [
+        189,
+        79
+      ],
+      "widgets_values_named": {
+        "batch_index": 189,
+        "length": 79
+      },
+      "title": "04    斜仰拍 · 并肩站立",
+      "color": "#315457",
+      "bgcolor": "#20383b"
+    },
+    {
+      "id": 31,
+      "type": "ImageBatch",
+      "pos": [
+        2350,
+        280
+      ],
+      "size": [
+        178,
+        62
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "showAdvanced": null,
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "image1",
+          "locked": null,
+          "name": "image1",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "IMAGE",
+          "pos": null,
+          "link": 12
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "image2",
+          "locked": null,
+          "name": "image2",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "IMAGE",
+          "pos": null,
+          "link": 13
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "IMAGE",
+          "locked": null,
+          "name": "IMAGE",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "IMAGE",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            14
+          ]
+        }
+      ],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "cnr_id": "comfy-core",
+        "ver": "0.45.2",
+        "Node name for S&R": "ImageBatch"
+      },
+      "title": "合并   01 + 02",
+      "color": "#315457",
+      "bgcolor": "#20383b"
+    },
+    {
+      "id": 32,
+      "type": "ImageBatch",
+      "pos": [
+        2569,
+        472
+      ],
+      "size": [
+        178,
+        62
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "showAdvanced": null,
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "image1",
+          "locked": null,
+          "name": "image1",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "IMAGE",
+          "pos": null,
+          "link": 14
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "image2",
+          "locked": null,
+          "name": "image2",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "IMAGE",
+          "pos": null,
+          "link": 15
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "IMAGE",
+          "locked": null,
+          "name": "IMAGE",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "IMAGE",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            16
+          ]
+        }
+      ],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "cnr_id": "comfy-core",
+        "ver": "0.45.2",
+        "Node name for S&R": "ImageBatch"
+      },
+      "title": "合并   01 – 03",
+      "color": "#315457",
+      "bgcolor": "#20383b"
+    },
+    {
+      "id": 33,
+      "type": "ImageBatch",
+      "pos": [
+        2788,
+        664
+      ],
+      "size": [
+        178,
+        62
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 0,
+      "showAdvanced": null,
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "image1",
+          "locked": null,
+          "name": "image1",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "IMAGE",
+          "pos": null,
+          "link": 16
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "image2",
+          "locked": null,
+          "name": "image2",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "IMAGE",
+          "pos": null,
+          "link": 17
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "IMAGE",
+          "locked": null,
+          "name": "IMAGE",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "IMAGE",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            18,
+            31
+          ]
+        }
+      ],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "cnr_id": "comfy-core",
+        "ver": "0.45.2",
+        "Node name for S&R": "ImageBatch"
+      },
+      "title": "合并   01 – 04",
+      "color": "#315457",
+      "bgcolor": "#20383b"
+    },
+    {
+      "id": 43,
+      "type": "LoadAudio",
+      "pos": [
+        3500,
+        126
+      ],
+      "size": [
+        457,
+        170
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "showAdvanced": null,
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "audio",
+          "locked": null,
+          "name": "audio",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "COMBO",
+          "widget": {
+            "name": "audio"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "audioUI",
+          "locked": null,
+          "name": "audioUI",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "AUDIO_UI",
+          "widget": {
+            "name": "audioUI"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "upload",
+          "locked": null,
+          "name": "upload",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "AUDIOUPLOAD",
+          "widget": {
+            "name": "upload"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "AUDIO",
+          "locked": null,
+          "name": "AUDIO",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "AUDIO",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            19
+          ]
+        }
+      ],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "cnr_id": "comfy-core",
+        "ver": "0.45.2",
+        "Node name for S&R": "LoadAudio"
+      },
+      "widgets_values": [
+        "Bus_H3_native24_817630/master.wav",
+        ""
+      ],
+      "widgets_values_named": {
+        "audio": "Bus_H3_native24_817630/master.wav",
+        "upload": ""
+      },
+      "title": "原片音轨    /    48 kHz 立体声",
+      "color": "#604a41",
+      "bgcolor": "#393030"
+    },
+    {
+      "id": 44,
+      "type": "CreateVideo",
+      "pos": [
+        3500,
+        532
+      ],
+      "size": [
+        457,
+        198
+      ],
+      "flags": {},
+      "order": 16,
+      "mode": 0,
+      "showAdvanced": null,
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "images",
+          "locked": null,
+          "name": "images",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "IMAGE",
+          "pos": null,
+          "link": 18
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "audio",
+          "locked": null,
+          "name": "audio",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "AUDIO",
+          "pos": null,
+          "link": 19
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "fps",
+          "locked": null,
+          "name": "fps",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "FLOAT",
+          "widget": {
+            "name": "fps"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "bit_depth",
+          "locked": null,
+          "name": "bit_depth",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "bit_depth"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "color_space",
+          "locked": null,
+          "name": "color_space",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "color_space"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "chroma_subsampling",
+          "locked": null,
+          "name": "chroma_subsampling",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "chroma_subsampling"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "codec",
+          "locked": null,
+          "name": "codec",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "codec"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "VIDEO",
+          "locked": null,
+          "name": "VIDEO",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "VIDEO",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            20
+          ]
+        }
+      ],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "cnr_id": "comfy-core",
+        "ver": "0.45.2",
+        "Node name for S&R": "CreateVideo"
+      },
+      "widgets_values": [
+        24.0,
+        "auto",
+        "sRGB",
+        "auto",
+        "none"
+      ],
+      "widgets_values_named": {
+        "fps": 24.0,
+        "bit_depth": "auto",
+        "color_space": "sRGB",
+        "chroma_subsampling": "auto",
+        "codec": "none"
+      },
+      "title": "合成视频    /    24 fps",
+      "color": "#604a41",
+      "bgcolor": "#393030"
+    },
+    {
+      "id": 45,
+      "type": "SaveVideo",
+      "pos": [
+        3500,
+        920
+      ],
+      "size": [
+        457,
+        403
+      ],
+      "flags": {},
+      "order": 17,
+      "mode": 0,
+      "showAdvanced": null,
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "video",
+          "locked": null,
+          "name": "video",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "VIDEO",
+          "pos": null,
+          "link": 20
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "filename_prefix",
+          "locked": null,
+          "name": "filename_prefix",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "STRING",
+          "widget": {
+            "name": "filename_prefix"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "format",
+          "locked": null,
+          "name": "format",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "COMFY_DYNAMICCOMBO_V3",
+          "widget": {
+            "name": "format"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "codec",
+          "locked": null,
+          "name": "codec",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "COMFY_DYNAMICCOMBO_V3",
+          "widget": {
+            "name": "codec"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "video",
+          "locked": null,
+          "name": "video",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "VIDEO",
+          "pos": null,
+          "slot_index": null,
+          "links": null
+        }
+      ],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "cnr_id": "comfy-core",
+        "ver": "0.45.2",
+        "Node name for S&R": "SaveVideo"
+      },
+      "widgets_values": [
+        "Bus24/Native24_original",
+        "auto",
+        "auto",
+        "auto"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "Bus24/Native24_original",
+        "format": "auto",
+        "format.codec": "auto",
+        "codec": "auto"
+      },
+      "title": "保存预览    /    MP4",
+      "color": "#604a41",
+      "bgcolor": "#393030"
+    },
+    {
+      "id": 50,
+      "type": "TrimAudioDuration",
+      "pos": [
+        1990,
+        1050
+      ],
+      "size": [
+        284,
+        121
+      ],
+      "flags": {},
+      "order": 18,
+      "mode": 0,
+      "title": "01    H3 原速音轨 · 46 帧",
+      "properties": {
+        "Node name for S&R": "TrimAudioDuration",
+        "cnr_id": "comfy-core"
+      },
+      "inputs": [
+        {
+          "name": "audio",
+          "type": "AUDIO",
+          "link": 21
+        },
+        {
+          "name": "start_index",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "start_index"
+          }
+        },
+        {
+          "name": "duration",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "duration"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "AUDIO",
+          "type": "AUDIO",
+          "links": [
+            25
+          ]
+        }
+      ],
+      "widgets_values": [
+        0.0,
+        1.91665625
+      ],
+      "widgets_values_named": {
+        "start_index": 0.0,
+        "duration": 1.91665625
+      }
+    },
+    {
+      "id": 51,
+      "type": "TrimAudioDuration",
+      "pos": [
+        1990,
+        1246
+      ],
+      "size": [
+        284,
+        121
+      ],
+      "flags": {},
+      "order": 19,
+      "mode": 0,
+      "title": "02    H3 原速音轨 · 69 帧",
+      "properties": {
+        "Node name for S&R": "TrimAudioDuration",
+        "cnr_id": "comfy-core"
+      },
+      "inputs": [
+        {
+          "name": "audio",
+          "type": "AUDIO",
+          "link": 22
+        },
+        {
+          "name": "start_index",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "start_index"
+          }
+        },
+        {
+          "name": "duration",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "duration"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "AUDIO",
+          "type": "AUDIO",
+          "links": [
+            26
+          ]
+        }
+      ],
+      "widgets_values": [
+        2.33334375,
+        2.875
+      ],
+      "widgets_values_named": {
+        "start_index": 2.33334375,
+        "duration": 2.875
+      }
+    },
+    {
+      "id": 52,
+      "type": "TrimAudioDuration",
+      "pos": [
+        1990,
+        1442
+      ],
+      "size": [
+        284,
+        121
+      ],
+      "flags": {},
+      "order": 20,
+      "mode": 0,
+      "title": "03    H3 原速音轨 · 46 帧",
+      "properties": {
+        "Node name for S&R": "TrimAudioDuration",
+        "cnr_id": "comfy-core"
+      },
+      "inputs": [
+        {
+          "name": "audio",
+          "type": "AUDIO",
+          "link": 23
+        },
+        {
+          "name": "start_index",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "start_index"
+          }
+        },
+        {
+          "name": "duration",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "duration"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "AUDIO",
+          "type": "AUDIO",
+          "links": [
+            28
+          ]
+        }
+      ],
+      "widgets_values": [
+        5.45834375,
+        1.9166875
+      ],
+      "widgets_values_named": {
+        "start_index": 5.45834375,
+        "duration": 1.9166875
+      }
+    },
+    {
+      "id": 53,
+      "type": "TrimAudioDuration",
+      "pos": [
+        1990,
+        1638
+      ],
+      "size": [
+        284,
+        121
+      ],
+      "flags": {},
+      "order": 21,
+      "mode": 0,
+      "title": "04    H3 原速音轨 · 79 帧",
+      "properties": {
+        "Node name for S&R": "TrimAudioDuration",
+        "cnr_id": "comfy-core"
+      },
+      "inputs": [
+        {
+          "name": "audio",
+          "type": "AUDIO",
+          "link": 24
+        },
+        {
+          "name": "start_index",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "start_index"
+          }
+        },
+        {
+          "name": "duration",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "duration"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "AUDIO",
+          "type": "AUDIO",
+          "links": [
+            30
+          ]
+        }
+      ],
+      "widgets_values": [
+        7.875,
+        3.29165625
+      ],
+      "widgets_values_named": {
+        "start_index": 7.875,
+        "duration": 3.29165625
+      }
+    },
+    {
+      "id": 61,
+      "type": "AudioConcat",
+      "pos": [
+        2310,
+        1340
+      ],
+      "size": [
+        284,
+        121
+      ],
+      "flags": {},
+      "order": 22,
+      "mode": 0,
+      "title": "H3 音轨   01 – 02",
+      "properties": {
+        "Node name for S&R": "AudioConcat",
+        "cnr_id": "comfy-core"
+      },
+      "inputs": [
+        {
+          "name": "audio1",
+          "type": "AUDIO",
+          "link": 25
+        },
+        {
+          "name": "audio2",
+          "type": "AUDIO",
+          "link": 26
+        },
+        {
+          "name": "direction",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "direction"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "AUDIO",
+          "type": "AUDIO",
+          "links": [
+            27
+          ]
+        }
+      ],
+      "widgets_values": [
+        "after"
+      ],
+      "widgets_values_named": {
+        "direction": "after"
+      }
+    },
+    {
+      "id": 62,
+      "type": "AudioConcat",
+      "pos": [
+        2646,
+        1480
+      ],
+      "size": [
+        284,
+        121
+      ],
+      "flags": {},
+      "order": 23,
+      "mode": 0,
+      "title": "H3 音轨   01 – 03",
+      "properties": {
+        "Node name for S&R": "AudioConcat",
+        "cnr_id": "comfy-core"
+      },
+      "inputs": [
+        {
+          "name": "audio1",
+          "type": "AUDIO",
+          "link": 27
+        },
+        {
+          "name": "audio2",
+          "type": "AUDIO",
+          "link": 28
+        },
+        {
+          "name": "direction",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "direction"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "AUDIO",
+          "type": "AUDIO",
+          "links": [
+            29
+          ]
+        }
+      ],
+      "widgets_values": [
+        "after"
+      ],
+      "widgets_values_named": {
+        "direction": "after"
+      }
+    },
+    {
+      "id": 63,
+      "type": "AudioConcat",
+      "pos": [
+        2982,
+        1620
+      ],
+      "size": [
+        284,
+        121
+      ],
+      "flags": {},
+      "order": 24,
+      "mode": 0,
+      "title": "H3 音轨   01 – 04",
+      "properties": {
+        "Node name for S&R": "AudioConcat",
+        "cnr_id": "comfy-core"
+      },
+      "inputs": [
+        {
+          "name": "audio1",
+          "type": "AUDIO",
+          "link": 29
+        },
+        {
+          "name": "audio2",
+          "type": "AUDIO",
+          "link": 30
+        },
+        {
+          "name": "direction",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "direction"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "AUDIO",
+          "type": "AUDIO",
+          "links": [
+            32
+          ]
+        }
+      ],
+      "widgets_values": [
+        "after"
+      ],
+      "widgets_values_named": {
+        "direction": "after"
+      }
+    },
+    {
+      "id": 64,
+      "type": "CreateVideo",
+      "pos": [
+        3500,
+        1610
+      ],
+      "size": [
+        457,
+        198
+      ],
+      "flags": {},
+      "order": 25,
+      "mode": 0,
+      "showAdvanced": null,
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "images",
+          "locked": null,
+          "name": "images",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "IMAGE",
+          "pos": null,
+          "link": 31
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "audio",
+          "locked": null,
+          "name": "audio",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "AUDIO",
+          "pos": null,
+          "link": 32
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "fps",
+          "locked": null,
+          "name": "fps",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "FLOAT",
+          "widget": {
+            "name": "fps"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "bit_depth",
+          "locked": null,
+          "name": "bit_depth",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "bit_depth"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "color_space",
+          "locked": null,
+          "name": "color_space",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "color_space"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "chroma_subsampling",
+          "locked": null,
+          "name": "chroma_subsampling",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "chroma_subsampling"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "codec",
+          "locked": null,
+          "name": "codec",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "codec"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "VIDEO",
+          "locked": null,
+          "name": "VIDEO",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "VIDEO",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            33
+          ]
+        }
+      ],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "cnr_id": "comfy-core",
+        "ver": "0.45.2",
+        "Node name for S&R": "CreateVideo"
+      },
+      "widgets_values": [
+        24.0,
+        "auto",
+        "sRGB",
+        "auto",
+        "none"
+      ],
+      "widgets_values_named": {
+        "fps": 24.0,
+        "bit_depth": "auto",
+        "color_space": "sRGB",
+        "chroma_subsampling": "auto",
+        "codec": "none"
+      },
+      "title": "合成视频    /    24 fps",
+      "color": "#604a41",
+      "bgcolor": "#393030"
+    },
+    {
+      "id": 65,
+      "type": "SaveVideo",
+      "pos": [
+        3500,
+        1925
+      ],
+      "size": [
+        457,
+        403
+      ],
+      "flags": {},
+      "order": 26,
+      "mode": 0,
+      "showAdvanced": null,
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "video",
+          "locked": null,
+          "name": "video",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "VIDEO",
+          "pos": null,
+          "link": 33
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "filename_prefix",
+          "locked": null,
+          "name": "filename_prefix",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "STRING",
+          "widget": {
+            "name": "filename_prefix"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "format",
+          "locked": null,
+          "name": "format",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "COMFY_DYNAMICCOMBO_V3",
+          "widget": {
+            "name": "format"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "codec",
+          "locked": null,
+          "name": "codec",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "COMFY_DYNAMICCOMBO_V3",
+          "widget": {
+            "name": "codec"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": "video",
+          "locked": null,
+          "name": "video",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "VIDEO",
+          "pos": null,
+          "slot_index": null,
+          "links": []
+        }
+      ],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "cnr_id": "comfy-core",
+        "ver": "0.45.2",
+        "Node name for S&R": "SaveVideo"
+      },
+      "widgets_values": [
+        "Bus24/Native24_H3",
+        "auto",
+        "auto",
+        "auto"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "Bus24/Native24_H3",
+        "format": "auto",
+        "format.codec": "auto",
+        "codec": "auto"
+      },
+      "title": "H3 直出音画    /    24 fps",
+      "color": "#604a41",
+      "bgcolor": "#393030"
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      0,
+      2,
+      0,
+      "MODEL"
+    ],
+    [
+      2,
+      2,
+      0,
+      3,
+      0,
+      "MODEL"
+    ],
+    [
+      3,
+      3,
+      0,
+      10,
+      0,
+      "MODEL"
+    ],
+    [
+      4,
+      5,
+      0,
+      10,
+      1,
+      "VAE"
+    ],
+    [
+      5,
+      6,
+      0,
+      10,
+      2,
+      "VAE"
+    ],
+    [
+      6,
+      4,
+      0,
+      10,
+      3,
+      "CLIP"
+    ],
+    [
+      7,
+      10,
+      5,
+      11,
+      0,
+      "STRING"
+    ],
+    [
+      8,
+      10,
+      0,
+      20,
+      0,
+      "IMAGE"
+    ],
+    [
+      9,
+      10,
+      0,
+      21,
+      0,
+      "IMAGE"
+    ],
+    [
+      10,
+      10,
+      0,
+      22,
+      0,
+      "IMAGE"
+    ],
+    [
+      11,
+      10,
+      0,
+      23,
+      0,
+      "IMAGE"
+    ],
+    [
+      12,
+      20,
+      0,
+      31,
+      0,
+      "IMAGE"
+    ],
+    [
+      13,
+      21,
+      0,
+      31,
+      1,
+      "IMAGE"
+    ],
+    [
+      14,
+      31,
+      0,
+      32,
+      0,
+      "IMAGE"
+    ],
+    [
+      15,
+      22,
+      0,
+      32,
+      1,
+      "IMAGE"
+    ],
+    [
+      16,
+      32,
+      0,
+      33,
+      0,
+      "IMAGE"
+    ],
+    [
+      17,
+      23,
+      0,
+      33,
+      1,
+      "IMAGE"
+    ],
+    [
+      18,
+      33,
+      0,
+      44,
+      0,
+      "IMAGE"
+    ],
+    [
+      19,
+      43,
+      0,
+      44,
+      1,
+      "AUDIO"
+    ],
+    [
+      20,
+      44,
+      0,
+      45,
+      0,
+      "VIDEO"
+    ],
+    [
+      21,
+      10,
+      1,
+      50,
+      0,
+      "AUDIO"
+    ],
+    [
+      22,
+      10,
+      1,
+      51,
+      0,
+      "AUDIO"
+    ],
+    [
+      23,
+      10,
+      1,
+      52,
+      0,
+      "AUDIO"
+    ],
+    [
+      24,
+      10,
+      1,
+      53,
+      0,
+      "AUDIO"
+    ],
+    [
+      25,
+      50,
+      0,
+      61,
+      0,
+      "AUDIO"
+    ],
+    [
+      26,
+      51,
+      0,
+      61,
+      1,
+      "AUDIO"
+    ],
+    [
+      27,
+      61,
+      0,
+      62,
+      0,
+      "AUDIO"
+    ],
+    [
+      28,
+      52,
+      0,
+      62,
+      1,
+      "AUDIO"
+    ],
+    [
+      29,
+      62,
+      0,
+      63,
+      0,
+      "AUDIO"
+    ],
+    [
+      30,
+      53,
+      0,
+      63,
+      1,
+      "AUDIO"
+    ],
+    [
+      31,
+      33,
+      0,
+      64,
+      0,
+      "IMAGE"
+    ],
+    [
+      32,
+      63,
+      0,
+      64,
+      1,
+      "AUDIO"
+    ],
+    [
+      33,
+      64,
+      0,
+      65,
+      0,
+      "VIDEO"
+    ]
+  ],
+  "floatingLinks": null,
+  "groups": [
+    {
+      "id": 1,
+      "title": "01    模型与编码器",
+      "bounding": [
+        0,
+        8,
+        558,
+        1170
+      ],
+      "color": "#52799b",
+      "font_size": 26,
+      "flags": {}
+    },
+    {
+      "id": 2,
+      "title": "02   春日巴士  /  Native24  /  原生 24 fps",
+      "bounding": [
+        648,
+        8,
+        1212,
+        1775
+      ],
+      "color": "#92647a",
+      "font_size": 26,
+      "flags": {}
+    },
+    {
+      "id": 3,
+      "title": "03   逐镜取帧  /  拼接 240 帧",
+      "bounding": [
+        1960,
+        8,
+        1050,
+        875
+      ],
+      "color": "#52847d",
+      "font_size": 26,
+      "flags": {}
+    },
+    {
+      "id": 4,
+      "title": "05   原速日语原声  /  10 秒",
+      "bounding": [
+        3425,
+        8,
+        597,
+        1448
+      ],
+      "color": "#a57d67",
+      "font_size": 26,
+      "flags": {}
+    },
+    {
+      "id": 5,
+      "title": "04   H3 直出音轨  /  同步取样",
+      "bounding": [
+        1960,
+        940,
+        1370,
+        905
+      ],
+      "color": "#865d60",
+      "font_size": 26,
+      "flags": {}
+    },
+    {
+      "id": 6,
+      "title": "06    H3 直出  /  10 秒",
+      "bounding": [
+        3425,
+        1505,
+        597,
+        928
+      ],
+      "color": "#896271",
+      "font_size": 26,
+      "flags": {}
+    },
+    {
+      "id": 7,
+      "title": "07    分镜运行报告",
+      "bounding": [
+        1960,
+        1885,
+        1060,
+        725
+      ],
+      "color": "#687c96",
+      "font_size": 26,
+      "flags": {}
+    }
+  ],
+  "definitions": null,
+  "config": {},
+  "extra": {
+    "ue_links": [],
+    "ds": {
+      "scale": 0.315,
+      "offset": [
+        170,
+        155
+      ]
+    },
+    "anomalous_hashes": {
+      "1_minimax_h3_ref2va_pruned_int8_convrot.safetensors": {
+        "hash": "",
+        "size": 20970379616
+      },
+      "3_minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors": {
+        "hash": "",
+        "size": 1956193000
+      },
+      "5_minimax_h3_video_vae_int8_convrot.safetensors": {
+        "hash": "",
+        "size": 3171670912
+      },
+      "6_minimax_h3_audio_vae_fp32.safetensors": {
+        "hash": "",
+        "size": 605254808
+      }
+    },
+    "frontendVersion": "1.58.5",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "version": 0.4
+}

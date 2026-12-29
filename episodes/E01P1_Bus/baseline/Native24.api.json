@@ -1,0 +1,324 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "MiniMaxH3MemoryEfficientSageAttentionPatch",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ]
+    }
+  },
+  "3": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "2",
+        0
+      ],
+      "lora_name": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+      "strength_model": 0.85
+    }
+  },
+  "4": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "type": "minimax",
+      "device": "default"
+    }
+  },
+  "5": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+    }
+  },
+  "6": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+    }
+  },
+  "10": {
+    "class_type": "MiniMaxH3Director",
+    "inputs": {
+      "model": [
+        "3",
+        0
+      ],
+      "video_vae": [
+        "5",
+        0
+      ],
+      "audio_vae": [
+        "6",
+        0
+      ],
+      "clip": [
+        "4",
+        0
+      ],
+      "task_type": "r2v — 参考主体生视频(Reference to Video)",
+      "global_prompt": "<Picture 1>是花帆，杏桃色齐肩发，浅薄荷蓝兔耳形发夹，绿眼，酒红色长袖水手服，白领双道金线和红领巾。<Picture 2>是沙耶香，靛蓝低双马尾，浅蓝丝带，蓝眼，同款校服外穿敞开的米杏开衫。两人同乘春日金泽市内巴士，只有这两人。花帆始终站在画面右侧大窗前。沙耶香在左侧小窗和橙杆旁。<Picture 3>是车厢透视与光影参考。",
+      "bd_grp_sample": "采样设置",
+      "cfg": 1.0,
+      "seed": 817630,
+      "frame_rate": 24.0,
+      "width": 864,
+      "height": 480,
+      "ref_max_size": 864,
+      "total_frames": 275,
+      "timeline_data": "{\"version\": 5, \"editMode\": \"segment\", \"timelineMode\": \"prompt_batch\", \"frameRate\": 24, \"width\": 864, \"height\": 480, \"refMaxSize\": 864, \"videoClips\": [], \"video\": {\"fileName\": \"\", \"videoFile\": \"\", \"type\": \"input\", \"frames\": [], \"frameMap\": [], \"subfolder\": \"\"}, \"output\": {\"mode\": \"fixed\", \"longEdge\": 864, \"width\": 864, \"height\": 480, \"exportMode\": \"all\", \"maxExportFrames\": 0, \"continuityEnabled\": false, \"continuityOverlapFrames\": 22}, \"segments\": [{\"id\": \"bus1\", \"start\": 0, \"frameCount\": 56, \"length\": 56, \"durationSec\": 1.9166666666666667, \"taskType\": \"r2v — 参考主体生视频(Reference to Video)\", \"prompt\": \"从画面右侧花帆肩膀斜后上方向下俯拍。右前景的杏发花帆站在大窗前，双手一直交握在白色衣领下方，安静地垂眼看着左边的同伴，嘴唇合拢。蓝发沙耶香坐在左端按钮旁，双手并在膝上。只有她一人开口。先歪着头仰看花帆的脸，0.5 秒她小声说「そうですか。」嘴唇由小圆变扁，轻启两次，说完合上。1.5 秒时笑意收住，两眼垂向膝盖，脸随目光低下，下巴微收，肩头刚开始前倾就保持坐姿，准备起身。\\n春日金泽，日系二维手绘动画，纤细的线、两层赛璐璐明暗。近树掠过车窗，远山缓缓移动。固定单一机位，无切镜、字幕、水印、第三人。<Audio 1>完整使用原速日语对白和车内环境声，台词每次停顿都合嘴，表演按人声节拍进行。\", \"negativePrompt\": \"\", \"refs\": [{\"index\": 0, \"imageFile\": \"Bus_H3_native24_817630/K.png\", \"type\": \"input\", \"fileName\": \"K.png\"}, {\"index\": 1, \"imageFile\": \"Bus_H3_native24_817630/S.png\", \"type\": \"input\", \"fileName\": \"S.png\"}, {\"index\": 2, \"imageFile\": \"Bus_H3_native24_817630/Stop.png\", \"type\": \"input\", \"fileName\": \"Stop.png\"}], \"refAudios\": [{\"index\": 0, \"audioFile\": \"Bus_H3_native24_817630/C1.wav\", \"type\": \"input\", \"fileName\": \"C1.wav\"}], \"referenceVideo\": {}, \"refVideos\": [], \"continuousReference\": false}, {\"id\": \"bus2\", \"start\": 56, \"frameCount\": 73, \"length\": 73, \"durationSec\": 2.875, \"taskType\": \"r2v — 参考主体生视频(Reference to Video)\", \"prompt\": \"从花帆肩后略偏右侧的过道斜拍，花帆的杏色侧脸和双手在右前景。她站在右边大窗旁，双手一直交握在胸前，嘴唇合拢。左侧的蓝发少女沙耶香坐在小窗下的长椅左端，开场她已经低下头、上身微向前倾。双腿伸直从椅子上迅速站起来，镜头跟着她的脸向上摇。只有蓝发沙耶香说话。她一边起身一边转头朝向画面右边的花帆，露出<Picture 4>的侧脸，站起的同时就用清澈冷静的少女音连贯地说「では、私はこれで。」说话时唇形有小幅度抑扬变化。两人眼睛齐平。她把一只手抬到两个人之间，掌心朝右向花帆告辞，说完闭上嘴巴，表情平静。一直站在左边，末尾垂下手。单镜头，无切镜或字幕。\\\\n自然的日系二维手绘动画，纤细柔和的线条和清爽赛璐璐平涂，窗外近树掠过，光线从窗边投下。<Audio 1>中的日语对白只由左侧沙耶香说出一次，逐字跟随其原声与停顿，保持原声的语气、音色和配乐。\", \"negativePrompt\": \"\", \"refs\": [{\"index\": 0, \"imageFile\": \"Bus_H3_native24_817630/Kside.png\", \"type\": \"input\", \"fileName\": \"Kside.png\"}, {\"index\": 1, \"imageFile\": \"Bus_H3_native24_817630/S.png\", \"type\": \"input\", \"fileName\": \"S.png\"}, {\"index\": 2, \"imageFile\": \"Bus_H3_native24_817630/Sbench.png\", \"type\": \"input\", \"fileName\": \"Sbench.png\"}, {\"index\": 3, \"imageFile\": \"Bus_H3_native24_817630/Sside.png\", \"type\": \"input\", \"fileName\": \"Sside.png\"}], \"refAudios\": [{\"index\": 0, \"audioFile\": \"Bus_H3_native24_817630/C2.wav\", \"type\": \"input\", \"fileName\": \"C2.wav\"}], \"referenceVideo\": {}, \"refVideos\": [], \"continuousReference\": false}, {\"id\": \"bus3\", \"start\": 129, \"frameCount\": 56, \"length\": 56, \"durationSec\": 1.9166666666666667, \"taskType\": \"r2v — 参考主体生视频(Reference to Video)\", \"prompt\": \"两人都已在窗前站定。越过沙耶香左肩看花帆，前景虚焦的深蓝发梢和米色肩膀紧贴左画边，花帆在画面右侧胸上近景。花帆直视左边同高的同伴，开始双手合在衣领下，眉毛突然抬起。只有花帆开口。她在0.3秒睁大眼急喊「待って！」双手瞬间分开往下落。刚刚闭了一下嘴，马上在第1秒侧头望左追问「どこ行くの？」张口、收圆、合上。语速快，神情是意外和挽留。到1.7秒她已经合上嘴，双手落在身体两侧，保持眼神。<Picture 4>参考她的眼睛和发夹，眉心放松。\\n春日金泽，日系二维手绘动画，纤细的线、两层赛璐璐明暗。近树掠过车窗，远山缓缓移动。固定单一机位，无切镜、字幕、水印、第三人。<Audio 1>完整使用原速日语对白和车内环境声，台词每次停顿都合嘴，表演按人声节拍进行。\", \"negativePrompt\": \"\", \"refs\": [{\"index\": 0, \"imageFile\": \"Bus_H3_native24_817630/K.png\", \"type\": \"input\", \"fileName\": \"K.png\"}, {\"index\": 1, \"imageFile\": \"Bus_H3_native24_817630/S.png\", \"type\": \"input\", \"fileName\": \"S.png\"}, {\"index\": 2, \"imageFile\": \"Bus_H3_native24_817630/Kwindow.png\", \"type\": \"input\", \"fileName\": \"Kwindow.png\"}, {\"index\": 3, \"imageFile\": \"Bus_H3_native24_817630/Klook.png\", \"type\": \"input\", \"fileName\": \"Klook.png\"}], \"refAudios\": [{\"index\": 0, \"audioFile\": \"Bus_H3_native24_817630/B3.wav\", \"type\": \"input\", \"fileName\": \"B3.wav\"}], \"referenceVideo\": {}, \"refVideos\": [], \"continuousReference\": false}, {\"id\": \"bus4\", \"start\": 185, \"frameCount\": 90, \"length\": 90, \"durationSec\": 3.2916666666666665, \"taskType\": \"r2v — 参考主体生视频(Reference to Video)\", \"prompt\": \"严格沿用<Picture 3>向右延伸的低角度透视，左边缘是一根近处虚焦的橙色扶杆，顶杆与吊环从左上斜向右下方消失，近处左边的小窗后是远处右边的大窗。镜头从左侧低处沿过道向右斜仰拍，两位少女并排站在窗边，身高相同、头顶齐平，相距半步。左近景蓝发沙耶香穿米杏开衫，站在左边小窗前，露出朝右的侧脸，双手自然垂下，合嘴看着花帆。右边杏发花帆站在大窗前，脸朝左，平视对方，神情从惊讶变为焦急。两人始终直立。花帆先喊「えーっ！」短促吸气，双臂垂在裙子两侧握紧小拳头，向左微微倾身，话锋一转撒娇挽留「もっとおしゃべりしようよ！」只有花帆开口，沙耶香静静听她说话。树影掠过，两个人的发际和肩膀透出一抹温暖的轮廓光。\\n自然的日系二维手绘动画，纤细柔和的线条和清爽赛璐璐平涂，窗外近树快速向左掠过，远山缓移，车身轻轻摇晃，窗光落在发梢。单一斜向机位，保持窗框透视和人物左右位置，不看镜头，无平视正面排排站，无切镜、字幕、水印、分屏、旁人、白底、厚涂、水彩、三维感或装饰滤镜。对白口型和停顿跟随<Audio 1>日语原声，保留环境声，不另配音。\", \"negativePrompt\": \"\", \"refs\": [{\"index\": 0, \"imageFile\": \"Bus_H3_native24_817630/Kside.png\", \"type\": \"input\", \"fileName\": \"Kside.png\"}, {\"index\": 1, \"imageFile\": \"Bus_H3_native24_817630/S.png\", \"type\": \"input\", \"fileName\": \"S.png\"}, {\"index\": 2, \"imageFile\": \"Bus_H3_native24_817630/Aisle.png\", \"type\": \"input\", \"fileName\": \"Aisle.png\"}, {\"index\": 3, \"imageFile\": \"Bus_H3_native24_817630/Sside.png\", \"type\": \"input\", \"fileName\": \"Sside.png\"}], \"refAudios\": [{\"index\": 0, \"audioFile\": \"Bus_H3_native24_817630/B4.wav\", \"type\": \"input\", \"fileName\": \"B4.wav\"}], \"referenceVideo\": {}, \"refVideos\": [], \"continuousReference\": false}], \"gen\": {\"defaultFrameCount\": 73}, \"runSelectEnabled\": false, \"runSelection\": [], \"global\": {\"taskType\": \"r2v — 参考主体生视频(Reference to Video)\", \"prompt\": \"<Picture 1>是花帆，杏桃色齐肩发，浅薄荷蓝兔耳形发夹，绿眼，酒红色长袖水手服，白领双道金线和红领巾。<Picture 2>是沙耶香，靛蓝低双马尾，浅蓝丝带，蓝眼，同款校服外穿敞开的米杏开衫。两人同乘春日金泽市内巴士，只有这两人。花帆始终站在画面右侧大窗前。沙耶香在左侧小窗和橙杆旁。<Picture 3>是车厢透视与光影参考。\", \"commonEnabled\": true, \"refs\": [], \"refAudios\": [], \"referenceVideo\": {}, \"continuousReference\": false}, \"totalFrames\": 275, \"durationSec\": 10}",
+      "steps": 7,
+      "sampler": "euler",
+      "scheduler": "beta",
+      "shift_video": 12.0,
+      "shift_audio": 3.0,
+      "clear_vram_between_segments": false,
+      "export_source_images": false
+    }
+  },
+  "11": {
+    "class_type": "PreviewAny",
+    "inputs": {
+      "source": [
+        "10",
+        5
+      ]
+    }
+  },
+  "20": {
+    "class_type": "ImageFromBatch",
+    "inputs": {
+      "image": [
+        "10",
+        0
+      ],
+      "batch_index": 0,
+      "length": 46
+    }
+  },
+  "21": {
+    "class_type": "ImageFromBatch",
+    "inputs": {
+      "image": [
+        "10",
+        0
+      ],
+      "batch_index": 56,
+      "length": 69
+    }
+  },
+  "31": {
+    "class_type": "ImageBatch",
+    "inputs": {
+      "image1": [
+        "20",
+        0
+      ],
+      "image2": [
+        "21",
+        0
+      ]
+    }
+  },
+  "22": {
+    "class_type": "ImageFromBatch",
+    "inputs": {
+      "image": [
+        "10",
+        0
+      ],
+      "batch_index": 131,
+      "length": 46
+    }
+  },
+  "32": {
+    "class_type": "ImageBatch",
+    "inputs": {
+      "image1": [
+        "31",
+        0
+      ],
+      "image2": [
+        "22",
+        0
+      ]
+    }
+  },
+  "23": {
+    "class_type": "ImageFromBatch",
+    "inputs": {
+      "image": [
+        "10",
+        0
+      ],
+      "batch_index": 189,
+      "length": 79
+    }
+  },
+  "33": {
+    "class_type": "ImageBatch",
+    "inputs": {
+      "image1": [
+        "32",
+        0
+      ],
+      "image2": [
+        "23",
+        0
+      ]
+    }
+  },
+  "43": {
+    "class_type": "LoadAudio",
+    "inputs": {
+      "audio": "Bus_H3_native24_817630/master.wav"
+    }
+  },
+  "44": {
+    "class_type": "CreateVideo",
+    "inputs": {
+      "images": [
+        "33",
+        0
+      ],
+      "fps": 24.0,
+      "audio": [
+        "43",
+        0
+      ]
+    }
+  },
+  "45": {
+    "class_type": "SaveVideo",
+    "inputs": {
+      "video": [
+        "44",
+        0
+      ],
+      "filename_prefix": "Bus24/Native24_original",
+      "format": "auto",
+      "codec": "auto"
+    }
+  },
+  "50": {
+    "class_type": "TrimAudioDuration",
+    "inputs": {
+      "audio": [
+        "10",
+        1
+      ],
+      "start_index": 0.0,
+      "duration": 1.91665625
+    }
+  },
+  "51": {
+    "class_type": "TrimAudioDuration",
+    "inputs": {
+      "audio": [
+        "10",
+        1
+      ],
+      "start_index": 2.33334375,
+      "duration": 2.875
+    }
+  },
+  "61": {
+    "class_type": "AudioConcat",
+    "inputs": {
+      "audio1": [
+        "50",
+        0
+      ],
+      "audio2": [
+        "51",
+        0
+      ],
+      "direction": "after"
+    }
+  },
+  "52": {
+    "class_type": "TrimAudioDuration",
+    "inputs": {
+      "audio": [
+        "10",
+        1
+      ],
+      "start_index": 5.45834375,
+      "duration": 1.9166875
+    }
+  },
+  "62": {
+    "class_type": "AudioConcat",
+    "inputs": {
+      "audio1": [
+        "61",
+        0
+      ],
+      "audio2": [
+        "52",
+        0
+      ],
+      "direction": "after"
+    }
+  },
+  "53": {
+    "class_type": "TrimAudioDuration",
+    "inputs": {
+      "audio": [
+        "10",
+        1
+      ],
+      "start_index": 7.875,
+      "duration": 3.29165625
+    }
+  },
+  "63": {
+    "class_type": "AudioConcat",
+    "inputs": {
+      "audio1": [
+        "62",
+        0
+      ],
+      "audio2": [
+        "53",
+        0
+      ],
+      "direction": "after"
+    }
+  },
+  "64": {
+    "class_type": "CreateVideo",
+    "inputs": {
+      "images": [
+        "33",
+        0
+      ],
+      "fps": 24.0,
+      "audio": [
+        "63",
+        0
+      ]
+    }
+  },
+  "65": {
+    "class_type": "SaveVideo",
+    "inputs": {
+      "video": [
+        "64",
+        0
+      ],
+      "filename_prefix": "Bus24/Native24_H3",
+      "format": "auto",
+      "codec": "auto"
+    }
+  }
+}

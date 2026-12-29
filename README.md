@@ -1,6 +1,8 @@
 # 莲之空传统AI部 · 103 期活动记录动画
 
-这里记录每一镜拍什么、依据哪些设定、实际用了哪一条、剪辑时取哪些帧。共享工具和通用设定分别来自 [工具链](<https://github.com/hasu-trad-ai-club/hasu_pipeline->) 与 [美术库](<https://github.com/hasu-trad-ai-club/hasu_art_library>)。
+这里记录每一镜拍什么、依据哪些设定、实际用了哪一条、剪辑时取哪些帧。共享工具和通用设定分别来自 [工具链](<https://github.com/hasu-trad-ai-club/hasu_pipeline>) 与 [美术库](<https://github.com/hasu-trad-ai-club/hasu_art_library>)。
+
+[第 1 话早班校车 · R02 晨间版](episodes/E01P1_Bus/README.md)　24 镜，67.25 秒。[制作复盘](episodes/E01P1_Bus/retrospective.md) · [逐镜工作流](episodes/E01P1_Bus/shots.md) · [校验与接手](episodes/E01P1_Bus/handoff.md)。本段使用独立版本锁。
 
 ## 先看一镜
 
@@ -10,7 +12,7 @@
 
 ```bash
 git lfs install --local
-python3 ../hasu_pipeline-/tools/check_shot.py episodes/E00/shots/T01
+python3 ../hasu_pipeline/tools/check_shot.py episodes/E00/shots/T01
 ```
 
 [依赖锁](<dependencies.lock.json>) 记录当前工程采用的两个仓库提交，不代表 POC 当时的环境。复核历史版本时在干净克隆中按锁定提交 `git checkout --detach <commit>`。升级依赖用单独 PR，写明受影响的镜头。
