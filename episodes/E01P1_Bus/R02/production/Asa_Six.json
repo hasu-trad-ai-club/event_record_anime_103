@@ -1,0 +1,365 @@
+{
+ "absolute_start": 1620,
+ "absolute_end": 1978,
+ "frames": 358,
+ "duration": 14.916666666666666,
+ "fps": 24,
+ "shots": [
+  {
+   "c": "C13",
+   "name": "C13_nod",
+   "first": 0,
+   "frames": 48,
+   "guide": "bcdb703a092426b4f9fb761505d2e0c50e54aa4c1be85d5c9f01d5acb814a233",
+   "take": "1edbd876ddb962bac18e417883fb30291b8c6e8bd82c34e4b2395d3abef1c4b3",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "3bcbbc08b81319bbc19d17afb703bb1ca661d19e248feb3f4d09ed72f83bcb30",
+   "palette": {
+    "leaf": [
+     176,
+     215,
+     177
+    ],
+    "seat": [
+     132,
+     74,
+     67
+    ],
+    "wall": [
+     183,
+     186,
+     196
+    ],
+    "coral": [
+     146,
+     166,
+     233
+    ],
+    "wine": [
+     61,
+     49,
+     98
+    ],
+    "indigo": [
+     120,
+     71,
+     75
+    ],
+    "kface": [
+     202,
+     214,
+     245
+    ],
+    "sface": [
+     182,
+     192,
+     218
+    ]
+   },
+   "midtones": -4.1,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 0
+  },
+  {
+   "c": "C14",
+   "name": "C14_rise",
+   "first": 4,
+   "frames": 67,
+   "guide": "5457d84568e482122995ba0dc5ceeaa5ef5750b737790686afde9f57b27b8d8e",
+   "take": "ccf13063dba3d8c8bb3698c0201a6199925aba2ec230b666ec2d7cf99f515ea0",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "bec27f004a8d4910d1f2c895e1f0b3eb1d3d500c7ef42483273dc7a129a0a99f",
+   "palette": {
+    "leaf": [
+     172,
+     199,
+     157
+    ],
+    "seat": [
+     132,
+     72,
+     67
+    ],
+    "wall": [
+     185,
+     193,
+     201
+    ],
+    "coral": [
+     149,
+     168,
+     237
+    ],
+    "wine": [
+     62,
+     47,
+     96
+    ],
+    "indigo": [
+     115,
+     69,
+     71
+    ],
+    "kface": [
+     199,
+     209,
+     245
+    ],
+    "sface": [
+     179,
+     192,
+     215
+    ]
+   },
+   "midtones": -2.3,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 48
+  },
+  {
+   "c": "C15",
+   "name": "C15_morning",
+   "first": 2,
+   "frames": 46,
+   "guide": "49e5569881a8cdeb230ac89e16f51381b0afcddd58f2559744a573ae3e920db6",
+   "take": "51bec804b9ba45e0a97145d8f1017df8229501e872a0027d323934350a469cd8",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "291cc0c52c75d3652af89181f5faf1187ce95f82640bb2915147829ff6b3363b",
+   "palette": {
+    "leaf": [
+     150,
+     182,
+     140
+    ],
+    "seat": [
+     78,
+     42,
+     27
+    ],
+    "wall": [
+     95,
+     95,
+     88
+    ],
+    "coral": [
+     99,
+     112,
+     187
+    ],
+    "wine": [
+     43,
+     37,
+     78
+    ],
+    "kface": [
+     168,
+     187,
+     223
+    ]
+   },
+   "midtones": 18.0,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 115
+  },
+  {
+   "c": "C16",
+   "name": "C16_cadence",
+   "first": 5,
+   "frames": 79,
+   "guide": "2a60abb8843300766c6a5a184463237a96b65ee058e077e1468d5f72e72da83a",
+   "take": "1aa6a9cbc37d9f9004ae549844140e7c47296e9a013b9449f360adf0d3fff71f",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "754e8607e795a3137861af014dddda0002a8f8e5edf33df6febbea400084e148",
+   "palette": {
+    "leaf": [
+     161,
+     190,
+     156
+    ],
+    "seat": [
+     120,
+     64,
+     61
+    ],
+    "wall": [
+     144,
+     145,
+     155
+    ],
+    "coral": [
+     128,
+     152,
+     228
+    ],
+    "wine": [
+     46,
+     33,
+     83
+    ],
+    "indigo": [
+     91,
+     52,
+     54
+    ],
+    "kface": [
+     182,
+     202,
+     240
+    ],
+    "sface": [
+     150,
+     170,
+     199
+    ]
+   },
+   "midtones": 6.96,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 161
+  },
+  {
+   "c": "D17",
+   "name": "D17_keyed",
+   "first": 4,
+   "frames": 64,
+   "guide": "057bc4d07edebb30c98bfa4336cfdc53894ca4da13bb9fce723a60b7b3dcdd4c",
+   "take": "c5f5c6d02c29ded7ab80b89b702e55f82eadc795a3d65353d4327b1ebda36e66",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "82cb75a5ea367304f29d7a95a6300fdbef6d489b797cb7b19b11df73dd911f0e",
+   "palette": {
+    "leaf": [
+     185,
+     222,
+     184
+    ],
+    "seat": [
+     125,
+     67,
+     61
+    ],
+    "wall": [
+     188,
+     191,
+     203
+    ],
+    "coral": [
+     142,
+     166,
+     238
+    ],
+    "wine": [
+     56,
+     43,
+     91
+    ],
+    "indigo": [
+     112,
+     64,
+     70
+    ],
+    "kface": [
+     195,
+     209,
+     246
+    ],
+    "sface": [
+     171,
+     183,
+     209
+    ]
+   },
+   "midtones": -0.93,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 240
+  },
+  {
+   "c": "D18",
+   "name": "D18_keyed",
+   "first": 1,
+   "frames": 54,
+   "guide": "1bcc74f4c4aa1300ba16f75241deef4537bb02c762abc327497f971d51acf0dd",
+   "take": "3b4162db11f5477d55b4cb9d07bd0b55f658b1d2a22c827b7d3df821b6a69d57",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "aee868b334422773e9d738f5993a76f21d2731a3871f30da014f1817c18d9eeb",
+   "palette": {
+    "leaf": [
+     166,
+     193,
+     152
+    ],
+    "seat": [
+     160,
+     91,
+     88
+    ],
+    "wall": [
+     170,
+     165,
+     163
+    ],
+    "coral": [
+     149,
+     170,
+     232
+    ],
+    "wine": [
+     61,
+     50,
+     102
+    ],
+    "kface": [
+     199,
+     214,
+     244
+    ]
+   },
+   "midtones": -5.0,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 304
+  }
+ ],
+ "soundtrack": "0ac210804998d19a745573dcaca3c914c82ad8b5cc8b2936da9cf88d8b3695c4",
+ "captions": "88fea28067ec86f1c9623d34b4a2c01274753c18380bc394fd0315fdea2b55b3",
+ "outputs": {
+  "ZH": {
+   "file": "Asa_Six_ZH.mp4",
+   "sha256": "364f9b5a6bd782f58dd603c76d95a179164041bcc49dff3d49f950be34105fe3",
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 1920,
+     "height": 1080,
+     "avg_frame_rate": "24/1",
+     "duration": "14.916667",
+     "nb_frames": "358"
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio",
+     "sample_rate": "48000",
+     "channels": 2,
+     "avg_frame_rate": "0/0",
+     "duration": "14.916000",
+     "nb_frames": "701"
+    }
+   ]
+  }
+ }
+}

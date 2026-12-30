@@ -1,0 +1,307 @@
+{
+  "files": {
+    "SpringBus_FIX_06_Clean.mp4": {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "color_space": "bt709",
+          "avg_frame_rate": "24/1",
+          "duration": "14.916667",
+          "nb_frames": "358"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "14.916000",
+          "nb_frames": "701"
+        }
+      ],
+      "sha256": "eba753906055fdbc71256adae0e624b9d2f31021d035c45742a1d9ce1d847263",
+      "decoded_frames": 358,
+      "luma_range": [
+        72.66189236111111,
+        166.73567708333334
+      ],
+      "offset_samples": 0,
+      "normalized_correlation": 0.9999502301216125,
+      "D18_packet_digest": "8bd3bfdcd03e6c76b9a67106b70fd52b45e2d4c6de7f1c78e1e9ba399c50b7ce",
+      "aac_packet_digest": "fec2020636ddd5ba94651cadcd8ce740b25f0d39c9f3f95a3db5ac30765bc2a8"
+    },
+    "SpringBus_FIX_06_ZH.mp4": {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "color_space": "bt709",
+          "avg_frame_rate": "24/1",
+          "duration": "14.916667",
+          "nb_frames": "358"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "14.916000",
+          "nb_frames": "701"
+        }
+      ],
+      "sha256": "3c3d988b839d279d66200e4a4fea65ffdfa27edd7f02079ddeefedd1a59e378e",
+      "decoded_frames": 358,
+      "luma_range": [
+        74.31519097222223,
+        166.76383680555554
+      ],
+      "offset_samples": 0,
+      "normalized_correlation": 0.9999502301216125,
+      "D18_packet_digest": "7a6a1245ea056648c00c4708d70aa7e37e9cc8069b6335661a7a47a8ccce8168",
+      "aac_packet_digest": "fec2020636ddd5ba94651cadcd8ce740b25f0d39c9f3f95a3db5ac30765bc2a8",
+      "caption_max_delta": 6.947
+    },
+    "SpringBus_FIX_24_Clean.mp4": {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "color_space": "bt709",
+          "avg_frame_rate": "24/1",
+          "duration": "67.250000",
+          "nb_frames": "1614"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "67.250000",
+          "nb_frames": "3154"
+        }
+      ],
+      "sha256": "4a2c011d369f689abe9c73f15560adb9f2abda66227205695628028bfee078dd",
+      "decoded_frames": 1614,
+      "luma_range": [
+        72.66189236111111,
+        166.73567708333334
+      ],
+      "offset_samples": 0,
+      "normalized_correlation": 0.9999406337738037,
+      "D18_packet_digest": "8bd3bfdcd03e6c76b9a67106b70fd52b45e2d4c6de7f1c78e1e9ba399c50b7ce",
+      "six_digest": "6be764856c85368109498a8d300a31e38fae38aac9dbbf0d448dfa5771a893a9"
+    },
+    "SpringBus_FIX_24_ZH.mp4": {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "color_space": "bt709",
+          "avg_frame_rate": "24/1",
+          "duration": "67.250000",
+          "nb_frames": "1614"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "67.250000",
+          "nb_frames": "3154"
+        }
+      ],
+      "sha256": "5f950318a9524a08de640fa25c1031061e02a4728f30cc927be124b3c1689ef3",
+      "decoded_frames": 1614,
+      "luma_range": [
+        74.31519097222223,
+        166.76383680555554
+      ],
+      "offset_samples": 0,
+      "normalized_correlation": 0.9999406337738037,
+      "D18_packet_digest": "7a6a1245ea056648c00c4708d70aa7e37e9cc8069b6335661a7a47a8ccce8168",
+      "six_digest": "be4183ddc390d1094524437806b5520bf0afe4af226dfe0e4c55626cd2d32652",
+      "caption_max_delta": 6.947
+    },
+    "Camera_AB.mp4": {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 648,
+          "pix_fmt": "yuv420p",
+          "color_space": "bt709",
+          "avg_frame_rate": "24/1",
+          "duration": "14.916667",
+          "nb_frames": "358"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "14.916000",
+          "nb_frames": "701"
+        }
+      ],
+      "sha256": "db6824bd971ba289e5c1ac71a61437d3416dea74f1f6211768255d03c66b5859",
+      "decoded_frames": 358,
+      "luma_range": [
+        79.13625578703704,
+        146.24675925925925
+      ],
+      "offset_samples": 0,
+      "normalized_correlation": 0.9999502301216125
+    },
+    "Boards_06.mp4": {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 648,
+          "pix_fmt": "yuv420p",
+          "color_space": "bt709",
+          "avg_frame_rate": "24/1",
+          "duration": "14.916667",
+          "nb_frames": "358"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "14.916000",
+          "nb_frames": "701"
+        }
+      ],
+      "sha256": "00b207f27e3c86fcdf7496f8e0c7c94b2e931f8cf2b76bdd9d60b23ad84c5c14",
+      "decoded_frames": 358,
+      "luma_range": [
+        131.7642650462963,
+        172.05726273148147
+      ],
+      "offset_samples": 0,
+      "normalized_correlation": 0.9999502301216125
+    },
+    "Boards_24.mp4": {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 648,
+          "pix_fmt": "yuv420p",
+          "color_space": "bt709",
+          "avg_frame_rate": "24/1",
+          "duration": "67.250000",
+          "nb_frames": "1614"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "67.250000",
+          "nb_frames": "3154"
+        }
+      ],
+      "sha256": "b9224abf1afeb6c71e6d1de317c3991fd7eeed3d3a0145d172c06200b577e83e",
+      "decoded_frames": 1614,
+      "luma_range": [
+        131.7642650462963,
+        172.05726273148147
+      ],
+      "offset_samples": 0,
+      "normalized_correlation": 0.9999406337738037
+    },
+    "Passes_06.mp4": {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "color_space": "bt709",
+          "avg_frame_rate": "24/1",
+          "duration": "14.916667",
+          "nb_frames": "358"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "14.916000",
+          "nb_frames": "701"
+        }
+      ],
+      "sha256": "c93b9ebdf5b72f52fcb807f1bca1e35364d2a0d338215e9eb346bf243e2d99d2",
+      "decoded_frames": 358,
+      "luma_range": [
+        107.14864583333333,
+        172.0701388888889
+      ],
+      "offset_samples": 0,
+      "normalized_correlation": 0.9999502301216125
+    },
+    "Handoff.mp4": {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 648,
+          "pix_fmt": "yuv420p",
+          "color_space": "bt709",
+          "avg_frame_rate": "24/1",
+          "duration": "6.125000",
+          "nb_frames": "147"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "duration": "6.125000",
+          "nb_frames": "289"
+        }
+      ],
+      "sha256": "87b63ae7a8b739f4233366402c52a15070dd02a3fe53ac6d0a507e49849bcf59",
+      "decoded_frames": 147,
+      "luma_range": [
+        85.85060763888889,
+        125.25005787037037
+      ],
+      "offset_samples": 0,
+      "normalized_correlation": 0.9999619126319885
+    }
+  },
+  "runs": {
+    "free_vram_min_mib": 7694,
+    "available_ram_min_mib": 27591,
+    "count": 16
+  }
+}

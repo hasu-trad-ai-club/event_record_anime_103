@@ -1,0 +1,721 @@
+{
+  "fps": 24,
+  "version": "hasu-h3/1",
+  "master": "../E01P1_v2/master.wav",
+  "stage": "../E01P1_SpringRide",
+  "stage_start": 762,
+  "shots": [
+    {
+      "id": "A01",
+      "title": "绽放 · 花帆的宣言",
+      "voice": "花帆",
+      "in": 762,
+      "out": 830,
+      "trim": 2,
+      "frames": 73,
+      "style": {
+        "fg": "none",
+        "edge": 0.0,
+        "focus": "both",
+        "scene": "bus",
+        "power": 0.8,
+        "dof": 0.55
+      },
+      "layout": "A01_draw01_guide.mp4",
+      "inputs": [
+        "Hasu_E01_SV3_three_quarter_4ebc3ea169.png",
+        "Hasu_E01_SV3_K_3d3003c77f.png",
+        "Hasu_E01_SV3_Kwindow_0f03e6215e.png",
+        "Hasu_E01_SV3_A01_draw01_mix_f8fd236d82.wav",
+        "Hasu_E01_SV3_A01_draw01_guide_b91871a944.mp4"
+      ],
+      "plan_sha256": "a42e024fbbedfaf171ce293d0ea3685f8b8d1cd071cc274414f3dea60a5d7ecd",
+      "method": "video"
+    },
+    {
+      "id": "A02",
+      "title": "咦 · 车厢的空位",
+      "voice": "沙耶香",
+      "in": 830,
+      "out": 912,
+      "trim": 4,
+      "frames": 90,
+      "style": {
+        "fg": "none",
+        "edge": 0.0,
+        "focus": "both",
+        "scene": "bus",
+        "power": 0.8,
+        "dof": 0.55
+      },
+      "layout": "A02_draw01_guide.mp4",
+      "inputs": [
+        "Hasu_E01_SV3_S_e1069b116f.png",
+        "Hasu_E01_SV3_K_3d3003c77f.png",
+        "Hasu_E01_SV3_Stop_e58b11100a.png",
+        "Hasu_E01_SV3_A02_draw01_mix_942f142351.wav",
+        "Hasu_E01_SV3_A02_draw01_guide_4828577784.mp4"
+      ],
+      "plan_sha256": "941150fb27e58543a519e0968067fbd6b5e39cdcb48e3c61fb2b6a5dff2b86d7",
+      "method": "video"
+    },
+    {
+      "id": "A03",
+      "title": "试探 · 我们见过吗",
+      "voice": "沙耶香",
+      "in": 912,
+      "out": 993,
+      "trim": 4,
+      "frames": 90,
+      "style": {
+        "fg": "none",
+        "edge": 0.0,
+        "focus": "both",
+        "scene": "bus",
+        "power": 0.8,
+        "dof": 0.55
+      },
+      "layout": "A03_draw01_guide.mp4",
+      "inputs": [
+        "Hasu_E01_SV3_Stalk_8c87955fd6.png",
+        "Hasu_E01_SV3_S_e1069b116f.png",
+        "Hasu_E01_SV3_Sbench_c8576adeab.png",
+        "Hasu_E01_SV3_A03_draw01_mix_65d6864308.wav",
+        "Hasu_E01_SV3_A03_draw01_guide_24b6550d0b.mp4"
+      ],
+      "plan_sha256": "510366436b56115163dc006f2bfcb9c17cf93b3691a3b8524246f8cffa38dedf",
+      "method": "video"
+    },
+    {
+      "id": "A04",
+      "title": "没有呀 · 弯下腰确认",
+      "voice": "花帆",
+      "in": 993,
+      "out": 1090,
+      "trim": 5,
+      "frames": 107,
+      "style": {
+        "fg": "none",
+        "edge": 0.0,
+        "focus": "both",
+        "scene": "bus",
+        "power": 0.8,
+        "dof": 0.55
+      },
+      "layout": "A04_draw01_guide.mp4",
+      "inputs": [
+        "Hasu_E01_SV3_three_quarter_4ebc3ea169.png",
+        "Hasu_E01_SV3_K_3d3003c77f.png",
+        "Hasu_E01_SV3_Kbench_42801cffbd.png",
+        "Hasu_E01_SV3_A04_draw01_mix_a08565a5e9.wav",
+        "Hasu_E01_SV3_A04_draw01_guide_5498817898.mp4"
+      ],
+      "plan_sha256": "76b8d88bfbf2ab3ca8029645e84109f88c0bd8d10f06b86ac870728fd0cdb974",
+      "method": "video"
+    },
+    {
+      "id": "A05",
+      "title": "快看 · 双金线",
+      "voice": "花帆",
+      "in": 1090,
+      "out": 1130,
+      "trim": 8,
+      "frames": 56,
+      "style": {
+        "fg": "none",
+        "edge": 0.0,
+        "focus": "both",
+        "scene": "bus",
+        "power": 0.8,
+        "dof": 0.55
+      },
+      "layout": "A05_draw01_guide.mp4",
+      "inputs": [
+        "Hasu_E01_SV3_K_3d3003c77f.png",
+        "Hasu_E01_SV3_Kbench_42801cffbd.png",
+        "Hasu_E01_SV3_A05_draw01_mix_5ee9141ccc.wav",
+        "Hasu_E01_SV3_A05_draw01_guide_023d6f35ca.mp4"
+      ],
+      "plan_sha256": "cf7fc95fb148ba43fcbee111f14bc08290fe250754cdd7cd0a052cec3c593060",
+      "method": "video"
+    },
+    {
+      "id": "A06",
+      "title": "同校 · 一眼认出来",
+      "voice": "花帆",
+      "in": 1130,
+      "out": 1191,
+      "trim": 6,
+      "frames": 73,
+      "style": {
+        "fg": "none",
+        "edge": 0.0,
+        "focus": "both",
+        "scene": "bus",
+        "power": 0.8,
+        "dof": 0.55
+      },
+      "layout": "A06_draw01_guide.mp4",
+      "inputs": [
+        "Hasu_E01_SV3_S_e1069b116f.png",
+        "Hasu_E01_SV3_K_3d3003c77f.png",
+        "Hasu_E01_SV3_Sbench_c8576adeab.png",
+        "Hasu_E01_SV3_A06_draw01_mix_e6a2327ebb.wav",
+        "Hasu_E01_SV3_A06_draw01_guide_7b8a3918d9.mp4"
+      ],
+      "plan_sha256": "3fa3105994e8b9ec27ebb07e0b5bac9a0897be7d2e7c0384a2b7b85249764ac6",
+      "method": "video"
+    },
+    {
+      "id": "A07",
+      "title": "请多关照 · 短鞠躬",
+      "voice": "花帆",
+      "in": 1191,
+      "out": 1231,
+      "trim": 8,
+      "frames": 56,
+      "style": {
+        "fg": "none",
+        "edge": 0.0,
+        "focus": "both",
+        "scene": "bus",
+        "power": 0.8,
+        "dof": 0.55
+      },
+      "layout": "A07_draw01_guide.mp4",
+      "inputs": [
+        "Hasu_E01_SV3_K_3d3003c77f.png",
+        "Hasu_E01_SV3_three_quarter_4ebc3ea169.png",
+        "Hasu_E01_SV3_Kwindow_0f03e6215e.png",
+        "Hasu_E01_SV3_A07_draw01_mix_c852dbc824.wav",
+        "Hasu_E01_SV3_A07_draw01_guide_d6fd1f070d.mp4"
+      ],
+      "plan_sha256": "6629c7f070395e7d96cacfb7b013e6d81bad035a2e9ea15785b78782cb579576",
+      "method": "video"
+    },
+    {
+      "id": "A08",
+      "title": "慢半拍 · 健谈的同学",
+      "voice": "沙耶香",
+      "in": 1231,
+      "out": 1314,
+      "trim": 3,
+      "frames": 90,
+      "style": {
+        "fg": "none",
+        "edge": 0.0,
+        "focus": "both",
+        "scene": "bus",
+        "power": 0.8,
+        "dof": 0.55
+      },
+      "layout": "A08_draw01_guide.mp4",
+      "inputs": [
+        "Hasu_E01_SV3_head_front_e050fd83f8.png",
+        "Hasu_E01_SV3_S_e1069b116f.png",
+        "Hasu_E01_SV3_Sbench_c8576adeab.png",
+        "Hasu_E01_SV3_A08_draw01_mix_3833dda740.wav",
+        "Hasu_E01_SV3_A08_draw01_guide_c1fad8cf5a.mp4"
+      ],
+      "plan_sha256": "a0165f46ab25423be27fee879cab6f97ff75701476729dd95bb2a272965b2267",
+      "method": "video"
+    },
+    {
+      "id": "B09",
+      "title": "解放感 · 朝着车窗伸展",
+      "voice": "花帆",
+      "in": 1314,
+      "out": 1426,
+      "trim": 6,
+      "frames": 124,
+      "style": {
+        "fg": "none",
+        "edge": 0.0,
+        "focus": "both",
+        "scene": "bus",
+        "power": 0.8,
+        "dof": 0.55
+      },
+      "layout": "B09_draw01_guide.mp4",
+      "inputs": [
+        "Hasu_E01_SV3_three_quarter_4ebc3ea169.png",
+        "Hasu_E01_SV3_K_3d3003c77f.png",
+        "Hasu_E01_SV3_Kbench_42801cffbd.png",
+        "Hasu_E01_SV3_B09_draw01_mix_64e8d38da6.wav",
+        "Hasu_E01_SV3_B09_draw01_guide_10e768c2d4.mp4"
+      ],
+      "plan_sha256": "07348e90071a896fdb44d4a678d6c6b6bda75f92be1f138599b26c04bc1d8d8a",
+      "method": "video"
+    },
+    {
+      "id": "B10",
+      "title": "仓房 · 眼神从窗外移回",
+      "voice": "花帆",
+      "in": 1426,
+      "out": 1516,
+      "trim": 0,
+      "frames": 90,
+      "style": {
+        "fg": "none",
+        "edge": 0.0,
+        "focus": "both",
+        "scene": "bus",
+        "power": 1.0,
+        "dof": 0.66
+      },
+      "layout": "B10_draw01_guide.mp4",
+      "inputs": [
+        "Hasu_E01_SV3_head_front_ea45aa34e1.png",
+        "Hasu_E01_SV3_K_3d3003c77f.png",
+        "Hasu_E01_SV3_Kbench_42801cffbd.png",
+        "Hasu_E01_SV3_B10_draw01_mix_38e54b6920.wav",
+        "Hasu_E01_SV3_B10_draw01_guide_5b6e9e7261.mp4"
+      ],
+      "plan_sha256": "76e0aa32e31026a72063003d920ebaf3877cf33ad2860273d20bc0381ce188a3",
+      "method": "video"
+    },
+    {
+      "id": "B11",
+      "title": "影子 · 穿过窗格",
+      "voice": "画外",
+      "in": 1516,
+      "out": 1548,
+      "trim": 3,
+      "frames": 39,
+      "style": {
+        "fg": "none",
+        "edge": 0.0,
+        "focus": "both",
+        "scene": "bus",
+        "power": 1.1,
+        "dof": 0.33
+      },
+      "layout": "B11_draw01_guide.mp4",
+      "inputs": [
+        "Hasu_E01_SV3_Stop_e58b11100a.png",
+        "Hasu_E01_SV3_S_e1069b116f.png",
+        "Hasu_E01_SV3_B11_draw01_mix_0f5b29884e.wav",
+        "Hasu_E01_SV3_B11_draw01_guide_bcf1132037.mp4"
+      ],
+      "plan_sha256": "36abf0809aeb8a17e59baf6372d706fb6f8bb952c4ccbca5b73df8993f23fed4",
+      "method": "video"
+    },
+    {
+      "id": "B12",
+      "title": "出影 · 重获自由",
+      "voice": "花帆",
+      "in": 1548,
+      "out": 1620,
+      "trim": 0,
+      "frames": 73,
+      "style": {
+        "fg": "none",
+        "edge": 0.0,
+        "focus": "both",
+        "scene": "bus",
+        "power": 0.8,
+        "dof": 0.55
+      },
+      "layout": "B12_draw01_guide.mp4",
+      "inputs": [
+        "Hasu_E01_SV3_three_quarter_4ebc3ea169.png",
+        "Hasu_E01_SV3_K_3d3003c77f.png",
+        "Hasu_E01_SV3_Kwindow_0f03e6215e.png",
+        "Hasu_E01_SV3_B12_draw01_mix_43b3b180d8.wav",
+        "Hasu_E01_SV3_B12_draw01_guide_3cd8d388a2.mp4"
+      ],
+      "plan_sha256": "eec1591ffc45ac4d2085f49813d0ed1d49ecc917c7cbacdd0bd7714dae204c56",
+      "method": "video"
+    },
+    {
+      "id": "C13",
+      "title": "听者 · 收住笑意",
+      "voice": "沙耶香",
+      "in": 1620,
+      "out": 1668,
+      "trim": 4,
+      "frames": 56,
+      "style": {
+        "fg": "right",
+        "edge": 0.145,
+        "focus": "left",
+        "scene": "bus",
+        "power": 0.8,
+        "dof": 0.42
+      },
+      "layout": "C13_draw01_guide.mp4",
+      "inputs": [
+        "Hasu_E01_SV3_C13_k0.png",
+        "Hasu_E01_SV3_C13_k1.png",
+        "Hasu_E01_SV3_C13_k3.png",
+        "Hasu_Bus10_8188_1227_C13_draw01_mix.wav"
+      ],
+      "plan_sha256": "01d8981ed9e8f27f9a58da15232cf6e03291222f6c292c0236cb1253a74d4b91",
+      "method": "keys"
+    },
+    {
+      "id": "C14",
+      "title": "起身 · 连眼线",
+      "voice": "沙耶香",
+      "in": 1668,
+      "out": 1735,
+      "trim": 3,
+      "frames": 73,
+      "style": {
+        "fg": "none",
+        "edge": 0.0,
+        "focus": "both",
+        "scene": "bus",
+        "power": 0.8,
+        "dof": 0.55
+      },
+      "layout": "C14_draw01_guide.mp4",
+      "inputs": [
+        "Hasu_E01_SV3_C14_k0.png",
+        "Hasu_E01_SV3_C14_k3.png",
+        "Hasu_E01_SV3_C14_k2.png",
+        "Hasu_Bus10_8188_1227_C14_draw02_mix.wav"
+      ],
+      "plan_sha256": "aee4bd24c73439df55288900362057157d942bac1f5bc74cc615444cafd6fde0",
+      "method": "keys"
+    },
+    {
+      "id": "C15",
+      "title": "花帆 · 迟一拍的挽留",
+      "voice": "花帆",
+      "in": 1735,
+      "out": 1781,
+      "trim": 5,
+      "frames": 56,
+      "style": {
+        "fg": "none",
+        "edge": 0.0,
+        "focus": "both",
+        "scene": "bus",
+        "power": 0.8,
+        "dof": 0.55
+      },
+      "layout": "C15_draw01_guide.mp4",
+      "inputs": [
+        "Hasu_E01_SV3_C15_k0.png",
+        "Hasu_E01_SV3_C15_k1.png",
+        "Hasu_E01_SV3_C15_k3.png",
+        "Hasu_Bus10_8188_1227_C15_draw03_mix.wav"
+      ],
+      "plan_sha256": "dcdf461d0f6802422df489b84e08b4266640035261a10bc48a8a711f4b7b6bdd",
+      "method": "keys"
+    },
+    {
+      "id": "C16",
+      "title": "半步 · 等回答",
+      "voice": "花帆",
+      "in": 1781,
+      "out": 1860,
+      "trim": 5,
+      "frames": 90,
+      "style": {
+        "fg": "none",
+        "edge": 0.0,
+        "focus": "both",
+        "scene": "bus",
+        "power": 0.8,
+        "dof": 0.55
+      },
+      "layout": "C16_draw01_guide.mp4",
+      "inputs": [
+        "Hasu_E01_SV3_C16_k0.png",
+        "Hasu_E01_SV3_C16_k2.png",
+        "Hasu_E01_SV3_C16_k3.png",
+        "Hasu_Bus10_8188_1227_C16_draw02_mix.wav"
+      ],
+      "plan_sha256": "f2dae5cf1b9a10fa90dcf960fb4f497d8f4c656c045f3e671f70d6e85106bb01",
+      "method": "keys"
+    },
+    {
+      "id": "D17",
+      "title": "摊开的手 · 这里是邻座",
+      "voice": "花帆",
+      "in": 1860,
+      "out": 1924,
+      "trim": 4,
+      "frames": 73,
+      "style": {
+        "fg": "none",
+        "edge": 0.0,
+        "focus": "both",
+        "scene": "bus",
+        "power": 0.8,
+        "dof": 0.55
+      },
+      "layout": "D17_draw01_guide.mp4",
+      "inputs": [
+        "Hasu_E01_SV3_D17_ref0.png",
+        "Hasu_E01_SV3_D17_ref1.png",
+        "Hasu_E01_SV3_D17_draw01_mix.wav",
+        "Hasu_E01_SV3_D17_draw01_guide.mp4"
+      ],
+      "plan_sha256": "6a83814d24fe55c5e200e30e9d674a0668aade8e7108d832b82e048aeb160e01",
+      "method": "video"
+    },
+    {
+      "id": "D18",
+      "title": "命运 · 眼里一下亮起",
+      "voice": "花帆",
+      "in": 1924,
+      "out": 1978,
+      "trim": 1,
+      "frames": 56,
+      "style": {
+        "fg": "none",
+        "edge": 0.0,
+        "focus": "both",
+        "scene": "bus",
+        "power": 0.8,
+        "dof": 0.55
+      },
+      "layout": "D18_draw01_guide.mp4",
+      "inputs": [
+        "Hasu_E01_SV3_D18_ref0.png",
+        "Hasu_E01_SV3_D18_ref1.png",
+        "Hasu_E01_SV3_D18_draw01_mix.wav",
+        "Hasu_E01_SV3_D18_draw01_guide.mp4"
+      ],
+      "plan_sha256": "5a4c00034e23ee6cb6e4f3700654df8847b00ef3215d067ef33165626a277e7b",
+      "method": "video"
+    },
+    {
+      "id": "D19",
+      "title": "缘分 · 冷静的侧脸",
+      "voice": "沙耶香",
+      "in": 1978,
+      "out": 2052,
+      "trim": 8,
+      "frames": 90,
+      "style": {
+        "fg": "none",
+        "edge": 0.0,
+        "focus": "both",
+        "scene": "bus",
+        "power": 0.8,
+        "dof": 0.55
+      },
+      "layout": "D19_draw01_guide.mp4",
+      "inputs": [
+        "Hasu_E01_SV3_Stalk_8c87955fd6.png",
+        "Hasu_E01_SV3_S_e1069b116f.png",
+        "Hasu_E01_SV3_Sbench_c8576adeab.png",
+        "Hasu_E01_SV3_D19_draw01_mix_7402e601ef.wav",
+        "Hasu_E01_SV3_D19_draw01_guide_f76fdebe35.mp4"
+      ],
+      "plan_sha256": "77b3ff32398df28a2854e67a81fd7c245515041523a5431342fe2d05b0cd91fb",
+      "method": "video"
+    },
+    {
+      "id": "D20",
+      "title": "忽然靠近 · 等名字",
+      "voice": "花帆",
+      "in": 2052,
+      "out": 2134,
+      "trim": 4,
+      "frames": 90,
+      "style": {
+        "fg": "none",
+        "edge": 0.0,
+        "focus": "both",
+        "scene": "bus",
+        "power": 0.8,
+        "dof": 0.55
+      },
+      "layout": "D20_draw01_guide.mp4",
+      "inputs": [
+        "Hasu_E01_SV3_S_e1069b116f.png",
+        "Hasu_E01_SV3_K_3d3003c77f.png",
+        "Hasu_E01_SV3_Sbench_c8576adeab.png",
+        "Hasu_E01_SV3_D20_draw01_mix_e4773a8473.wav",
+        "Hasu_E01_SV3_D20_draw01_guide_b7c5f235a9.mp4"
+      ],
+      "plan_sha256": "1f30b5c064c988b5db98d78319ff7dffcf03709f1a4f4ab9e84a6e4c10c4fde4",
+      "method": "video"
+    },
+    {
+      "id": "E21",
+      "title": "回到左端 · 先说名字",
+      "voice": "沙耶香",
+      "in": 2134,
+      "out": 2188,
+      "trim": 1,
+      "frames": 56,
+      "style": {
+        "fg": "none",
+        "edge": 0.0,
+        "focus": "both",
+        "scene": "bus",
+        "power": 0.8,
+        "dof": 0.55
+      },
+      "layout": "E21_draw01_guide.mp4",
+      "inputs": [
+        "Hasu_E01_SV3_Stalk_8c87955fd6.png",
+        "Hasu_E01_SV3_S_e1069b116f.png",
+        "Hasu_E01_SV3_Sbench_c8576adeab.png",
+        "Hasu_E01_SV3_E21_draw01_mix_329dfb4081.wav",
+        "Hasu_E01_SV3_E21_draw01_guide_fce19ef507.mp4"
+      ],
+      "plan_sha256": "41a946facddf69b77f5e3e7a7fbc2128fb7a66d08c41775fe7b3771e9f8e63c1",
+      "method": "video"
+    },
+    {
+      "id": "E22",
+      "title": "相邻 · 眼线降下来",
+      "voice": "沙耶香",
+      "in": 2188,
+      "out": 2277,
+      "trim": 0,
+      "frames": 90,
+      "style": {
+        "fg": "none",
+        "edge": 0.0,
+        "focus": "both",
+        "scene": "bus",
+        "power": 0.8,
+        "dof": 0.55
+      },
+      "layout": "E22_draw01_guide.mp4",
+      "inputs": [
+        "Hasu_E01_SV3_S_e1069b116f.png",
+        "Hasu_E01_SV3_K_3d3003c77f.png",
+        "Hasu_E01_SV3_Stop_e58b11100a.png",
+        "Hasu_E01_SV3_E22_draw01_mix_d44b3713c4.wav",
+        "Hasu_E01_SV3_E22_draw01_guide_23322b5cb5.mp4"
+      ],
+      "plan_sha256": "432644f10493bdd98565067c5d2722ddb32f3f3f6a1ccc8969c1dfcc5d7ab25e",
+      "method": "video"
+    },
+    {
+      "id": "E23",
+      "title": "花帆就好 · 笑着转头",
+      "voice": "花帆",
+      "in": 2277,
+      "out": 2345,
+      "trim": 2,
+      "frames": 73,
+      "style": {
+        "fg": "none",
+        "edge": 0.0,
+        "focus": "both",
+        "scene": "bus",
+        "power": 0.8,
+        "dof": 0.55
+      },
+      "layout": "E23_draw01_guide.mp4",
+      "inputs": [
+        "Hasu_E01_SV3_three_quarter_4ebc3ea169.png",
+        "Hasu_E01_SV3_K_3d3003c77f.png",
+        "Hasu_E01_SV3_Kbench_42801cffbd.png",
+        "Hasu_E01_SV3_E23_draw01_mix_19478b20e9.wav",
+        "Hasu_E01_SV3_E23_draw01_guide_116ed970d2.mp4"
+      ],
+      "plan_sha256": "85450e308881c7aa114019abd63adc82e3a705dc669e5e2cc35b1865a454edb1",
+      "method": "video"
+    },
+    {
+      "id": "E24",
+      "title": "轻叹 · 话到嘴边",
+      "voice": "沙耶香",
+      "in": 2345,
+      "out": 2376,
+      "trim": 4,
+      "frames": 39,
+      "style": {
+        "fg": "none",
+        "edge": 0.0,
+        "focus": "both",
+        "scene": "bus",
+        "power": 0.8,
+        "dof": 0.55
+      },
+      "layout": "E24_draw01_guide.mp4",
+      "inputs": [
+        "Hasu_E01_SV3_Stalk_8c87955fd6.png",
+        "Hasu_E01_SV3_S_e1069b116f.png",
+        "Hasu_E01_SV3_Sbench_c8576adeab.png",
+        "Hasu_E01_SV3_E24_draw01_mix_a5563774b0.wav",
+        "Hasu_E01_SV3_E24_draw01_guide_3f3e14cc4b.mp4"
+      ],
+      "plan_sha256": "649c465e75854d274ae2df1a10d096199abdb732958e2c2025629249881f2234",
+      "method": "video"
+    }
+  ],
+  "assets": {
+    "Hasu_E01_SV3_three_quarter_4ebc3ea169.png": "4ebc3ea1691aec10200fe52225a339934ba038d278bbd5fcc3fb38e7a687ec10",
+    "Hasu_E01_SV3_K_3d3003c77f.png": "3d3003c77feadeb62d30cf4fd91f83e359619e698f3a9c2522c16719534f6a09",
+    "Hasu_E01_SV3_Kwindow_0f03e6215e.png": "0f03e6215edec781d0a9dd3f110e5455c182c4433ff9ba675c236a8b768b0a9e",
+    "Hasu_E01_SV3_A01_draw01_mix_f8fd236d82.wav": "f8fd236d8278936af239b3d4b1a28af0e7e6364928e09e5579183a17ccf6ff8b",
+    "Hasu_E01_SV3_A01_draw01_guide_b91871a944.mp4": "b91871a9443995706c0239ebd7588397a665ba0f985c1e992db66cd68a695480",
+    "Hasu_E01_SV3_S_e1069b116f.png": "e1069b116f5524335d325d03709903dd97a9e9082ac5edc419132585de5276f2",
+    "Hasu_E01_SV3_Stop_e58b11100a.png": "e58b11100ab49f3f0ef222c621ef09872a5aa0513ea610506c6be8d7e41ee255",
+    "Hasu_E01_SV3_A02_draw01_mix_942f142351.wav": "942f142351650106cf51ccd598625687bc965fa442f3d0a2bc4b747b1b571071",
+    "Hasu_E01_SV3_A02_draw01_guide_4828577784.mp4": "48285777840d03ad633d5ec1abd64d5394b7bd366141c6f6eb328cd3efbc7fec",
+    "Hasu_E01_SV3_Stalk_8c87955fd6.png": "8c87955fd6bda36c210706e60619f3f25bcce3e9fc428fea1ddc54b3c224e989",
+    "Hasu_E01_SV3_Sbench_c8576adeab.png": "c8576adeabc191719d9b84d95cbb50317dd63948b1166972724a80d0d26b55c5",
+    "Hasu_E01_SV3_A03_draw01_mix_65d6864308.wav": "65d6864308c004a6ad6d06ad6437ad960bb8dea48db4005b0dbea853eeb0ef3b",
+    "Hasu_E01_SV3_A03_draw01_guide_24b6550d0b.mp4": "24b6550d0b1e6241b206348695951258356bb06f00dc9c4c481f321d65f08dba",
+    "Hasu_E01_SV3_Kbench_42801cffbd.png": "42801cffbd7fa0b67e644a877ef967df338ca86711e05d175d0ff089eef4dcd2",
+    "Hasu_E01_SV3_A04_draw01_mix_a08565a5e9.wav": "a08565a5e9e9cb7d260830c63315446c8b42293660b22df2fee81e76e90a0f1f",
+    "Hasu_E01_SV3_A04_draw01_guide_5498817898.mp4": "549881789864f0e9f8143e97b9850184230e39d3623093a9a78e3c01daeba389",
+    "Hasu_E01_SV3_A05_draw01_mix_5ee9141ccc.wav": "5ee9141ccce563e173690560cc8bd9aec4d22ecd2938f2511634e5fa727d46e4",
+    "Hasu_E01_SV3_A05_draw01_guide_023d6f35ca.mp4": "023d6f35caaeb53577c36ec21df1de92b7dc08f1c69691bbc73d9aa485da12ae",
+    "Hasu_E01_SV3_A06_draw01_mix_e6a2327ebb.wav": "e6a2327ebb3808c2745f398329f16acb74620e753af786baca60a8d5b75d019d",
+    "Hasu_E01_SV3_A06_draw01_guide_7b8a3918d9.mp4": "7b8a3918d965441ea1d9819310c7180f50e9118c7b84b4750e9ee7b0fbb63a64",
+    "Hasu_E01_SV3_A07_draw01_mix_c852dbc824.wav": "c852dbc824598d9497607dcabceac1d59441c17ca88f29c29bb6334f588892f6",
+    "Hasu_E01_SV3_A07_draw01_guide_d6fd1f070d.mp4": "d6fd1f070d19c803e2a7ea1bfcf689136d5dc57d02d3eaa85aaece10d281f722",
+    "Hasu_E01_SV3_head_front_e050fd83f8.png": "e050fd83f8fdedcb0542733bbf1909b945023a465890db33520ca36ca519ede4",
+    "Hasu_E01_SV3_A08_draw01_mix_3833dda740.wav": "3833dda740f0e88b08f428d5496acaae6fc2640272c0ebb67b283c89e097d312",
+    "Hasu_E01_SV3_A08_draw01_guide_c1fad8cf5a.mp4": "c1fad8cf5ae7d72f8669615e19d1f641d2ac389ca90785d07b5cfb612ae3fae4",
+    "Hasu_E01_SV3_B09_draw01_mix_64e8d38da6.wav": "64e8d38da679675afd72602210d0ecec27014c71323751c855e5fbaaabc5a738",
+    "Hasu_E01_SV3_B09_draw01_guide_10e768c2d4.mp4": "10e768c2d41109eac17b2bde0dad764deee2b56e33ca3b15221d8fa193b73c39",
+    "Hasu_E01_SV3_head_front_ea45aa34e1.png": "ea45aa34e1f1ca8ef647c4465b4cee863053fdc153c192ce5dde7ee4c335ae7c",
+    "Hasu_E01_SV3_B10_draw01_mix_38e54b6920.wav": "38e54b6920a8f78365d4a27edc5298907e30399e73f59ca2675f2cd6d7eaa552",
+    "Hasu_E01_SV3_B10_draw01_guide_5b6e9e7261.mp4": "5b6e9e7261314a528a0d745b5f3ddbd407b0cbc6ead19cca65be3393f667bac1",
+    "Hasu_E01_SV3_B11_draw01_mix_0f5b29884e.wav": "0f5b29884ee4f9acfe53bc2119c25eefd24f58b59fe74a280d5eb5d5aedff4a8",
+    "Hasu_E01_SV3_B11_draw01_guide_bcf1132037.mp4": "bcf1132037e3a293bc4f4419d6096a09c8f7d3a00f688e908f66356bd97d6ae3",
+    "Hasu_E01_SV3_B12_draw01_mix_43b3b180d8.wav": "43b3b180d846ebbec108f14922721bccb5aae6396cb45ba9f2c07e3d33e414d1",
+    "Hasu_E01_SV3_B12_draw01_guide_3cd8d388a2.mp4": "3cd8d388a253bdd6f54292a694eaa37be7c05f205a0ce14e1833f1697483e5a2",
+    "Hasu_E01_SV3_C13_k0.png": "ec257bdea1e190487beda2c170e60ba217164ea055c62fdc47de8749dcfb1eb3",
+    "Hasu_E01_SV3_C13_k1.png": "7a1447fa9459ced2d40b1e8cf8b2a831b3e1c89f5dc380428a111605ae2af1cb",
+    "Hasu_E01_SV3_C13_k3.png": "75b3ad61d34888fa18dc0805844f2def33a25473e89635f8b5f894c8aabeb166",
+    "Hasu_Bus10_8188_1227_C13_draw01_mix.wav": "e730c2ddcf8e5a65449bdea80cbd3d6b5da0a12d01cc483909e815a5d4945f40",
+    "Hasu_E01_SV3_C14_k0.png": "1367a63a97d8402c0988aa3ba7529701f63db23f2605e62602518bbe17db5b9a",
+    "Hasu_E01_SV3_C14_k3.png": "b7ae8a248cff20dc0e2d0e093f4b639a5472a051e81814e2a746b49cf535bcb1",
+    "Hasu_E01_SV3_C14_k2.png": "6e58a8eca5d92036e10c92737157d7f8c7264e42faa262d8cd194b28dd54703c",
+    "Hasu_Bus10_8188_1227_C14_draw02_mix.wav": "67c67623a1fdd9724ecfecc93cd1112e3d3ec2905db55f92f004915c4837fa11",
+    "Hasu_E01_SV3_C15_k0.png": "6d84afa24973f51448f17bf4295a7215e48da32456bc569f447f572c87210441",
+    "Hasu_E01_SV3_C15_k1.png": "1b6c341f460784f1587ac0f325c3cf64d74b558b1da31eea22e2e41f61b533f8",
+    "Hasu_E01_SV3_C15_k3.png": "d3efce8cb678bf00f70808968c02dd3f3a172535a360b3df98e8d6a9ab901a3f",
+    "Hasu_Bus10_8188_1227_C15_draw03_mix.wav": "129a567840049af7b71ca5a4570a6be28ebd0794998f7a29a92b7335a7b4e2ff",
+    "Hasu_E01_SV3_C16_k0.png": "b69180976876dd9ad3a6096ac04ca36f5064c6d82af4b10dbb1df4f5f8ffa510",
+    "Hasu_E01_SV3_C16_k2.png": "e2cc6be6a3f240e7fcff370d71ca5a909d6f4a6ae28163be49023841fbe6c5d1",
+    "Hasu_E01_SV3_C16_k3.png": "dbd2a8a9127cfc6c76911e94f623ffaf8b104c7fe0098ea9dfe988b4c4af9377",
+    "Hasu_Bus10_8188_1227_C16_draw02_mix.wav": "9cd3f84ed20ab0d2e520cc04758cd3d23295c2e5984f9b6ea1fed01806a77206",
+    "Hasu_E01_SV3_D17_ref0.png": "b69180976876dd9ad3a6096ac04ca36f5064c6d82af4b10dbb1df4f5f8ffa510",
+    "Hasu_E01_SV3_D17_ref1.png": "dbd2a8a9127cfc6c76911e94f623ffaf8b104c7fe0098ea9dfe988b4c4af9377",
+    "Hasu_E01_SV3_D17_draw01_mix.wav": "daaf2de635e7cc58ae77b387736932d99fb8b8c68cd86322b7166f90681fecf0",
+    "Hasu_E01_SV3_D17_draw01_guide.mp4": "04b85a73ecc54195b8ad7e11617bdabab0f78fa8eec293bc37a8b499031a5f35",
+    "Hasu_E01_SV3_D18_ref0.png": "6d84afa24973f51448f17bf4295a7215e48da32456bc569f447f572c87210441",
+    "Hasu_E01_SV3_D18_ref1.png": "4ebc3ea1691aec10200fe52225a339934ba038d278bbd5fcc3fb38e7a687ec10",
+    "Hasu_E01_SV3_D18_draw01_mix.wav": "544229c14395e7caa3547465201d7b454c8ac7feada26d36d0b31c79bc2bb77f",
+    "Hasu_E01_SV3_D18_draw01_guide.mp4": "6541d97769a9edd86af2b4dbe8abd82935cdd2402b9b08e73b3fda511c899b8c",
+    "Hasu_E01_SV3_D19_draw01_mix_7402e601ef.wav": "7402e601efa0ed4cb93a70f792972ef86cd46ee79b0166fa67b25e5bb4a83a66",
+    "Hasu_E01_SV3_D19_draw01_guide_f76fdebe35.mp4": "f76fdebe350bab247878eae1cbf5361c22f349a5dd6047afebcad44279e75534",
+    "Hasu_E01_SV3_D20_draw01_mix_e4773a8473.wav": "e4773a84738468f0cf98fcc4258cd30bd76142b903b689bc5b5d089b31a008f3",
+    "Hasu_E01_SV3_D20_draw01_guide_b7c5f235a9.mp4": "b7c5f235a9cb2e44edf8fc7c84436e10df22251739c1c8aede49c4ddfab4dc85",
+    "Hasu_E01_SV3_E21_draw01_mix_329dfb4081.wav": "329dfb4081aac0dd73a60b37eb638e3c0b0ab27634ad5ee60a535b502413b8c8",
+    "Hasu_E01_SV3_E21_draw01_guide_fce19ef507.mp4": "fce19ef5072fce61289a60e7f9be98e3a3984c3e538b0bdff9615d63f17be7e8",
+    "Hasu_E01_SV3_E22_draw01_mix_d44b3713c4.wav": "d44b3713c43e02025775888fb787a2f2fe5227a9f2bdfd7ae4b6353538f064b9",
+    "Hasu_E01_SV3_E22_draw01_guide_23322b5cb5.mp4": "23322b5cb52f660723b2419b0dc6ef236a46ff4bd412a8c6d3b65e53288b7e9b",
+    "Hasu_E01_SV3_E23_draw01_mix_19478b20e9.wav": "19478b20e9ec47b8f419e487c1ce4ea69c19c28fb8f1c3b208f48702d1594dcc",
+    "Hasu_E01_SV3_E23_draw01_guide_116ed970d2.mp4": "116ed970d26ac6ea362ec1bbd630554e8b5db7733a9fed0877b80b967d21fe2e",
+    "Hasu_E01_SV3_E24_draw01_mix_a5563774b0.wav": "a5563774b094b8075e9f92957d3627d7707289c52b5c63b9b5ba65d1e872b5a7",
+    "Hasu_E01_SV3_E24_draw01_guide_3f3e14cc4b.mp4": "3f3e14cc4b97efe22a71a77427d7ca9c7dd8ebdfd339d61f3b8c92b54f0b2885"
+  }
+}

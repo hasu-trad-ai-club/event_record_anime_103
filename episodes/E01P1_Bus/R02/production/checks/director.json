@@ -1,0 +1,42 @@
+[
+  {
+    "name": "A_Ribbon",
+    "shots": [
+      "A04",
+      "A05"
+    ],
+    "lead": 17,
+    "runtime": "Seg #2: continuity guide — 5f from seg #1 (AV latent, +audio); sample=90f → export 73f",
+    "pack_sha256": "cd3fa0504b6ac7be0570bca4db99762eb27bc8a33e9f070e29b57bcd56d830b4"
+  },
+  {
+    "name": "B_Memory",
+    "shots": [
+      "B09",
+      "B10"
+    ],
+    "lead": 17,
+    "runtime": "Seg #2: continuity guide — 5f from seg #1 (AV latent, +audio); sample=124f → export 107f",
+    "pack_sha256": "5c39dd14f946c206a465f6fed097c10d818015c922606a9f8ec4b7a92cfead00"
+  },
+  {
+    "name": "C_Goodbye",
+    "shots": [
+      "C13",
+      "C14"
+    ],
+    "lead": 17,
+    "runtime": "Seg #2: continuity guide — 5f from seg #1 (AV latent, +audio); sample=107f → export 90f",
+    "pack_sha256": "c9a2379d47c39662b939b387babda25e6460350496e804a2afd10c5b6024a3eb"
+  },
+  {
+    "name": "E_Seat",
+    "shots": [
+      "E21",
+      "E22"
+    ],
+    "lead": 17,
+    "runtime": "Seg #2: continuity guide — 5f from seg #1 (AV latent, +audio); sample=124f → export 107f",
+    "pack_sha256": "14166f12e8310095d594db29f4fe1a9bd56be0595c98e0fc4b4cc7d62c41eba6"
+  }
+]

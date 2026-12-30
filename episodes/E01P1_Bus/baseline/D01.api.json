@@ -1,0 +1,212 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "MiniMaxH3MemoryEfficientSageAttentionPatch",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ]
+    }
+  },
+  "3": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "2",
+        0
+      ],
+      "lora_name": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+      "strength_model": 0.85
+    }
+  },
+  "4": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "type": "minimax",
+      "device": "default"
+    }
+  },
+  "5": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+    }
+  },
+  "6": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+    }
+  },
+  "10": {
+    "class_type": "MiniMaxH3Director",
+    "inputs": {
+      "model": [
+        "3",
+        0
+      ],
+      "video_vae": [
+        "5",
+        0
+      ],
+      "audio_vae": [
+        "6",
+        0
+      ],
+      "clip": [
+        "4",
+        0
+      ],
+      "task_type": "r2v — 参考主体生视频(Reference to Video)",
+      "global_prompt": "春日清晨，行驶在金泽的校车内，蓝紫长椅左端是橙色立杆和小窗，右端是大窗。清透的日系二维手绘动画，极细的局部色描线，线端收尖，明净的两层赛璐璐阴影，睫毛与虹膜高光精细，发丝透着春日的逆光。",
+      "bd_grp_sample": "采样设置",
+      "cfg": 1.0,
+      "seed": 12260341,
+      "frame_rate": 24.0,
+      "width": 1024,
+      "height": 576,
+      "ref_max_size": 864,
+      "total_frames": 309,
+      "timeline_data": "{\"version\": 5, \"editMode\": \"segment\", \"timelineMode\": \"prompt_batch\", \"frameRate\": 24, \"width\": 1024, \"height\": 576, \"refMaxSize\": 864, \"videoClips\": [], \"video\": {\"fileName\": \"\", \"videoFile\": \"\", \"type\": \"input\", \"frames\": [], \"frameMap\": [], \"subfolder\": \"\"}, \"output\": {\"mode\": \"fixed\", \"longEdge\": 1024, \"width\": 1024, \"height\": 576, \"exportMode\": \"all\", \"maxExportFrames\": 0, \"continuityEnabled\": false, \"continuityOverlapFrames\": 22}, \"segments\": [{\"id\": \"D01_1\", \"start\": 0, \"frameCount\": 73, \"length\": 73, \"durationSec\": 3.0416666666666665, \"taskType\": \"r2v — 参考主体生视频(Reference to Video)\", \"prompt\": \"镜头是看向空座的主观插入，借<Picture 1>俯视蓝紫长椅，左端红黄按钮、窗下连成一排的椅垫，明亮的斜阳。只有从画面右边伸进来的一只手和袖口，脸和身体全在画外。<Picture 2>仅参考花帆的酒红长袖与白色双金线袖口。她热切地在画外说「せっかくバスで隣の席になれたんだよ！」手从右上落到空座上方，腕部轻轻翻转，五指自然并拢掌心朝上，顺着空位往画面左侧一送，停住，像是把这个位置介绍给对方。长椅宽大的蓝色平面保持清楚，占据大部分画面，近处手背一道阳光滑过去。镜头向着手势轻轻平移。\\n窗外近树向左流动，远山轻移，车内光斑一掠而过。一个连贯镜头，无剪切、文字、旁人或配图边框。逐拍跟随<Audio 1>里的日语人声和停顿，静听时闭口。\", \"negativePrompt\": \"\", \"refs\": [{\"index\": 0, \"imageFile\": \"SR01/Stop.png\", \"type\": \"input\", \"fileName\": \"Stop.png\"}, {\"index\": 1, \"imageFile\": \"SR01/Kside.png\", \"type\": \"input\", \"fileName\": \"Kside.png\"}], \"refAudios\": [{\"index\": 0, \"audioFile\": \"SR01/D01_01.wav\", \"type\": \"input\", \"fileName\": \"D01_01.wav\"}], \"referenceVideo\": {}, \"refVideos\": [], \"continuousReference\": false}, {\"id\": \"D01_2\", \"start\": 73, \"frameCount\": 56, \"length\": 56, \"durationSec\": 2.3333333333333335, \"taskType\": \"r2v — 参考主体生视频(Reference to Video)\", \"prompt\": \"只有花帆的脸和白色水手领。<Picture 1>为杏桃发、暗红制服和领巾，<Picture 2>确定同一人的斜侧脸、兔耳夹与青绿色眼睛，<Picture 3>是她站立处身后的右侧车窗。摄影机靠近车窗，向右略仰，人物的眼睛占画幅上三分之一，鼻尖始终朝左。在她含着一口气期待的瞬间开始。花帆眼睛睁大，朝左边齐眼高的同伴一脸认真地说「これってもう、運命じゃん！」说到「運命」时眼底映出掠过的亮窗，她一握拳凑到下巴，急促地向前探，发丝轻弹，说完合上唇扬起嘴角等回应。镜头跟着她探身稍稍贴近。\\n窗外近树向左流动，远山轻移，车内光斑一掠而过。一个连贯镜头，无剪切、文字、旁人或配图边框。逐拍跟随<Audio 1>里的日语人声和停顿，静听时闭口。\", \"negativePrompt\": \"\", \"refs\": [{\"index\": 0, \"imageFile\": \"SR01/K.png\", \"type\": \"input\", \"fileName\": \"K.png\"}, {\"index\": 1, \"imageFile\": \"SR01/K_three_quarter.png\", \"type\": \"input\", \"fileName\": \"K_three_quarter.png\"}, {\"index\": 2, \"imageFile\": \"SR01/Kwindow.png\", \"type\": \"input\", \"fileName\": \"Kwindow.png\"}], \"refAudios\": [{\"index\": 0, \"audioFile\": \"SR01/D01_02.wav\", \"type\": \"input\", \"fileName\": \"D01_02.wav\"}], \"referenceVideo\": {}, \"refVideos\": [], \"continuousReference\": false}, {\"id\": \"D01_3\", \"start\": 129, \"frameCount\": 90, \"length\": 90, \"durationSec\": 3.75, \"taskType\": \"r2v — 参考主体生视频(Reference to Video)\", \"prompt\": \"匹配上镜眼睛的高度，切沙耶香朝右的纯侧面大近景，左边一人，画右留出一大块绿树横移的小窗。<Picture 1>是她穿的米色开衫、蓝发与丝带，<Picture 2>只取她侧面的脸、鼻尖和蓝眼，<Picture 3>为左窗。她已经站起，蓝色眼睛平视右方同高的伙伴，短暂合眼，轻叹着毫不客气地反驳「全然大した縁じゃないですよね」。嘴形按字音连续变化。说到最后单独的「それ」才睁开眼，瞥向右侧画外。她的下巴纹丝不动，薄蓝发带轻晃，眼神里有一点无可奈何。始终仅此一人，摄影机固定。\\n窗外近树向左流动，远山轻移，车内光斑一掠而过。一个连贯镜头，无剪切、文字、旁人或配图边框。逐拍跟随<Audio 1>里的日语人声和停顿，静听时闭口。\", \"negativePrompt\": \"\", \"refs\": [{\"index\": 0, \"imageFile\": \"SR01/S.png\", \"type\": \"input\", \"fileName\": \"S.png\"}, {\"index\": 1, \"imageFile\": \"SR01/Sside.png\", \"type\": \"input\", \"fileName\": \"Sside.png\"}, {\"index\": 2, \"imageFile\": \"SR01/Sbench.png\", \"type\": \"input\", \"fileName\": \"Sbench.png\"}], \"refAudios\": [{\"index\": 0, \"audioFile\": \"SR01/D01_03.wav\", \"type\": \"input\", \"fileName\": \"D01_03.wav\"}], \"referenceVideo\": {}, \"refVideos\": [], \"continuousReference\": false}, {\"id\": \"D01_4\", \"start\": 219, \"frameCount\": 90, \"length\": 90, \"durationSec\": 3.75, \"taskType\": \"r2v — 参考主体生视频(Reference to Video)\", \"prompt\": \"沿过道朝车窗斜看两人的腰上中景，<Picture 3>是吊环和远处大窗，左近右远。左前景<Picture 2>穿着米杏开衫的沙耶香站在小窗旁面向右，<Picture 4>是她的右向侧脸。<Picture 1>的花帆站在右边大窗旁，侧身朝左。只有这两人，彼此目光同高。花帆忽然把双手往身后一背，带着一脸好奇，俯身凑向同伴，轻快地问「ねえ、お名前は？」只动她的嘴。问完她合嘴一动不动地等。两人之间的空隙缩小。沙耶香一怔，微微缩回肩膀，移开眼神，轻叹后垂下头。两人仍然站在各自的椅子前，车外光影滑过，最后留一秒钟沉默。\\n窗外近树向左流动，远山轻移，车内光斑一掠而过。一个连贯镜头，无剪切、文字、旁人或配图边框。逐拍跟随<Audio 1>里的日语人声和停顿，静听时闭口。\", \"negativePrompt\": \"\", \"refs\": [{\"index\": 0, \"imageFile\": \"SR01/Kside.png\", \"type\": \"input\", \"fileName\": \"Kside.png\"}, {\"index\": 1, \"imageFile\": \"SR01/S.png\", \"type\": \"input\", \"fileName\": \"S.png\"}, {\"index\": 2, \"imageFile\": \"SR01/Aisle.png\", \"type\": \"input\", \"fileName\": \"Aisle.png\"}, {\"index\": 3, \"imageFile\": \"SR01/Sside.png\", \"type\": \"input\", \"fileName\": \"Sside.png\"}], \"refAudios\": [{\"index\": 0, \"audioFile\": \"SR01/D01_04.wav\", \"type\": \"input\", \"fileName\": \"D01_04.wav\"}], \"referenceVideo\": {}, \"refVideos\": [], \"continuousReference\": false}], \"gen\": {\"defaultFrameCount\": 73}, \"runSelectEnabled\": false, \"runSelection\": [], \"global\": {\"taskType\": \"r2v — 参考主体生视频(Reference to Video)\", \"prompt\": \"春日清晨，行驶在金泽的校车内，蓝紫长椅左端是橙色立杆和小窗，右端是大窗。清透的日系二维手绘动画，极细的局部色描线，线端收尖，明净的两层赛璐璐阴影，睫毛与虹膜高光精细，发丝透着春日的逆光。\", \"commonEnabled\": true, \"refs\": [], \"refAudios\": [], \"referenceVideo\": {}, \"continuousReference\": false}, \"totalFrames\": 309, \"durationSec\": 12.875}",
+      "steps": 7,
+      "sampler": "euler",
+      "scheduler": "beta",
+      "shift_video": 12.0,
+      "shift_audio": 3.0,
+      "clear_vram_between_segments": false,
+      "export_source_images": false
+    }
+  },
+  "11": {
+    "class_type": "PreviewAny",
+    "inputs": {
+      "source": [
+        "10",
+        5
+      ]
+    }
+  },
+  "20": {
+    "class_type": "ImageFromBatch",
+    "inputs": {
+      "image": [
+        "10",
+        0
+      ],
+      "batch_index": 0,
+      "length": 64
+    }
+  },
+  "21": {
+    "class_type": "ImageFromBatch",
+    "inputs": {
+      "image": [
+        "10",
+        0
+      ],
+      "batch_index": 73,
+      "length": 54
+    }
+  },
+  "31": {
+    "class_type": "ImageBatch",
+    "inputs": {
+      "image1": [
+        "20",
+        0
+      ],
+      "image2": [
+        "21",
+        0
+      ]
+    }
+  },
+  "22": {
+    "class_type": "ImageFromBatch",
+    "inputs": {
+      "image": [
+        "10",
+        0
+      ],
+      "batch_index": 129,
+      "length": 74
+    }
+  },
+  "32": {
+    "class_type": "ImageBatch",
+    "inputs": {
+      "image1": [
+        "31",
+        0
+      ],
+      "image2": [
+        "22",
+        0
+      ]
+    }
+  },
+  "23": {
+    "class_type": "ImageFromBatch",
+    "inputs": {
+      "image": [
+        "10",
+        0
+      ],
+      "batch_index": 219,
+      "length": 82
+    }
+  },
+  "33": {
+    "class_type": "ImageBatch",
+    "inputs": {
+      "image1": [
+        "32",
+        0
+      ],
+      "image2": [
+        "23",
+        0
+      ]
+    }
+  },
+  "43": {
+    "class_type": "LoadAudio",
+    "inputs": {
+      "audio": "SR01/D01_master.wav"
+    }
+  },
+  "44": {
+    "class_type": "CreateVideo",
+    "inputs": {
+      "images": [
+        "33",
+        0
+      ],
+      "fps": 24.0,
+      "audio": [
+        "43",
+        0
+      ]
+    }
+  },
+  "45": {
+    "class_type": "SaveVideo",
+    "inputs": {
+      "video": [
+        "44",
+        0
+      ],
+      "filename_prefix": "SR01/D01",
+      "format": "auto",
+      "codec": "auto"
+    }
+  }
+}

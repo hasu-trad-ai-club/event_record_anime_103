@@ -1,0 +1,46 @@
+{
+ "takes": [
+  {
+   "source": "A_Ribbon.mp4",
+   "sha256": "0a6937fd28edcf63f7d56642313db0100a2205572f570f2c80305222f988055f",
+   "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1024,
+    "height": 576,
+    "avg_frame_rate": "24/1",
+    "duration": "7.500000",
+    "nb_frames": "180"
+   }
+  },
+  {
+   "source": "A_Ribbon_hi.mp4",
+   "sha256": "03d5843ea3ed02b78306578151bde0062fb388b7beb04e717a786a8379ccb3c2",
+   "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1536,
+    "height": 864,
+    "avg_frame_rate": "24/1",
+    "duration": "7.500000",
+    "nb_frames": "180"
+   }
+  }
+ ],
+ "shots": [
+  {
+   "c": "A04",
+   "start": 0,
+   "n": 107,
+   "head": 0,
+   "link": false
+  },
+  {
+   "c": "A05",
+   "start": 107,
+   "n": 73,
+   "head": 17,
+   "link": true
+  }
+ ]
+}

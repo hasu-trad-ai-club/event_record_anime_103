@@ -1,0 +1,684 @@
+[
+  {
+    "id": "A01",
+    "first": 0,
+    "end": 68,
+    "framing": "略仰单人中近景",
+    "performance": "抬头、握拳、笑开",
+    "visual_check": "窗框、竖扶手",
+    "reason": "开场先听见花帆想做什么。",
+    "intent": "FIX",
+    "start_cue": "切入即定机位",
+    "stop_cue": "保持至切出",
+    "guide": "work/layout/A01_fix.mp4",
+    "transform": {
+      "source_frame": 762,
+      "eye": [
+        0.055,
+        -1.12,
+        1.15
+      ],
+      "at": [
+        0.337,
+        -0.145,
+        1.354
+      ],
+      "fov": 43.2
+    },
+    "from_hfov": 43.2,
+    "to_hfov": 43.2
+  },
+  {
+    "id": "A02",
+    "first": 68,
+    "end": 150,
+    "framing": "斜俯双人全景",
+    "performance": "一站一坐，先抬眼再回头",
+    "visual_check": "座椅靠背",
+    "reason": "第一次交代车厢和邻座的距离。",
+    "intent": "FIX",
+    "start_cue": "切入即定机位",
+    "stop_cue": "保持至切出",
+    "guide": "work/layout/A02_fix.mp4",
+    "transform": {
+      "source_frame": 830,
+      "eye": [
+        0.066,
+        -2.73,
+        1.72
+      ],
+      "at": [
+        -0.016,
+        0.015,
+        0.955
+      ],
+      "fov": 53.0
+    },
+    "from_hfov": 53.0,
+    "to_hfov": 53.0
+  },
+  {
+    "id": "A03",
+    "first": 150,
+    "end": 231,
+    "framing": "俯拍反打近景",
+    "performance": "指尖停在下巴，犹豫后发问",
+    "visual_check": "小窗左侧扶手",
+    "reason": "看清沙耶香的迟疑。",
+    "intent": "FIX",
+    "start_cue": "切入即定机位",
+    "stop_cue": "保持至切出",
+    "guide": "work/layout/A03_fix.mp4",
+    "transform": {
+      "source_frame": 912,
+      "eye": [
+        0.15,
+        -0.86,
+        1.315
+      ],
+      "at": [
+        -0.452,
+        0.2,
+        1.074
+      ],
+      "fov": 38.25
+    },
+    "from_hfov": 38.25,
+    "to_hfov": 38.25
+  },
+  {
+    "id": "A04",
+    "first": 231,
+    "end": 328,
+    "framing": "单人中近景",
+    "performance": "摇头，目光移向自己的领口",
+    "visual_check": "大窗边缘",
+    "reason": "从否认转为发现共同点。",
+    "intent": "FIX",
+    "start_cue": "切入即定机位",
+    "stop_cue": "保持至切出",
+    "guide": "work/layout/A04_fix.mp4",
+    "transform": {
+      "source_frame": 993,
+      "eye": [
+        -0.51,
+        -1.12,
+        1.221
+      ],
+      "at": [
+        0.239,
+        -0.178,
+        1.284
+      ],
+      "fov": 41.9
+    },
+    "from_hfov": 41.9,
+    "to_hfov": 41.9
+  },
+  {
+    "id": "A05",
+    "first": 328,
+    "end": 368,
+    "framing": "领口特写",
+    "performance": "指向两条金线",
+    "visual_check": "衣领与指尖",
+    "reason": "把两人认出彼此的线索交给观众。",
+    "intent": "FIX",
+    "start_cue": "切入即定机位",
+    "stop_cue": "保持至切出",
+    "guide": "work/layout/A05_fix.mp4",
+    "transform": {
+      "source_frame": 1090,
+      "eye": [
+        -0.09,
+        -0.76,
+        1.315
+      ],
+      "at": [
+        0.28,
+        -0.154,
+        1.142
+      ],
+      "fov": 33.7
+    },
+    "from_hfov": 33.7,
+    "to_hfov": 33.7
+  },
+  {
+    "id": "A06",
+    "first": 368,
+    "end": 429,
+    "framing": "双人中远景",
+    "performance": "花帆示意领口，沙耶香抬眼",
+    "visual_check": "两扇窗的分隔",
+    "reason": "回到两人如何看待这件事。",
+    "intent": "FIX",
+    "start_cue": "切入即定机位",
+    "stop_cue": "保持至切出",
+    "guide": "work/layout/A06_fix.mp4",
+    "transform": {
+      "source_frame": 1130,
+      "eye": [
+        0.195,
+        -2.18,
+        1.36
+      ],
+      "at": [
+        -0.018,
+        0.07,
+        1.098
+      ],
+      "fov": 46.7
+    },
+    "from_hfov": 46.7,
+    "to_hfov": 46.7
+  },
+  {
+    "id": "A07",
+    "first": 429,
+    "end": 469,
+    "framing": "单人中景",
+    "performance": "鞠躬后抬头，发梢回弹",
+    "visual_check": "窗框",
+    "reason": "给鞠躬的幅度留足空间。",
+    "intent": "FIX",
+    "start_cue": "切入即定机位",
+    "stop_cue": "保持至切出",
+    "guide": "work/layout/A07_fix.mp4",
+    "transform": {
+      "source_frame": 1191,
+      "eye": [
+        -0.835,
+        -1.127,
+        1.19
+      ],
+      "at": [
+        0.273,
+        -0.189,
+        1.24
+      ],
+      "fov": 45.6
+    },
+    "from_hfov": 45.6,
+    "to_hfov": 45.6
+  },
+  {
+    "id": "A08",
+    "first": 469,
+    "end": 552,
+    "framing": "俯拍近景",
+    "performance": "半拍迟疑，欲言又止",
+    "visual_check": "下车按钮",
+    "reason": "留给听者的反应。",
+    "intent": "FIX",
+    "start_cue": "切入即定机位",
+    "stop_cue": "保持至切出",
+    "guide": "work/layout/A08_fix.mp4",
+    "transform": {
+      "source_frame": 1231,
+      "eye": [
+        0.15,
+        -0.75,
+        1.28
+      ],
+      "at": [
+        -0.44,
+        0.18,
+        1.077
+      ],
+      "fov": 36.0
+    },
+    "from_hfov": 36.0,
+    "to_hfov": 36.0
+  },
+  {
+    "id": "B09",
+    "first": 552,
+    "end": 664,
+    "framing": "单人中远景",
+    "performance": "展开双臂，停留，再收回",
+    "visual_check": "窗框",
+    "reason": "事先留出两手的空间，动作完成时看清她有多开心。",
+    "intent": "FIX",
+    "start_cue": "切入即定机位",
+    "stop_cue": "保持至切出",
+    "guide": "work/layout/B09_fix.mp4",
+    "transform": {
+      "source_frame": 1314,
+      "eye": [
+        -0.29,
+        -1.51,
+        1.18
+      ],
+      "at": [
+        0.31,
+        -0.155,
+        1.22
+      ],
+      "fov": 52.0
+    },
+    "from_hfov": 52.0,
+    "to_hfov": 52.0
+  },
+  {
+    "id": "B10",
+    "first": 664,
+    "end": 754,
+    "framing": "偏右近景",
+    "performance": "双手收回，视线落下",
+    "visual_check": "窗框",
+    "reason": "声线放低，把注意力留给眼睛。",
+    "intent": "FIX",
+    "start_cue": "切入即定机位",
+    "stop_cue": "保持至切出",
+    "guide": "work/layout/B10_fix.mp4",
+    "transform": {
+      "source_frame": 1426,
+      "eye": [
+        0.125,
+        -1.28,
+        1.477
+      ],
+      "at": [
+        0.196,
+        -0.185,
+        1.31
+      ],
+      "fov": 41.0
+    },
+    "from_hfov": 41.0,
+    "to_hfov": 41.0
+  },
+  {
+    "id": "B11",
+    "first": 754,
+    "end": 786,
+    "framing": "下车按钮特写",
+    "performance": "窗外叶影掠过，按钮不动",
+    "visual_check": "按钮和椅背",
+    "reason": "让停顿落到车里的物件上。",
+    "intent": "FIX",
+    "start_cue": "切入即定机位",
+    "stop_cue": "保持至切出",
+    "guide": "work/layout/B11_fix.mp4",
+    "transform": {
+      "source_frame": 1516,
+      "eye": [
+        -0.523,
+        -0.583,
+        1.159
+      ],
+      "at": [
+        -0.804,
+        0.134,
+        0.621
+      ],
+      "fov": 35.1
+    },
+    "from_hfov": 35.1,
+    "to_hfov": 35.1
+  },
+  {
+    "id": "B12",
+    "first": 786,
+    "end": 858,
+    "framing": "略仰近景",
+    "performance": "抬头、闭眼、睁眼望向左下",
+    "visual_check": "竖杆",
+    "reason": "从回忆回到眼前的听众。",
+    "intent": "FIX",
+    "start_cue": "切入即定机位",
+    "stop_cue": "保持至切出",
+    "guide": "work/layout/B12_fix.mp4",
+    "transform": {
+      "source_frame": 1548,
+      "eye": [
+        -0.515,
+        -1.116,
+        1.07
+      ],
+      "at": [
+        0.287,
+        -0.172,
+        1.32
+      ],
+      "fov": 41.4
+    },
+    "from_hfov": 41.4,
+    "to_hfov": 41.4
+  },
+  {
+    "id": "C13",
+    "first": 858,
+    "end": 906,
+    "framing": "越肩近景",
+    "performance": "听完才应声，合嘴后低头",
+    "visual_check": "小窗、下车按钮",
+    "reason": "看沙耶香接话后作出离开的决定。",
+    "intent": "FIX",
+    "start_cue": "切入即定机位",
+    "stop_cue": "保持至切出",
+    "guide": "work/layout/C13_fix.mp4",
+    "transform": {
+      "source_frame": 1620,
+      "eye": [
+        0.765,
+        -1.22,
+        1.62
+      ],
+      "at": [
+        -0.375,
+        0.125,
+        1.106
+      ],
+      "fov": 32.8
+    },
+    "from_hfov": 32.8,
+    "to_hfov": 32.8
+  },
+  {
+    "id": "C14",
+    "first": 906,
+    "end": 973,
+    "framing": "双人中远景",
+    "performance": "沙耶香起身，花帆的目光跟上来",
+    "visual_check": "窗框、椅背",
+    "reason": "让两人的眼线从一高一低变成平视。",
+    "intent": "FIX",
+    "start_cue": "切入即定机位",
+    "stop_cue": "保持至切出",
+    "guide": "work/layout/C14_fit.mp4",
+    "transform": {
+      "source_frame": 1668,
+      "eye": [
+        0.31,
+        -2.22,
+        1.22
+      ],
+      "at": [
+        -0.075,
+        -0.06,
+        1.161
+      ],
+      "fov": 44.7
+    },
+    "from_hfov": 44.7,
+    "to_hfov": 44.7
+  },
+  {
+    "id": "C15",
+    "first": 973,
+    "end": 1019,
+    "framing": "花帆反应近景",
+    "performance": "喊停、换气、追问",
+    "visual_check": "竖杆、窗沿",
+    "reason": "用切近和表情传达突然慌张。",
+    "intent": "FIX",
+    "start_cue": "切入即定机位",
+    "stop_cue": "保持至切出",
+    "guide": "work/layout/C15_fix.mp4",
+    "transform": {
+      "source_frame": 1735,
+      "eye": [
+        -0.654,
+        -1.095,
+        1.407
+      ],
+      "at": [
+        0.246,
+        -0.159,
+        1.343
+      ],
+      "fov": 35.6
+    },
+    "from_hfov": 35.6,
+    "to_hfov": 35.6
+  },
+  {
+    "id": "C16",
+    "first": 1019,
+    "end": 1098,
+    "framing": "低机位侧面双人中景",
+    "performance": "花帆前探，沙耶香轻退",
+    "visual_check": "窗框、车壁",
+    "reason": "两个人的距离发生变化，观众同时看到反应。",
+    "intent": "FIX",
+    "start_cue": "切入即定机位",
+    "stop_cue": "保持至切出",
+    "guide": "work/layout/C16_joint.mp4",
+    "transform": {
+      "source_frame": 1781,
+      "eye": [
+        -0.905,
+        -1.476,
+        1.102
+      ],
+      "at": [
+        -0.008,
+        -0.138,
+        1.265
+      ],
+      "fov": 44.4
+    },
+    "from_hfov": 44.4,
+    "to_hfov": 44.4
+  },
+  {
+    "id": "D17",
+    "first": 1098,
+    "end": 1162,
+    "framing": "俯视双人远景",
+    "performance": "摊手指空位，收回胸前",
+    "visual_check": "座垫、窗台",
+    "reason": "先让观众看懂她为什么说邻座。",
+    "intent": "FIX",
+    "start_cue": "切入即定机位",
+    "stop_cue": "保持至切出",
+    "guide": "work/layout/D17_joint.mp4",
+    "transform": {
+      "source_frame": 1860,
+      "eye": [
+        0.108,
+        -2.44,
+        1.977
+      ],
+      "at": [
+        -0.055,
+        -0.056,
+        1.036
+      ],
+      "fov": 43.7
+    },
+    "from_hfov": 43.7,
+    "to_hfov": 43.7
+  },
+  {
+    "id": "D18",
+    "first": 1162,
+    "end": 1216,
+    "framing": "单人近景到特写",
+    "performance": "眼睛亮起，闭眼笑，发梢回落",
+    "visual_check": "扶手、眼睛",
+    "reason": "从看座位转为体会花帆把巧合当成命运的喜悦。",
+    "intent": "保留原镜推进",
+    "start_cue": "想到命运，眼睛亮起来",
+    "stop_cue": "闭眼笑定住后留出回弹",
+    "guide": "Hasu_E01_SV3_D18_draw01_guide.mp4",
+    "from_hfov": 38.7,
+    "to_hfov": 33.9
+  },
+  {
+    "id": "D19",
+    "first": 1216,
+    "end": 1290,
+    "framing": "平视单人近景",
+    "performance": "冷静地反驳，停一下再补一句",
+    "visual_check": "小窗边",
+    "reason": "留住两个人的温差。",
+    "intent": "FIX",
+    "start_cue": "切入即定机位",
+    "stop_cue": "保持至切出",
+    "guide": "work/layout/D19_fix.mp4",
+    "transform": {
+      "source_frame": 1978,
+      "eye": [
+        0.24,
+        -1.035,
+        1.415
+      ],
+      "at": [
+        -0.348,
+        -0.111,
+        1.361
+      ],
+      "fov": 38.25
+    },
+    "from_hfov": 38.25,
+    "to_hfov": 38.25
+  },
+  {
+    "id": "D20",
+    "first": 1290,
+    "end": 1372,
+    "framing": "双人中景",
+    "performance": "花帆凑近，沙耶香后仰",
+    "visual_check": "两扇窗的分隔",
+    "reason": "让相反的动作出现在同一画面里。",
+    "intent": "FIX",
+    "start_cue": "切入即定机位",
+    "stop_cue": "保持至切出",
+    "guide": "work/layout/D20_fix.mp4",
+    "transform": {
+      "source_frame": 2052,
+      "eye": [
+        0.34,
+        -2.0,
+        1.31
+      ],
+      "at": [
+        -0.057,
+        -0.145,
+        1.243
+      ],
+      "fov": 42.0
+    },
+    "from_hfov": 42.0,
+    "to_hfov": 42.0
+  },
+  {
+    "id": "E21",
+    "first": 1372,
+    "end": 1426,
+    "framing": "单人中景",
+    "performance": "报名字后坐下，发带弹回",
+    "visual_check": "按钮、靠背",
+    "reason": "坐下是她决定留下来的动作。",
+    "intent": "FIX",
+    "start_cue": "切入即定机位",
+    "stop_cue": "保持至切出",
+    "guide": "work/layout/E21_fit.mp4",
+    "transform": {
+      "source_frame": 2134,
+      "eye": [
+        -0.058,
+        -1.528,
+        1.325
+      ],
+      "at": [
+        -0.382,
+        0.015,
+        1.228
+      ],
+      "fov": 55.4
+    },
+    "from_hfov": 55.4,
+    "to_hfov": 55.4
+  },
+  {
+    "id": "E22",
+    "first": 1426,
+    "end": 1515,
+    "framing": "双人全景",
+    "performance": "两人终于并肩，相视一瞬",
+    "visual_check": "座椅、窗框",
+    "reason": "回应开场一站一坐的构图。",
+    "intent": "FIX",
+    "start_cue": "切入即定机位",
+    "stop_cue": "保持至切出",
+    "guide": "work/layout/E22_fix.mp4",
+    "transform": {
+      "source_frame": 2188,
+      "eye": [
+        -0.138,
+        -2.68,
+        1.62
+      ],
+      "at": [
+        -0.022,
+        0.126,
+        0.949
+      ],
+      "fov": 49.0
+    },
+    "from_hfov": 49.0,
+    "to_hfov": 49.0
+  },
+  {
+    "id": "E23",
+    "first": 1515,
+    "end": 1583,
+    "framing": "平视近景",
+    "performance": "自我介绍，歪头直呼名字",
+    "visual_check": "大窗边",
+    "reason": "把熟络的速度交给停顿和笑容。",
+    "intent": "FIX",
+    "start_cue": "切入即定机位",
+    "stop_cue": "保持至切出",
+    "guide": "work/layout/E23_fix.mp4",
+    "transform": {
+      "source_frame": 2277,
+      "eye": [
+        -0.31,
+        -0.69,
+        1.043
+      ],
+      "at": [
+        0.331,
+        0.16,
+        1.051
+      ],
+      "fov": 39.0
+    },
+    "from_hfov": 39.0,
+    "to_hfov": 39.0
+  },
+  {
+    "id": "E24",
+    "first": 1583,
+    "end": 1614,
+    "framing": "平视近景",
+    "performance": "轻叹，再睁眼",
+    "visual_check": "小窗边",
+    "reason": "给沙耶香一个独立的反应。",
+    "intent": "FIX",
+    "start_cue": "切入即定机位",
+    "stop_cue": "保持至切出",
+    "guide": "work/layout/E24_fix.mp4",
+    "transform": {
+      "source_frame": 2345,
+      "eye": [
+        0.248,
+        -0.632,
+        1.15
+      ],
+      "at": [
+        -0.422,
+        0.195,
+        1.078
+      ],
+      "fov": 39.6
+    },
+    "from_hfov": 39.6,
+    "to_hfov": 39.6
+  }
+]

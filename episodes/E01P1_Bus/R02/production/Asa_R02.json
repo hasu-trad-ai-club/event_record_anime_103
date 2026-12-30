@@ -1,0 +1,1278 @@
+{
+ "absolute_start": 762,
+ "absolute_end": 2376,
+ "frames": 1614,
+ "duration": 67.25,
+ "fps": 24,
+ "shots": [
+  {
+   "c": "A01",
+   "name": "A01_resolve",
+   "first": 0,
+   "frames": 68,
+   "guide": "caf0a673d3b2c504b4700a7bbee0528186317716fb816e715475e9bc29249946",
+   "take": "2389aa17ed1125d242a6928bf06ae2aeee9397570fd07c71880485564d063813",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "08d917f9a4ddfb484a550d0f38e2be01351aa6576a7f9c712e2f2d245efd22cb",
+   "palette": {
+    "leaf": [
+     164,
+     206,
+     167
+    ],
+    "wall": [
+     189,
+     196,
+     211
+    ],
+    "coral": [
+     149,
+     170,
+     237
+    ],
+    "wine": [
+     65,
+     56,
+     115
+    ],
+    "kface": [
+     194,
+     211,
+     245
+    ]
+   },
+   "midtones": -5.0,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 0
+  },
+  {
+   "c": "A02",
+   "name": "A02_listen",
+   "first": 4,
+   "frames": 82,
+   "guide": "ac48b9e5c5cbcc6ec608c0724ce78e13327e3537024f2bdc7c6d28996e67e715",
+   "take": "f0cfeca96bcc900370e62d56681b6d11121438b88372a502f1190997fd1d7638",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "6a2b83a03841f799542838b5f97ca0f77b660ee406660f309d66c5655367759c",
+   "palette": {
+    "leaf": [
+     171,
+     203,
+     162
+    ],
+    "seat": [
+     127,
+     76,
+     68
+    ],
+    "wall": [
+     190,
+     189,
+     199
+    ],
+    "coral": [
+     137,
+     158,
+     236
+    ],
+    "wine": [
+     63,
+     48,
+     95
+    ],
+    "indigo": [
+     105,
+     67,
+     68
+    ],
+    "kface": [
+     190,
+     207,
+     247
+    ],
+    "sface": [
+     178,
+     191,
+     222
+    ]
+   },
+   "midtones": -1.49,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 68
+  },
+  {
+   "c": "A03",
+   "name": "A03_keyed",
+   "first": 0,
+   "frames": 81,
+   "guide": "2106221643781d4d9322435ed144b7b4d64cbcd319e070634b1c6002eec3efbb",
+   "take": "71b64d377e127e5b846f72cc4258cab006876ce215df7133e705accdfab626ec",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "bb149b699464fbabba7c7bac092cb1587723a0bcf5ba482df9d8f10dbb2e192f",
+   "palette": {
+    "leaf": [
+     173,
+     212,
+     169
+    ],
+    "seat": [
+     135,
+     75,
+     66
+    ],
+    "wall": [
+     178,
+     182,
+     191
+    ],
+    "wine": [
+     58,
+     49,
+     96
+    ],
+    "indigo": [
+     119,
+     71,
+     75
+    ],
+    "sface": [
+     199,
+     209,
+     238
+    ]
+   },
+   "midtones": -5.0,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 150
+  },
+  {
+   "c": "A04",
+   "name": "A04_collar",
+   "first": 3,
+   "frames": 97,
+   "guide": "979080b04090a154deb0e6509ed0a227e6517d10bb36538ba314def32a3c5651",
+   "take": "173419d49e42e1450e6c1eb470dfc958e070db5ee444c12197de502ed7aac1be",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "942cebc283bfd88bb952fdbc4ea4a0c6c6f019819cb5687de9c4f7a122f12355",
+   "palette": {
+    "leaf": [
+     152,
+     176,
+     140
+    ],
+    "seat": [
+     138,
+     75,
+     73
+    ],
+    "wall": [
+     150,
+     140,
+     144
+    ],
+    "coral": [
+     141,
+     164,
+     230
+    ],
+    "wine": [
+     54,
+     43,
+     90
+    ],
+    "kface": [
+     194,
+     210,
+     240
+    ]
+   },
+   "midtones": -0.33,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 231
+  },
+  {
+   "c": "A05",
+   "name": "A_Ribbon",
+   "first": 132,
+   "frames": 40,
+   "guide": "e681afb9ab4ac930a1a49a1473c77d412ee290d7ae8e066ad82075661f757abb",
+   "take": "03d5843ea3ed02b78306578151bde0062fb388b7beb04e717a786a8379ccb3c2",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "8e84f7625787c95579f3283a241d6fcdf3f4a3825e1021e01602f6f90c435073",
+   "palette": {
+    "leaf": [
+     174,
+     206,
+     164
+    ],
+    "seat": [
+     69,
+     32,
+     11
+    ],
+    "wall": [
+     134,
+     134,
+     124
+    ],
+    "coral": [
+     126,
+     145,
+     197
+    ],
+    "wine": [
+     35,
+     33,
+     110
+    ],
+    "kface": [
+     199,
+     221,
+     242
+    ]
+   },
+   "midtones": 5.23,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 328
+  },
+  {
+   "c": "A06",
+   "name": "A06_keyed",
+   "first": 6,
+   "frames": 61,
+   "guide": "f3b181e8a3a884bd0dc79daef8c0332dd1bd9e0a9611751123c010296b70c886",
+   "take": "69ad63e62469c4e96fae9919e123ccdd57d916d649393c33b650649d5ec95a41",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "b7fd057e79d671957c7af86df67c1c05cb6d68af4a9bb020324e0d42766773ff",
+   "palette": {
+    "leaf": [
+     165,
+     192,
+     152
+    ],
+    "seat": [
+     129,
+     70,
+     65
+    ],
+    "wall": [
+     191,
+     194,
+     202
+    ],
+    "coral": [
+     145,
+     171,
+     238
+    ],
+    "wine": [
+     61,
+     46,
+     97
+    ],
+    "indigo": [
+     109,
+     64,
+     69
+    ],
+    "kface": [
+     197,
+     214,
+     248
+    ],
+    "sface": [
+     175,
+     188,
+     213
+    ]
+   },
+   "midtones": -1.71,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 368
+  },
+  {
+   "c": "A07",
+   "name": "A07_keyed",
+   "first": 10,
+   "frames": 40,
+   "guide": "b498710cfb23981973a7bd5335b84be39014ba715ed42595ff95085adecaa7a6",
+   "take": "5398b47bbc5ae91d3acd8a1c7052230901be36e5ff65f7cdbca8c5a2d1a77ede",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "6b26b29a4c1879322261ac686b65f7c12f9af12201b5df9e158cffde0f85f0fa",
+   "palette": {
+    "leaf": [
+     189,
+     218,
+     176
+    ],
+    "seat": [
+     131,
+     75,
+     67
+    ],
+    "wall": [
+     177,
+     170,
+     171
+    ],
+    "coral": [
+     143,
+     166,
+     238
+    ],
+    "wine": [
+     60,
+     48,
+     103
+    ],
+    "kface": [
+     196,
+     214,
+     246
+    ]
+   },
+   "midtones": -4.9,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 429
+  },
+  {
+   "c": "A08",
+   "name": "A08_keyed",
+   "first": 7,
+   "frames": 83,
+   "guide": "1df5e2f05cf6b9a2dc2fd8eae54082a850ec23aefbbf4c8034ea5acbabfb567c",
+   "take": "95d09f48bef6e9f43de54ed7c20ed38163189645b35cdd1417b8c6cb6f120a5d",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "697050a4ef61a4fa98b22aef226b5635aa4955988af949f791446cbc1eb6ac4f",
+   "palette": {
+    "leaf": [
+     159,
+     202,
+     160
+    ],
+    "seat": [
+     139,
+     78,
+     70
+    ],
+    "wall": [
+     181,
+     185,
+     194
+    ],
+    "wine": [
+     66,
+     54,
+     101
+    ],
+    "indigo": [
+     127,
+     77,
+     81
+    ],
+    "sface": [
+     197,
+     205,
+     231
+    ]
+   },
+   "midtones": -5.0,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 469
+  },
+  {
+   "c": "B09",
+   "name": "B09_release",
+   "first": 8,
+   "frames": 112,
+   "guide": "075b4b8c833646d8f7806333883d8e7de35ee993658cda7546e07f5613fbff6a",
+   "take": "dbeaa575ac6566158d6320cccea849dc6941377c14c43ce5cb83c76695129ba5",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "f9f977194966820524717c19572ee6fe2bc55a52a55947a99de8abfd72c5673f",
+   "palette": {
+    "leaf": [
+     151,
+     183,
+     146
+    ],
+    "seat": [
+     104,
+     55,
+     47
+    ],
+    "wall": [
+     161,
+     158,
+     162
+    ],
+    "coral": [
+     129,
+     153,
+     230
+    ],
+    "wine": [
+     43,
+     33,
+     87
+    ],
+    "kface": [
+     188,
+     209,
+     242
+    ]
+   },
+   "midtones": 4.23,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 552
+  },
+  {
+   "c": "B10",
+   "name": "B10_daylight",
+   "first": 0,
+   "frames": 90,
+   "guide": "d97006d61fc41ff1ef35eaedb5b4771bfc7b2f2a415b36a7dbd70bd37a06c0d0",
+   "take": "bb9eaee9b00b8f27377fcbb05fd697e8646c273abc84e737a4ec5e140f560018",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "9d1c7c1a00c24a7fd7d6035c2418aa804ed7687e1ca7f9310b78f57ca063f5e2",
+   "palette": {
+    "leaf": [
+     172,
+     203,
+     169
+    ],
+    "seat": [
+     133,
+     74,
+     68
+    ],
+    "wall": [
+     171,
+     178,
+     187
+    ],
+    "coral": [
+     138,
+     164,
+     234
+    ],
+    "wine": [
+     53,
+     46,
+     97
+    ],
+    "kface": [
+     192,
+     213,
+     244
+    ]
+   },
+   "midtones": -4.03,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 664
+  },
+  {
+   "c": "B11",
+   "name": "B11_ride",
+   "first": 3,
+   "frames": 32,
+   "guide": "0c8ba4d74a95e9f7d193f59df4ceec016f4eee1ff374f2b366a3457de37206a8",
+   "take": "273a5926f1e5b73f5ac7174b03499b8f611780c77fbfd244f16603a5476caf48",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "899b1bdb3d73b0c13ec574d3fcbb17cbf76b6b6006a3bb22f7f2080fd2dce086",
+   "palette": {
+    "seat": [
+     79,
+     38,
+     35
+    ],
+    "wall": [
+     119,
+     123,
+     121
+    ],
+    "wine": [
+     43,
+     43,
+     86
+    ],
+    "indigo": [
+     68,
+     28,
+     29
+    ],
+    "sface": [
+     177,
+     196,
+     217
+    ]
+   },
+   "midtones": 18.0,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 754
+  },
+  {
+   "c": "B12",
+   "name": "B12_keyed",
+   "first": 0,
+   "frames": 72,
+   "guide": "9d237bf1f3e5b7ecd28813b49a3f967b10b9d8137929c8666c1415c3972c9e10",
+   "take": "638d539758f247dc23183b52d6d4fb317a2d057f574db1d7a8f23ec66b8e51c7",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "82a72df2d8cb953de4b25a1e3d697b2372630d8e5588c08a1b862c95a5662223",
+   "palette": {
+    "leaf": [
+     131,
+     194,
+     146
+    ],
+    "wall": [
+     155,
+     166,
+     166
+    ],
+    "coral": [
+     124,
+     147,
+     227
+    ],
+    "wine": [
+     47,
+     38,
+     90
+    ],
+    "kface": [
+     187,
+     205,
+     241
+    ]
+   },
+   "midtones": 2.4,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 786
+  },
+  {
+   "c": "C13",
+   "name": "C13_nod",
+   "first": 0,
+   "frames": 48,
+   "guide": "bcdb703a092426b4f9fb761505d2e0c50e54aa4c1be85d5c9f01d5acb814a233",
+   "take": "1edbd876ddb962bac18e417883fb30291b8c6e8bd82c34e4b2395d3abef1c4b3",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "3bcbbc08b81319bbc19d17afb703bb1ca661d19e248feb3f4d09ed72f83bcb30",
+   "palette": {
+    "leaf": [
+     176,
+     215,
+     177
+    ],
+    "seat": [
+     132,
+     74,
+     67
+    ],
+    "wall": [
+     183,
+     186,
+     196
+    ],
+    "coral": [
+     146,
+     166,
+     233
+    ],
+    "wine": [
+     61,
+     49,
+     98
+    ],
+    "indigo": [
+     120,
+     71,
+     75
+    ],
+    "kface": [
+     202,
+     214,
+     245
+    ],
+    "sface": [
+     182,
+     192,
+     218
+    ]
+   },
+   "midtones": -4.1,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 858
+  },
+  {
+   "c": "C14",
+   "name": "C14_rise",
+   "first": 4,
+   "frames": 67,
+   "guide": "5457d84568e482122995ba0dc5ceeaa5ef5750b737790686afde9f57b27b8d8e",
+   "take": "ccf13063dba3d8c8bb3698c0201a6199925aba2ec230b666ec2d7cf99f515ea0",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "bec27f004a8d4910d1f2c895e1f0b3eb1d3d500c7ef42483273dc7a129a0a99f",
+   "palette": {
+    "leaf": [
+     172,
+     199,
+     157
+    ],
+    "seat": [
+     132,
+     72,
+     67
+    ],
+    "wall": [
+     185,
+     193,
+     201
+    ],
+    "coral": [
+     149,
+     168,
+     237
+    ],
+    "wine": [
+     62,
+     47,
+     96
+    ],
+    "indigo": [
+     115,
+     69,
+     71
+    ],
+    "kface": [
+     199,
+     209,
+     245
+    ],
+    "sface": [
+     179,
+     192,
+     215
+    ]
+   },
+   "midtones": -2.3,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 906
+  },
+  {
+   "c": "C15",
+   "name": "C15_morning",
+   "first": 2,
+   "frames": 46,
+   "guide": "49e5569881a8cdeb230ac89e16f51381b0afcddd58f2559744a573ae3e920db6",
+   "take": "51bec804b9ba45e0a97145d8f1017df8229501e872a0027d323934350a469cd8",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "291cc0c52c75d3652af89181f5faf1187ce95f82640bb2915147829ff6b3363b",
+   "palette": {
+    "leaf": [
+     150,
+     182,
+     140
+    ],
+    "seat": [
+     78,
+     42,
+     27
+    ],
+    "wall": [
+     95,
+     95,
+     88
+    ],
+    "coral": [
+     99,
+     112,
+     187
+    ],
+    "wine": [
+     43,
+     37,
+     78
+    ],
+    "kface": [
+     168,
+     187,
+     223
+    ]
+   },
+   "midtones": 18.0,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 973
+  },
+  {
+   "c": "C16",
+   "name": "C16_cadence",
+   "first": 5,
+   "frames": 79,
+   "guide": "2a60abb8843300766c6a5a184463237a96b65ee058e077e1468d5f72e72da83a",
+   "take": "1aa6a9cbc37d9f9004ae549844140e7c47296e9a013b9449f360adf0d3fff71f",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "754e8607e795a3137861af014dddda0002a8f8e5edf33df6febbea400084e148",
+   "palette": {
+    "leaf": [
+     161,
+     190,
+     156
+    ],
+    "seat": [
+     120,
+     64,
+     61
+    ],
+    "wall": [
+     144,
+     145,
+     155
+    ],
+    "coral": [
+     128,
+     152,
+     228
+    ],
+    "wine": [
+     46,
+     33,
+     83
+    ],
+    "indigo": [
+     91,
+     52,
+     54
+    ],
+    "kface": [
+     182,
+     202,
+     240
+    ],
+    "sface": [
+     150,
+     170,
+     199
+    ]
+   },
+   "midtones": 6.96,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 1019
+  },
+  {
+   "c": "D17",
+   "name": "D17_keyed",
+   "first": 4,
+   "frames": 64,
+   "guide": "057bc4d07edebb30c98bfa4336cfdc53894ca4da13bb9fce723a60b7b3dcdd4c",
+   "take": "c5f5c6d02c29ded7ab80b89b702e55f82eadc795a3d65353d4327b1ebda36e66",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "82cb75a5ea367304f29d7a95a6300fdbef6d489b797cb7b19b11df73dd911f0e",
+   "palette": {
+    "leaf": [
+     185,
+     222,
+     184
+    ],
+    "seat": [
+     125,
+     67,
+     61
+    ],
+    "wall": [
+     188,
+     191,
+     203
+    ],
+    "coral": [
+     142,
+     166,
+     238
+    ],
+    "wine": [
+     56,
+     43,
+     91
+    ],
+    "indigo": [
+     112,
+     64,
+     70
+    ],
+    "kface": [
+     195,
+     209,
+     246
+    ],
+    "sface": [
+     171,
+     183,
+     209
+    ]
+   },
+   "midtones": -0.93,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 1098
+  },
+  {
+   "c": "D18",
+   "name": "D18_keyed",
+   "first": 1,
+   "frames": 54,
+   "guide": "1bcc74f4c4aa1300ba16f75241deef4537bb02c762abc327497f971d51acf0dd",
+   "take": "3b4162db11f5477d55b4cb9d07bd0b55f658b1d2a22c827b7d3df821b6a69d57",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "aee868b334422773e9d738f5993a76f21d2731a3871f30da014f1817c18d9eeb",
+   "palette": {
+    "leaf": [
+     166,
+     193,
+     152
+    ],
+    "seat": [
+     160,
+     91,
+     88
+    ],
+    "wall": [
+     170,
+     165,
+     163
+    ],
+    "coral": [
+     149,
+     170,
+     232
+    ],
+    "wine": [
+     61,
+     50,
+     102
+    ],
+    "kface": [
+     199,
+     214,
+     244
+    ]
+   },
+   "midtones": -5.0,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 1162
+  },
+  {
+   "c": "D19",
+   "name": "D19_keyed",
+   "first": 8,
+   "frames": 74,
+   "guide": "3c7ba71d1902f867f6358d734030605039cfa2bcb4b4b17f3214750406d0dd9d",
+   "take": "22cd1ac6b3afa9d012d5fdac874997561af429e2bb770523ce4b7f5cbe93403a",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "f3d0ee5b44c3229b7cde175cc9855fee4368343dd8a2b9bfb6cbc9ba848d15dc",
+   "palette": {
+    "leaf": [
+     158,
+     202,
+     152
+    ],
+    "seat": [
+     177,
+     104,
+     98
+    ],
+    "wall": [
+     176,
+     177,
+     186
+    ],
+    "wine": [
+     55,
+     47,
+     94
+    ],
+    "indigo": [
+     117,
+     70,
+     73
+    ],
+    "sface": [
+     193,
+     204,
+     234
+    ]
+   },
+   "midtones": -5.0,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 1216
+  },
+  {
+   "c": "D20",
+   "name": "D20_keyed",
+   "first": 4,
+   "frames": 82,
+   "guide": "9dc3675c193601d29ccef6818ab6fd69e9be71a613d345dccddfc1f06281f271",
+   "take": "40f6d5458f59c589fe071817a1877f15fbe8b765f669c699be20ca9e4129e154",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "23a887c9166fc65de3cbaa25c790b396009a45bc7a416ad0fbb3386748afa04d",
+   "palette": {
+    "leaf": [
+     169,
+     193,
+     151
+    ],
+    "seat": [
+     132,
+     74,
+     68
+    ],
+    "wall": [
+     186,
+     190,
+     196
+    ],
+    "coral": [
+     149,
+     166,
+     241
+    ],
+    "wine": [
+     60,
+     47,
+     96
+    ],
+    "indigo": [
+     111,
+     69,
+     71
+    ],
+    "kface": [
+     192,
+     209,
+     248
+    ],
+    "sface": [
+     172,
+     187,
+     212
+    ]
+   },
+   "midtones": -1.96,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 1290
+  },
+  {
+   "c": "E21",
+   "name": "E_Seat",
+   "first": 1,
+   "frames": 54,
+   "guide": "64b2a91827c9285a7053d9d7a57aedd8824a2528ee11c33dba023484a5a28d05",
+   "take": "fa9203a9ade24ffac891c3bd67ea16f7748548ea588c8b4b804dee9cdea09aab",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "59fddecc3677d12f227c2fb23e126cae162716f2eeca9125479ed35b51b3e9aa",
+   "palette": {
+    "leaf": [
+     149,
+     175,
+     138
+    ],
+    "seat": [
+     94,
+     50,
+     44
+    ],
+    "wall": [
+     161,
+     165,
+     173
+    ],
+    "wine": [
+     39,
+     34,
+     74
+    ],
+    "indigo": [
+     88,
+     55,
+     52
+    ],
+    "sface": [
+     147,
+     166,
+     196
+    ]
+   },
+   "midtones": 11.7,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 1372
+  },
+  {
+   "c": "E22",
+   "name": "E_Seat",
+   "first": 73,
+   "frames": 89,
+   "guide": "607d6edd23cd9b1a7e183ea334b6f857f5b08aded7d1920129efc828db16c70a",
+   "take": "fa9203a9ade24ffac891c3bd67ea16f7748548ea588c8b4b804dee9cdea09aab",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "a0bd6f1a1559dbdd5e835db6447d6517c7d61f3bdae26aeea8b35157670498ec",
+   "palette": {
+    "leaf": [
+     151,
+     189,
+     147
+    ],
+    "seat": [
+     82,
+     47,
+     39
+    ],
+    "wall": [
+     146,
+     152,
+     161
+    ],
+    "coral": [
+     113,
+     139,
+     212
+    ],
+    "wine": [
+     34,
+     32,
+     67
+    ],
+    "indigo": [
+     80,
+     50,
+     49
+    ],
+    "kface": [
+     173,
+     186,
+     218
+    ],
+    "sface": [
+     176,
+     186,
+     216
+    ]
+   },
+   "midtones": 11.1,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 1426
+  },
+  {
+   "c": "E23",
+   "name": "E23_introduce",
+   "first": 4,
+   "frames": 68,
+   "guide": "2b6c25703093db54e72b67f14bf99bbd7ec29011d103e87344807be8adf7d2a4",
+   "take": "ddefb9fe9927b70468332ff62bbfd6bf2c67d57c99cd345864c1db5f3c1b44af",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "cdf5db64681f8ff3877b202469226681312b54e60431ade01f1bc5facda175b5",
+   "palette": {
+    "leaf": [
+     168,
+     199,
+     150
+    ],
+    "seat": [
+     131,
+     70,
+     62
+    ],
+    "wall": [
+     162,
+     150,
+     146
+    ],
+    "coral": [
+     139,
+     161,
+     231
+    ],
+    "wine": [
+     56,
+     41,
+     97
+    ],
+    "kface": [
+     202,
+     215,
+     242
+    ]
+   },
+   "midtones": -0.91,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 1515
+  },
+  {
+   "c": "E24",
+   "name": "E24_cadence",
+   "first": 1,
+   "frames": 31,
+   "guide": "70f2bab6768e429cb4d0dcd8fb3695e96d108b6a8ddc0286f14515260b838a2a",
+   "take": "382984ab9f79bda92b1dac4283c0db8ef09fc69fc736464f47cdb3b8a80bf92c",
+   "mode": "tone",
+   "photography": "f653d5e58d123a5ffa83b7045ac971824ffbd6d238a0f1c3e45e46799f63e62f",
+   "conform": "ff159c0064abdee933baaebdb4934adb1586961e85be2533f288202da90e66b4",
+   "bounce": "573ecea419cf03382564d48eaaca2d27d70596245cf420cbbbed80b43085054c",
+   "illumination": "6379030b102d656741bf1dba0967b22cd73446920eb9c53e20188d538cf7971f",
+   "palette": {
+    "leaf": [
+     164,
+     198,
+     152
+    ],
+    "seat": [
+     137,
+     73,
+     66
+    ],
+    "wall": [
+     179,
+     186,
+     199
+    ],
+    "wine": [
+     56,
+     44,
+     91
+    ],
+    "indigo": [
+     114,
+     70,
+     71
+    ],
+    "sface": [
+     196,
+     206,
+     234
+    ]
+   },
+   "midtones": -3.34,
+   "response": "c0b81fbbe608a56dbd20442536d8de3186e2691887b7841901f352a144e6f322",
+   "frame": 1583
+  }
+ ],
+ "soundtrack": "0dd4f32a337386fc7c0d2998ee8aabbe57b8ede1475207e5f9d72d73b6d45b69",
+ "captions": "9be980dbac122631b8eb06fa11a18620886e78b8aabfac48567058d0d7764d4b",
+ "outputs": {
+  "Clean": {
+   "file": "Asa_R02_Clean.mp4",
+   "sha256": "2b7699b3b386c30ba82a4a5b75ce5cd84f11851fcf493d04aef5401cd1c6f498",
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 1920,
+     "height": 1080,
+     "avg_frame_rate": "24/1",
+     "duration": "67.250000",
+     "nb_frames": "1614"
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio",
+     "sample_rate": "48000",
+     "channels": 2,
+     "avg_frame_rate": "0/0",
+     "duration": "67.250000",
+     "nb_frames": "3154"
+    }
+   ]
+  },
+  "ZH": {
+   "file": "Asa_R02_ZH.mp4",
+   "sha256": "494d05b830a01b79ce72290218670bab398353d68fbb1c652c8aa5825f7f4336",
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 1920,
+     "height": 1080,
+     "avg_frame_rate": "24/1",
+     "duration": "67.250000",
+     "nb_frames": "1614"
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio",
+     "sample_rate": "48000",
+     "channels": 2,
+     "avg_frame_rate": "0/0",
+     "duration": "67.250000",
+     "nb_frames": "3154"
+    }
+   ]
+  }
+ }
+}

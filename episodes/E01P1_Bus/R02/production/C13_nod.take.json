@@ -1,0 +1,38 @@
+{
+ "takes": [
+  {
+   "source": "C13_nod.mp4",
+   "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1024,
+    "height": 576,
+    "avg_frame_rate": "24/1",
+    "duration": "2.333333",
+    "nb_frames": "56"
+   },
+   "sha256": "dea8bb3a2de9a74678cdc2520ee3a7392b38a183f878a50984ce15207112ad93"
+  },
+  {
+   "source": "C13_nod_hi.mp4",
+   "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1536,
+    "height": 864,
+    "avg_frame_rate": "24/1",
+    "duration": "2.333333",
+    "nb_frames": "56"
+   },
+   "sha256": "1edbd876ddb962bac18e417883fb30291b8c6e8bd82c34e4b2395d3abef1c4b3"
+  }
+ ],
+ "shots": [
+  {
+   "c": "C13",
+   "start": 0,
+   "n": 56,
+   "link": false
+  }
+ ]
+}

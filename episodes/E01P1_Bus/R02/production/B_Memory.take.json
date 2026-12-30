@@ -1,0 +1,46 @@
+{
+ "takes": [
+  {
+   "source": "B_Memory.mp4",
+   "sha256": "2b61166d63470b9f05adafcda8ae53b6a658c98a0414281f2e3f3fcb6c5884a3",
+   "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1024,
+    "height": 576,
+    "avg_frame_rate": "24/1",
+    "duration": "9.625000",
+    "nb_frames": "231"
+   }
+  },
+  {
+   "source": "B_Memory_hi.mp4",
+   "sha256": "d073cd432d8091d48654c8f93707d987af138eaa61288f363363338be87e1bf5",
+   "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1536,
+    "height": 864,
+    "avg_frame_rate": "24/1",
+    "duration": "9.625000",
+    "nb_frames": "231"
+   }
+  }
+ ],
+ "shots": [
+  {
+   "c": "B09",
+   "start": 0,
+   "n": 124,
+   "head": 0,
+   "link": false
+  },
+  {
+   "c": "B10",
+   "start": 124,
+   "n": 107,
+   "head": 17,
+   "link": true
+  }
+ ]
+}

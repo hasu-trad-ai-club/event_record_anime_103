@@ -1,0 +1,116 @@
+{
+ "A01": {
+  "unit": "A01_resolve",
+  "offset": -2,
+  "pass": 2
+ },
+ "A02": {
+  "unit": "A02_listen",
+  "offset": 0,
+  "pass": 2
+ },
+ "A03": {
+  "unit": "A03_keyed",
+  "offset": -4,
+  "pass": 2
+ },
+ "A04": {
+  "unit": "A04_collar",
+  "offset": -2,
+  "pass": 2
+ },
+ "A05": {
+  "unit": "A_Ribbon",
+  "offset": 0
+ },
+ "A06": {
+  "unit": "A06_keyed",
+  "offset": 0,
+  "pass": 2
+ },
+ "A07": {
+  "unit": "A07_keyed",
+  "offset": 2,
+  "pass": 2
+ },
+ "A08": {
+  "unit": "A08_keyed",
+  "offset": 4,
+  "pass": 2
+ },
+ "B09": {
+  "unit": "B09_release",
+  "offset": 2,
+  "pass": 2
+ },
+ "B10": {
+  "unit": "B10_daylight",
+  "offset": 0,
+  "pass": 2
+ },
+ "B11": {
+  "unit": "B11_ride",
+  "offset": 0,
+  "pass": 2
+ },
+ "B12": {
+  "unit": "B12_keyed",
+  "offset": 0
+ },
+ "C13": {
+  "unit": "C13_nod",
+  "offset": -4,
+  "pass": 2
+ },
+ "C14": {
+  "unit": "C14_rise",
+  "offset": 1,
+  "pass": 2
+ },
+ "C15": {
+  "unit": "C15_morning",
+  "offset": -3,
+  "pass": 2
+ },
+ "C16": {
+  "unit": "C16_cadence",
+  "offset": 0,
+  "pass": 2
+ },
+ "D17": {
+  "unit": "D17_keyed",
+  "offset": 0,
+  "pass": 2
+ },
+ "D18": {
+  "unit": "D18_keyed",
+  "offset": 0,
+  "pass": 2
+ },
+ "D19": {
+  "unit": "D19_keyed",
+  "offset": 0
+ },
+ "D20": {
+  "unit": "D20_keyed",
+  "offset": 0
+ },
+ "E21": {
+  "unit": "E_Seat",
+  "offset": 0
+ },
+ "E22": {
+  "unit": "E_Seat",
+  "offset": 0
+ },
+ "E23": {
+  "unit": "E23_introduce",
+  "offset": 2,
+  "pass": 2
+ },
+ "E24": {
+  "unit": "E24_cadence",
+  "offset": -3,
+  "pass": 2
+ }
+}

@@ -1,0 +1,406 @@
+{
+ "1": {
+  "class_type": "UNETLoader",
+  "inputs": {
+   "unet_name": "Minimax-h3_Singularity_ref2va_v3_pruned_int8.safetensors",
+   "weight_dtype": "default"
+  }
+ },
+ "2": {
+  "class_type": "MiniMaxH3MemoryEfficientSageAttentionPatch",
+  "inputs": {
+   "model": [
+    "18",
+    0
+   ]
+  }
+ },
+ "4": {
+  "class_type": "CLIPLoader",
+  "inputs": {
+   "clip_name": "qwen3vl_32b_minimax_h3_ultra_uncensored_heretic_int8_convrot.safetensors",
+   "type": "minimax",
+   "device": "default"
+  }
+ },
+ "5": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+  }
+ },
+ "10": {
+  "class_type": "KSamplerSelect",
+  "inputs": {
+   "sampler_name": "res_multistep"
+  }
+ },
+ "11": {
+  "class_type": "BasicScheduler",
+  "inputs": {
+   "model": [
+    "61",
+    0
+   ],
+   "scheduler": "simple",
+   "steps": 4,
+   "denoise": 1.0
+  }
+ },
+ "12": {
+  "class_type": "RandomNoise",
+  "inputs": {
+   "noise_seed": 272926462
+  }
+ },
+ "13": {
+  "class_type": "BasicGuider",
+  "inputs": {
+   "model": [
+    "61",
+    0
+   ],
+   "conditioning": [
+    "52",
+    0
+   ]
+  }
+ },
+ "14": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "12",
+    0
+   ],
+   "guider": [
+    "13",
+    0
+   ],
+   "sampler": [
+    "10",
+    0
+   ],
+   "sigmas": [
+    "11",
+    0
+   ],
+   "latent_image": [
+    "9",
+    1
+   ]
+  }
+ },
+ "15": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "14",
+    0
+   ],
+   "vae": [
+    "5",
+    0
+   ]
+  }
+ },
+ "16": {
+  "class_type": "CreateVideo",
+  "inputs": {
+   "images": [
+    "15",
+    0
+   ],
+   "fps": 24,
+   "bit_depth": 8,
+   "color_space": "sRGB"
+  }
+ },
+ "17": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "video": [
+    "16",
+    0
+   ],
+   "format": "mp4",
+   "codec": "h264",
+   "filename_prefix": "video/Hasu_Asa/D18_keyed"
+  }
+ },
+ "60": {
+  "class_type": "MiniMaxLowVRAMAttention",
+  "inputs": {
+   "model": [
+    "2",
+    0
+   ],
+   "head_chunks": 14
+  }
+ },
+ "61": {
+  "class_type": "MiniMaxChunkFeedForward",
+  "inputs": {
+   "model": [
+    "60",
+    0
+   ],
+   "chunks": 16,
+   "seq_threshold": 4096
+  }
+ },
+ "18": {
+  "class_type": "LoraLoaderModelOnly",
+  "inputs": {
+   "model": [
+    "1",
+    0
+   ],
+   "lora_name": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+   "strength_model": 1.0
+  }
+ },
+ "7": {
+  "class_type": "LoadVideo",
+  "inputs": {
+   "file": "Asa_D18_v2cell.mp4"
+  }
+ },
+ "8": {
+  "class_type": "GetVideoComponents",
+  "inputs": {
+   "video": [
+    "7",
+    0
+   ]
+  }
+ },
+ "9": {
+  "class_type": "MiniMaxH3ReferenceToVideo",
+  "inputs": {
+   "clip": [
+    "4",
+    0
+   ],
+   "vae": [
+    "5",
+    0
+   ],
+   "prompt": "沿用关键帧的晨光与色指定。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。镜头只随参考缓缓推近一次，末尾停住。画面只有一人。<Picture 1>锁定花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Picture 2>是她说完时的表情上限。<Video 1>只提供构图、表演和车窗外的新绿。将线稿绘制成细腻的全彩二维动画，每一帧都是完整的彩色。花帆单人近景。她望向画外左侧，眼睛里出现小小的高光，抬起下巴，轻声笑着说「運命」。镜头向她的双眼缓缓靠近，最后半秒双眼一起闭合，嘴角收成一条小小的弧线，保持闭眼浅笑到最后一帧。发梢轻弹回落。对白口型严格跟随引导音频和停顿。说话嘴唇微张、短开短合，轻轻收口，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。淡象牙色车壁，银窗框，柔和蓝紫绒面长椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。",
+   "width": 1024,
+   "height": 576,
+   "length": 56,
+   "ref_image_size": "match",
+   "ref_videos.ref_video_0": [
+    "8",
+    0
+   ],
+   "ref_images.ref_image_0": [
+    "30",
+    0
+   ],
+   "ref_images.ref_image_1": [
+    "31",
+    0
+   ]
+  }
+ },
+ "6": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+  }
+ },
+ "51": {
+  "class_type": "LoadAudio",
+  "inputs": {
+   "audio": "Asa_D18.wav"
+  }
+ },
+ "52": {
+  "class_type": "MiniMaxH3AddGuide",
+  "inputs": {
+   "positive": [
+    "9",
+    0
+   ],
+   "latent": [
+    "9",
+    1
+   ],
+   "frame_idx": 0,
+   "audio": [
+    "51",
+    0
+   ],
+   "audio_vae": [
+    "6",
+    0
+   ],
+   "image": [
+    "39",
+    0
+   ],
+   "vae": [
+    "5",
+    0
+   ]
+  }
+ },
+ "80": {
+  "class_type": "LatentUpscaleModelLoader",
+  "inputs": {
+   "model_name": "minimax_h3_latent_upscaler_3d_v1_bf16.safetensors"
+  }
+ },
+ "81": {
+  "class_type": "MiniMaxH3LatentUpscaleWithModel",
+  "inputs": {
+   "model": [
+    "80",
+    0
+   ],
+   "samples": [
+    "14",
+    0
+   ],
+   "width": 1536,
+   "height": 864
+  }
+ },
+ "85": {
+  "class_type": "BasicGuider",
+  "inputs": {
+   "model": [
+    "61",
+    0
+   ],
+   "conditioning": [
+    "84",
+    0
+   ]
+  }
+ },
+ "86": {
+  "class_type": "ManualSigmas",
+  "inputs": {
+   "sigmas": "0.28, 0.13, 0.0"
+  }
+ },
+ "87": {
+  "class_type": "RandomNoise",
+  "inputs": {
+   "noise_seed": 272926463
+  }
+ },
+ "88": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "87",
+    0
+   ],
+   "guider": [
+    "85",
+    0
+   ],
+   "sampler": [
+    "10",
+    0
+   ],
+   "sigmas": [
+    "86",
+    0
+   ],
+   "latent_image": [
+    "81",
+    0
+   ]
+  }
+ },
+ "89": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "88",
+    0
+   ],
+   "vae": [
+    "5",
+    0
+   ]
+  }
+ },
+ "90": {
+  "class_type": "CreateVideo",
+  "inputs": {
+   "images": [
+    "89",
+    0
+   ],
+   "fps": 24,
+   "bit_depth": 8,
+   "color_space": "sRGB"
+  }
+ },
+ "91": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "video": [
+    "90",
+    0
+   ],
+   "format": "mp4",
+   "codec": "h264",
+   "filename_prefix": "video/Hasu_Asa/D18_keyed_hi"
+  }
+ },
+ "30": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "Asa_K2.png"
+  }
+ },
+ "31": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "Asa_K6.png"
+  }
+ },
+ "39": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "Asa_D18_key_bb69d1ce.png"
+  }
+ },
+ "84": {
+  "class_type": "MiniMaxH3AddGuide",
+  "inputs": {
+   "positive": [
+    "9",
+    0
+   ],
+   "latent": [
+    "81",
+    0
+   ],
+   "frame_idx": 0,
+   "audio": [
+    "51",
+    0
+   ],
+   "audio_vae": [
+    "6",
+    0
+   ],
+   "image": [
+    "39",
+    0
+   ],
+   "vae": [
+    "5",
+    0
+   ]
+  }
+ }
+}

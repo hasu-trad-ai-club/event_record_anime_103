@@ -46,3 +46,17 @@ cache/
 logs/
 .vscode/
 .idea/
+
+# E01P1 bus · CPU replay and three lighting shaders
+!/episodes/E01P1_Bus/R02/stage_source/orchard.glsl
+!/episodes/E01P1_Bus/R02/stage_source/road.glsl
+!/episodes/E01P1_Bus/R02/stage_source/sun.glsl
+!/episodes/E01P1_Bus/R02/work/bounce.py
+!/episodes/E01P1_Bus/R02/work/chroma.py
+!/episodes/E01P1_Bus/R02/work/common.py
+!/episodes/E01P1_Bus/R02/work/cut.py
+!/episodes/E01P1_Bus/R02/work/exposure.py
+!/episodes/E01P1_Bus/R02/work/morning.py
+!/episodes/E01P1_Bus/R02/work/replay.py
+!/episodes/E01P1_Bus/R02/work/screen.py
+!/episodes/E01P1_Bus/R02/work/survey.py

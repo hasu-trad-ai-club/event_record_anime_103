@@ -1,0 +1,395 @@
+{
+  "streams": {
+    "Asa_R02_Clean.mp4": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "avg_frame_rate": "24/1",
+        "duration": "67.250000",
+        "nb_frames": "1614"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "duration": "67.250000",
+        "nb_frames": "3154"
+      }
+    ],
+    "Asa_R02_ZH.mp4": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "avg_frame_rate": "24/1",
+        "duration": "67.250000",
+        "nb_frames": "1614"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "duration": "67.250000",
+        "nb_frames": "3154"
+      }
+    ],
+    "Asa_Stage.mp4": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "avg_frame_rate": "24/1",
+        "duration": "67.250000",
+        "nb_frames": "1614"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "duration": "67.250000",
+        "nb_frames": "3154"
+      }
+    ],
+    "Asa_Split.mp4": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 620,
+        "avg_frame_rate": "24/1",
+        "duration": "67.250000",
+        "nb_frames": "1614"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "duration": "67.250000",
+        "nb_frames": "3154"
+      }
+    ]
+  },
+  "audio": {
+    "Asa_R02_Clean.mp4": {
+      "decoded_samples": 3228672,
+      "trimmed_samples": 3228000,
+      "sha256": "c956f895e6a5137a6f96e85d464850d32ab27f3a7909a8a61a0aaa541a9a408d",
+      "windows": [
+        [
+          0,
+          0.99995
+        ],
+        [
+          0,
+          0.99998
+        ],
+        [
+          0,
+          0.999936
+        ]
+      ]
+    },
+    "Asa_R02_ZH.mp4": {
+      "decoded_samples": 3228672,
+      "trimmed_samples": 3228000,
+      "sha256": "c956f895e6a5137a6f96e85d464850d32ab27f3a7909a8a61a0aaa541a9a408d",
+      "windows": [
+        [
+          0,
+          0.99995
+        ],
+        [
+          0,
+          0.99998
+        ],
+        [
+          0,
+          0.999936
+        ]
+      ]
+    },
+    "Asa_Stage.mp4": {
+      "decoded_samples": 3228672,
+      "trimmed_samples": 3228000,
+      "sha256": "c956f895e6a5137a6f96e85d464850d32ab27f3a7909a8a61a0aaa541a9a408d",
+      "windows": [
+        [
+          0,
+          0.99995
+        ],
+        [
+          0,
+          0.99998
+        ],
+        [
+          0,
+          0.999936
+        ]
+      ]
+    },
+    "Asa_Split.mp4": {
+      "decoded_samples": 3228672,
+      "trimmed_samples": 3228000,
+      "sha256": "c956f895e6a5137a6f96e85d464850d32ab27f3a7909a8a61a0aaa541a9a408d",
+      "windows": [
+        [
+          0,
+          0.99995
+        ],
+        [
+          0,
+          0.99998
+        ],
+        [
+          0,
+          0.999936
+        ]
+      ]
+    }
+  },
+  "burned_samples": [
+    45,
+    11,
+    55,
+    12,
+    55,
+    26,
+    45,
+    26,
+    69,
+    13,
+    69,
+    79,
+    65,
+    21,
+    26,
+    31,
+    64,
+    55,
+    40,
+    65,
+    31,
+    35,
+    55,
+    45
+  ],
+  "non_caption_frames": 420,
+  "false_positives": 0,
+  "matched_frames": 1614,
+  "comparison_decoded": [
+    1614,
+    1614
+  ],
+  "matching": {
+    "A01": {
+      "start": 0,
+      "end": 68,
+      "mean_abs": 0.522,
+      "max_abs": 0.553,
+      "min_corr": 0.999838,
+      "min_at": 66
+    },
+    "A02": {
+      "start": 68,
+      "end": 150,
+      "mean_abs": 0.529,
+      "max_abs": 0.579,
+      "min_corr": 0.999922,
+      "min_at": 47
+    },
+    "A03": {
+      "start": 150,
+      "end": 231,
+      "mean_abs": 0.522,
+      "max_abs": 0.558,
+      "min_corr": 0.999916,
+      "min_at": 80
+    },
+    "A04": {
+      "start": 231,
+      "end": 328,
+      "mean_abs": 0.54,
+      "max_abs": 0.576,
+      "min_corr": 0.999886,
+      "min_at": 89
+    },
+    "A05": {
+      "start": 328,
+      "end": 368,
+      "mean_abs": 0.513,
+      "max_abs": 0.544,
+      "min_corr": 0.999959,
+      "min_at": 38
+    },
+    "A06": {
+      "start": 368,
+      "end": 429,
+      "mean_abs": 0.516,
+      "max_abs": 0.566,
+      "min_corr": 0.999928,
+      "min_at": 46
+    },
+    "A07": {
+      "start": 429,
+      "end": 469,
+      "mean_abs": 0.524,
+      "max_abs": 0.573,
+      "min_corr": 0.999915,
+      "min_at": 7
+    },
+    "A08": {
+      "start": 469,
+      "end": 552,
+      "mean_abs": 0.51,
+      "max_abs": 0.572,
+      "min_corr": 0.999918,
+      "min_at": 61
+    },
+    "B09": {
+      "start": 552,
+      "end": 664,
+      "mean_abs": 0.537,
+      "max_abs": 0.578,
+      "min_corr": 0.999917,
+      "min_at": 107
+    },
+    "B10": {
+      "start": 664,
+      "end": 754,
+      "mean_abs": 0.512,
+      "max_abs": 0.559,
+      "min_corr": 0.999898,
+      "min_at": 51
+    },
+    "B11": {
+      "start": 754,
+      "end": 786,
+      "mean_abs": 0.503,
+      "max_abs": 0.53,
+      "min_corr": 0.999941,
+      "min_at": 7
+    },
+    "B12": {
+      "start": 786,
+      "end": 858,
+      "mean_abs": 0.521,
+      "max_abs": 0.562,
+      "min_corr": 0.99993,
+      "min_at": 55
+    },
+    "C13": {
+      "start": 858,
+      "end": 906,
+      "mean_abs": 0.532,
+      "max_abs": 0.568,
+      "min_corr": 0.999921,
+      "min_at": 17
+    },
+    "C14": {
+      "start": 906,
+      "end": 973,
+      "mean_abs": 0.512,
+      "max_abs": 0.554,
+      "min_corr": 0.999928,
+      "min_at": 5
+    },
+    "C15": {
+      "start": 973,
+      "end": 1019,
+      "mean_abs": 0.537,
+      "max_abs": 0.566,
+      "min_corr": 0.999901,
+      "min_at": 41
+    },
+    "C16": {
+      "start": 1019,
+      "end": 1098,
+      "mean_abs": 0.545,
+      "max_abs": 0.603,
+      "min_corr": 0.999917,
+      "min_at": 3
+    },
+    "D17": {
+      "start": 1098,
+      "end": 1162,
+      "mean_abs": 0.515,
+      "max_abs": 0.571,
+      "min_corr": 0.999934,
+      "min_at": 47
+    },
+    "D18": {
+      "start": 1162,
+      "end": 1216,
+      "mean_abs": 0.532,
+      "max_abs": 0.558,
+      "min_corr": 0.999845,
+      "min_at": 51
+    },
+    "D19": {
+      "start": 1216,
+      "end": 1290,
+      "mean_abs": 0.52,
+      "max_abs": 0.589,
+      "min_corr": 0.999908,
+      "min_at": 43
+    },
+    "D20": {
+      "start": 1290,
+      "end": 1372,
+      "mean_abs": 0.513,
+      "max_abs": 0.555,
+      "min_corr": 0.999926,
+      "min_at": 81
+    },
+    "E21": {
+      "start": 1372,
+      "end": 1426,
+      "mean_abs": 0.519,
+      "max_abs": 0.548,
+      "min_corr": 0.999905,
+      "min_at": 21
+    },
+    "E22": {
+      "start": 1426,
+      "end": 1515,
+      "mean_abs": 0.518,
+      "max_abs": 0.584,
+      "min_corr": 0.999931,
+      "min_at": 46
+    },
+    "E23": {
+      "start": 1515,
+      "end": 1583,
+      "mean_abs": 0.514,
+      "max_abs": 0.544,
+      "min_corr": 0.999907,
+      "min_at": 13
+    },
+    "E24": {
+      "start": 1583,
+      "end": 1614,
+      "mean_abs": 0.511,
+      "max_abs": 0.539,
+      "min_corr": 0.99992,
+      "min_at": 29
+    }
+  },
+  "hashes": {
+    "Asa_R02_Clean.mp4": "2b7699b3b386c30ba82a4a5b75ce5cd84f11851fcf493d04aef5401cd1c6f498",
+    "Asa_R02_ZH.mp4": "494d05b830a01b79ce72290218670bab398353d68fbb1c652c8aa5825f7f4336",
+    "Asa_Stage.mp4": "96db5a0edb18081f5ee59200d7c1e915be735c287b0996939c6cd54c9b9bc965",
+    "Asa_Split.mp4": "1f1289e46933e9e86b4c71d80ab55a9c7c7fa42dec2b0e91c05d025fa90bfa22"
+  }
+}

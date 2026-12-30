@@ -1,0 +1,197 @@
+{
+ "1": {
+  "class_type": "UNETLoader",
+  "inputs": {
+   "unet_name": "Minimax-h3_Singularity_ref2va_v3_pruned_int8.safetensors",
+   "weight_dtype": "default"
+  }
+ },
+ "18": {
+  "class_type": "LoraLoaderModelOnly",
+  "inputs": {
+   "model": [
+    "1",
+    0
+   ],
+   "lora_name": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+   "strength_model": 1.0
+  }
+ },
+ "2": {
+  "class_type": "MiniMaxH3MemoryEfficientSageAttentionPatch",
+  "inputs": {
+   "model": [
+    "18",
+    0
+   ]
+  }
+ },
+ "60": {
+  "class_type": "MiniMaxLowVRAMAttention",
+  "inputs": {
+   "model": [
+    "2",
+    0
+   ],
+   "head_chunks": 14
+  }
+ },
+ "61": {
+  "class_type": "MiniMaxChunkFeedForward",
+  "inputs": {
+   "model": [
+    "60",
+    0
+   ],
+   "chunks": 16,
+   "seq_threshold": 4096
+  }
+ },
+ "4": {
+  "class_type": "CLIPLoader",
+  "inputs": {
+   "clip_name": "qwen3vl_32b_minimax_h3_ultra_uncensored_heretic_int8_convrot.safetensors",
+   "type": "minimax",
+   "device": "default"
+  }
+ },
+ "5": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+  }
+ },
+ "6": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+  }
+ },
+ "16": {
+  "class_type": "CreateVideo",
+  "inputs": {
+   "images": [
+    "40",
+    6
+   ],
+   "fps": 24,
+   "bit_depth": 8,
+   "color_space": "sRGB"
+  }
+ },
+ "17": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "video": [
+    "16",
+    0
+   ],
+   "format": "mp4",
+   "codec": "h264",
+   "filename_prefix": "video/Hasu_Asa/A_Ribbon"
+  }
+ },
+ "40": {
+  "class_type": "MiniMaxH3Director",
+  "inputs": {
+   "model": [
+    "61",
+    0
+   ],
+   "video_vae": [
+    "5",
+    0
+   ],
+   "audio_vae": [
+    "6",
+    0
+   ],
+   "clip": [
+    "4",
+    0
+   ],
+   "task_type": "r2v — 参考主体生视频(Reference to Video)",
+   "global_prompt": "",
+   "bd_grp_sample": "采样设置",
+   "cfg": 1.0,
+   "seed": 112108466,
+   "frame_rate": 24.0,
+   "width": 1024,
+   "height": 576,
+   "ref_max_size": 768,
+   "total_frames": 180,
+   "timeline_data": "{\"version\":5,\"editMode\":\"segment\",\"timelineMode\":\"prompt_batch\",\"totalFrames\":180,\"frameRate\":24,\"width\":1024,\"height\":576,\"refMaxSize\":768,\"output\":{\"mode\":\"fixed\",\"aspectRatio\":\"16:9 (宽屏)\",\"megapixels\":0.5625,\"multiple\":32,\"longEdge\":1024,\"width\":1024,\"height\":576,\"maxExportFrames\":0,\"exportMode\":\"all\",\"audioMode\":\"source\",\"continuityEnabled\":true,\"continuityOverlapFrames\":5,\"continuityMode\":\"guide\",\"continuityKeepTail\":false},\"videoClips\":[],\"video\":{\"fileName\":\"\",\"videoFile\":\"\",\"subfolder\":\"\",\"type\":\"input\",\"frames\":[],\"frameMap\":[],\"sourceFrameCount\":180,\"deletedSourceRanges\":[]},\"segments\":[{\"id\":\"A04\",\"name\":\"A04 没有呀 · 弯下腰确认\",\"start\":0,\"end\":107,\"length\":107,\"frameCount\":107,\"prompt\":\"日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。画面只有一人。<Picture 1>锁定花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Picture 2>是她说完时的表情上限。<Video 1>提供构图、表演和窗外新绿，线稿完全转成全彩的二维动画，所有画面色彩完整。中近景。花帆看向画外左下方，轻轻摇头说「ううん」。她垂眼看一下领口，又望向左下方问两人是不是一年级新生。一只手搭上红领巾，另一只手朝白色水手领靠近。复现<Audio 1>日语对白的节奏和停顿。小口型短开短合，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。浅灰车壁，银窗框，蓝紫座椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。<Picture 3>是花帆的正面服装设定。白领金色双线，领巾扣是带菱格的小金扣，腰带上的两颗小金扣。\",\"taskType\":\"r2v — 参考主体生视频(Reference to Video)\",\"refs\":[{\"index\":0,\"type\":\"input\",\"fileName\":\"Asa_K2.png\",\"subfolder\":\"\",\"imageFile\":\"Asa_K2.png\"},{\"index\":1,\"type\":\"input\",\"fileName\":\"Asa_K1.png\",\"subfolder\":\"\",\"imageFile\":\"Asa_K1.png\"},{\"index\":2,\"type\":\"input\",\"fileName\":\"Asa_front_735fce98.png\",\"subfolder\":\"\",\"imageFile\":\"Asa_front_735fce98.png\"}],\"refVideos\":[{\"index\":0,\"type\":\"input\",\"fileName\":\"Asa_A04_v2cell_timebase.mp4\",\"subfolder\":\"\",\"videoFile\":\"Asa_A04_v2cell_timebase.mp4\",\"sourceFrameCount\":107,\"frameRate\":24,\"width\":640,\"height\":360}],\"refAudios\":[{\"index\":0,\"type\":\"input\",\"fileName\":\"Asa_A04.wav\",\"subfolder\":\"\",\"audioFile\":\"Asa_A04.wav\",\"durationSec\":4.458333333333333}],\"negativePrompt\":\"\",\"continuityFromPrev\":false,\"asaLead\":0},{\"id\":\"A05\",\"name\":\"A05 快看 · 双金线\",\"start\":107,\"end\":180,\"length\":73,\"frameCount\":73,\"prompt\":\"切换到新机位，直接从参考视频的第一帧构图开始。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。<Picture 1>锁定衣领纹样。<Video 1>提供构图、表演和窗外新绿，线稿完全转成全彩的二维动画，所有画面色彩完整。只拍女生的领口和两只手。酒红色水手服，白色水手领沿左右边缘各有两条窄金线，红色领巾和小巧的金色菱形扣。两手顺着领口抬起，两侧的食指指向金线，其他手指自然弯曲，轻点以后停住。人物的头部始终在画外。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。浅灰车壁，银窗框，蓝紫座椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。\",\"taskType\":\"r2v — 参考主体生视频(Reference to Video)\",\"refs\":[{\"index\":0,\"type\":\"input\",\"fileName\":\"Asa_front_735fce98.png\",\"subfolder\":\"\",\"imageFile\":\"Asa_front_735fce98.png\"}],\"refVideos\":[{\"index\":0,\"type\":\"input\",\"fileName\":\"Asa_A05_v2cell_head17.mp4\",\"subfolder\":\"\",\"videoFile\":\"Asa_A05_v2cell_head17.mp4\",\"sourceFrameCount\":73,\"frameRate\":24,\"width\":640,\"height\":360}],\"refAudios\":[{\"index\":0,\"type\":\"input\",\"fileName\":\"Asa_A05_head17.wav\",\"subfolder\":\"\",\"audioFile\":\"Asa_A05_head17.wav\",\"durationSec\":3.0416666666666665}],\"negativePrompt\":\"\",\"continuityFromPrev\":true,\"asaLead\":17}],\"gen\":{\"defaultFrameCount\":107},\"runSelectEnabled\":false,\"runSelection\":[],\"global\":{\"taskType\":\"r2v — 参考主体生视频(Reference to Video)\",\"prompt\":\"\",\"refs\":[],\"refVideos\":[],\"refAudios\":[],\"commonEnabled\":false}}",
+   "steps": 4,
+   "sampler": "res_multistep",
+   "scheduler": "simple",
+   "shift_video": 12.0,
+   "shift_audio": 3.0,
+   "clear_vram_between_segments": true,
+   "clear_vram_before_refine": true,
+   "export_source_images": false,
+   "refine": [
+    "41",
+    0
+   ]
+  }
+ },
+ "41": {
+  "class_type": "MiniMaxH3DirectorRefine",
+  "inputs": {
+   "mode": "upscale",
+   "upscale_method": "h3_latent",
+   "latent_upscale_model": "minimax_h3_latent_upscaler_3d_v1_bf16.safetensors",
+   "sampler": "res_multistep",
+   "passes": 1,
+   "sigmas": [
+    "86",
+    0
+   ],
+   "seed_mode": "offset",
+   "aspect_ratio": "跟随导演台",
+   "megapixels": 1.265625,
+   "width": 1536,
+   "height": 864,
+   "confirm_first_pass": false
+  }
+ },
+ "86": {
+  "class_type": "ManualSigmas",
+  "inputs": {
+   "sigmas": "0.28, 0.13, 0.0"
+  }
+ },
+ "90": {
+  "class_type": "CreateVideo",
+  "inputs": {
+   "images": [
+    "40",
+    0
+   ],
+   "fps": 24,
+   "bit_depth": 8,
+   "color_space": "sRGB"
+  }
+ },
+ "91": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "video": [
+    "90",
+    0
+   ],
+   "format": "mp4",
+   "codec": "h264",
+   "filename_prefix": "video/Hasu_Asa/A_Ribbon_hi"
+  }
+ },
+ "42": {
+  "class_type": "PreviewAny",
+  "inputs": {
+   "source": [
+    "40",
+    5
+   ]
+  }
+ }
+}

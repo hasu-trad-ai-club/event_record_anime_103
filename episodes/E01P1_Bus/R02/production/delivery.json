@@ -1,0 +1,34 @@
+{
+  "Asa_R02_ZH.mp4": {
+    "bytes": 97564014,
+    "sha256": "494d05b830a01b79ce72290218670bab398353d68fbb1c652c8aa5825f7f4336"
+  },
+  "Asa_R02_Clean.mp4": {
+    "bytes": 97412579,
+    "sha256": "2b7699b3b386c30ba82a4a5b75ce5cd84f11851fcf493d04aef5401cd1c6f498"
+  },
+  "Asa_R02_Clean.zh-Hans.srt": {
+    "bytes": 1600,
+    "sha256": "204d56d2448018539f687d44cb96b489607e10f1a4783805ec93e81ab10115f7"
+  },
+  "Asa_Split.mp4": {
+    "bytes": 61155507,
+    "sha256": "1f1289e46933e9e86b4c71d80ab55a9c7c7fa42dec2b0e91c05d025fa90bfa22"
+  },
+  "Asa_Stage.mp4": {
+    "bytes": 42465252,
+    "sha256": "96db5a0edb18081f5ee59200d7c1e915be735c287b0996939c6cd54c9b9bc965"
+  },
+  "Asa_Review.html": {
+    "bytes": 331492,
+    "sha256": "c6813906a3d2e414e470ba81656820d976bada25c3be6e564abff83a66554a2e"
+  },
+  "Asa_R02_Project.zip": {
+    "bytes": 296645801,
+    "sha256": "c5ec57c189478eff221ce3c9c16b22803a478431cd2324b8c43339916635e960"
+  },
+  "Asa_Six_ZH.mp4": {
+    "bytes": 23154050,
+    "sha256": "364f9b5a6bd782f58dd603c76d95a179164041bcc49dff3d49f950be34105fe3"
+  }
+}

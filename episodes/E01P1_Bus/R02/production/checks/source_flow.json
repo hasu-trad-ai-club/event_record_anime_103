@@ -1,0 +1,94 @@
+{
+  "name": "E01P1-zh-source",
+  "sha256": "6418f6c3b9714e56373542e4bcfe7f163c358a3fe43a44a9ab5995e1bfc3824f",
+  "size": [
+    640,
+    360
+  ],
+  "parts": [
+    {
+      "start": 33.0,
+      "N": 1604,
+      "left": 0.9913,
+      "px_per_source": -18.0,
+      "px_per_s": -539.33
+    },
+    {
+      "start": 38.0,
+      "N": 1357,
+      "left": 0.9889,
+      "px_per_source": -17.26,
+      "px_per_s": -517.22
+    },
+    {
+      "start": 45.0,
+      "N": 1502,
+      "left": 0.992,
+      "px_per_source": -17.04,
+      "px_per_s": -510.74
+    },
+    {
+      "start": 51.0,
+      "N": 1505,
+      "left": 0.994,
+      "px_per_source": -17.19,
+      "px_per_s": -515.36
+    },
+    {
+      "start": 56.0,
+      "N": 1765,
+      "left": 0.9972,
+      "px_per_source": -18.01,
+      "px_per_s": -539.93
+    },
+    {
+      "start": 61.0,
+      "N": 1650,
+      "left": 0.9976,
+      "px_per_source": -18.0,
+      "px_per_s": -539.63
+    },
+    {
+      "start": 66.0,
+      "N": 1759,
+      "left": 0.9966,
+      "px_per_source": -18.0,
+      "px_per_s": -539.33
+    },
+    {
+      "start": 72.0,
+      "N": 1518,
+      "left": 0.996,
+      "px_per_source": -17.98,
+      "px_per_s": -538.73
+    },
+    {
+      "start": 77.0,
+      "N": 1698,
+      "left": 0.9906,
+      "px_per_source": -18.0,
+      "px_per_s": -539.33
+    },
+    {
+      "start": 83.0,
+      "N": 1924,
+      "left": 1.0,
+      "px_per_source": -18.02,
+      "px_per_s": -539.98
+    },
+    {
+      "start": 89.0,
+      "N": 1255,
+      "left": 0.9625,
+      "px_per_source": -17.03,
+      "px_per_s": -510.56
+    },
+    {
+      "start": 95.0,
+      "N": 2069,
+      "left": 0.9986,
+      "px_per_source": -17.9,
+      "px_per_s": -536.33
+    }
+  ]
+}

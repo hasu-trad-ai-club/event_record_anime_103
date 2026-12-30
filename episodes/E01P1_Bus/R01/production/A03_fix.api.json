@@ -1,0 +1,362 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "Minimax-h3_Singularity_ref2va_v3_pruned_int8.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "MiniMaxH3MemoryEfficientSageAttentionPatch",
+    "inputs": {
+      "model": [
+        "18",
+        0
+      ]
+    }
+  },
+  "4": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_32b_minimax_h3_ultra_uncensored_heretic_int8_convrot.safetensors",
+      "type": "minimax",
+      "device": "default"
+    }
+  },
+  "5": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+    }
+  },
+  "10": {
+    "class_type": "KSamplerSelect",
+    "inputs": {
+      "sampler_name": "res_multistep"
+    }
+  },
+  "11": {
+    "class_type": "BasicScheduler",
+    "inputs": {
+      "model": [
+        "61",
+        0
+      ],
+      "scheduler": "simple",
+      "steps": 4,
+      "denoise": 1.0
+    }
+  },
+  "12": {
+    "class_type": "RandomNoise",
+    "inputs": {
+      "noise_seed": 267204341
+    }
+  },
+  "13": {
+    "class_type": "BasicGuider",
+    "inputs": {
+      "model": [
+        "61",
+        0
+      ],
+      "conditioning": [
+        "52",
+        0
+      ]
+    }
+  },
+  "14": {
+    "class_type": "SamplerCustomAdvanced",
+    "inputs": {
+      "noise": [
+        "12",
+        0
+      ],
+      "guider": [
+        "13",
+        0
+      ],
+      "sampler": [
+        "10",
+        0
+      ],
+      "sigmas": [
+        "11",
+        0
+      ],
+      "latent_image": [
+        "9",
+        1
+      ]
+    }
+  },
+  "15": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "14",
+        0
+      ],
+      "vae": [
+        "5",
+        0
+      ]
+    }
+  },
+  "16": {
+    "class_type": "CreateVideo",
+    "inputs": {
+      "images": [
+        "15",
+        0
+      ],
+      "fps": 24,
+      "bit_depth": 8,
+      "color_space": "sRGB"
+    }
+  },
+  "17": {
+    "class_type": "SaveVideo",
+    "inputs": {
+      "video": [
+        "16",
+        0
+      ],
+      "format": "mp4",
+      "codec": "h264",
+      "filename_prefix": "video/Hasu_E01_Mado/A03_fix"
+    }
+  },
+  "60": {
+    "class_type": "MiniMaxLowVRAMAttention",
+    "inputs": {
+      "model": [
+        "2",
+        0
+      ],
+      "head_chunks": 14
+    }
+  },
+  "61": {
+    "class_type": "MiniMaxChunkFeedForward",
+    "inputs": {
+      "model": [
+        "60",
+        0
+      ],
+      "chunks": 16,
+      "seq_threshold": 4096
+    }
+  },
+  "18": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "lora_name": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+      "strength_model": 1.0
+    }
+  },
+  "7": {
+    "class_type": "LoadVideo",
+    "inputs": {
+      "file": "Hasu_E01_Mado_A03_fix_54721f1921.mp4"
+    }
+  },
+  "8": {
+    "class_type": "GetVideoComponents",
+    "inputs": {
+      "video": [
+        "7",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "MiniMaxH3ReferenceToVideo",
+    "inputs": {
+      "clip": [
+        "4",
+        0
+      ],
+      "vae": [
+        "5",
+        0
+      ],
+      "prompt": "全彩日本手绘二维赛璐璐动画。固定镜头 FIX，机位牢固地架在车厢里。<Video 1>是拍摄构图和表演时序，保持它的取景范围，画成完整彩色动画。<Picture 1>提供沙耶香的造型、制服与窗光，<Picture 2>锁定她的面孔和线条。画面只有沙耶香一个人，两侧都是空的车厢背景。沙耶香是靛蓝色低双马尾、淡蓝发带、天蓝色眼睛，浅杏开衫罩在酒红色水手服外。俯拍单人近景。沙耶香坐着，朝右上方望着，开口又犹豫了一下。食指靠近下巴，她小小地偏头，视线短暂移开再抬起来，轻声问是不是在哪儿见过，句末合嘴，留半拍安静。从大车窗照进温暖的春日阳光，发丝有薄薄的亮边，柔和反光照亮面孔，眼睛里有小小的光点。窗外树影飞快向右掠过，象牙色车壁，银色窗框，蓝紫色坐垫与橙色扶手。整段车窗边框、扶杆和座椅的位置与大小恒定，焦距固定，镜头纹丝不动。只有沙耶香说话。口型紧贴引导原声，有开有合。一个连续镜头，细彩色勾线，水彩背景，无文字，无字幕，无配乐。",
+      "width": 1024,
+      "height": 576,
+      "length": 90,
+      "ref_image_size": "match",
+      "ref_videos.ref_video_0": [
+        "8",
+        0
+      ],
+      "ref_images.ref_image_0": [
+        "30",
+        0
+      ],
+      "ref_images.ref_image_1": [
+        "31",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+    }
+  },
+  "51": {
+    "class_type": "LoadAudio",
+    "inputs": {
+      "audio": "Hasu_E01_Mado_A03_draw01_mix_65d6864308.wav"
+    }
+  },
+  "52": {
+    "class_type": "MiniMaxH3AddGuide",
+    "inputs": {
+      "positive": [
+        "9",
+        0
+      ],
+      "latent": [
+        "9",
+        1
+      ],
+      "frame_idx": 0,
+      "audio": [
+        "51",
+        0
+      ],
+      "audio_vae": [
+        "6",
+        0
+      ]
+    }
+  },
+  "80": {
+    "class_type": "LatentUpscaleModelLoader",
+    "inputs": {
+      "model_name": "minimax_h3_latent_upscaler_3d_v1_bf16.safetensors"
+    }
+  },
+  "81": {
+    "class_type": "MiniMaxH3LatentUpscaleWithModel",
+    "inputs": {
+      "model": [
+        "80",
+        0
+      ],
+      "samples": [
+        "14",
+        0
+      ],
+      "width": 1536,
+      "height": 864
+    }
+  },
+  "85": {
+    "class_type": "BasicGuider",
+    "inputs": {
+      "model": [
+        "61",
+        0
+      ],
+      "conditioning": [
+        "52",
+        0
+      ]
+    }
+  },
+  "86": {
+    "class_type": "ManualSigmas",
+    "inputs": {
+      "sigmas": "0.28, 0.13, 0.0"
+    }
+  },
+  "87": {
+    "class_type": "RandomNoise",
+    "inputs": {
+      "noise_seed": 267204342
+    }
+  },
+  "88": {
+    "class_type": "SamplerCustomAdvanced",
+    "inputs": {
+      "noise": [
+        "87",
+        0
+      ],
+      "guider": [
+        "85",
+        0
+      ],
+      "sampler": [
+        "10",
+        0
+      ],
+      "sigmas": [
+        "86",
+        0
+      ],
+      "latent_image": [
+        "81",
+        0
+      ]
+    }
+  },
+  "89": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "88",
+        0
+      ],
+      "vae": [
+        "5",
+        0
+      ]
+    }
+  },
+  "90": {
+    "class_type": "CreateVideo",
+    "inputs": {
+      "images": [
+        "89",
+        0
+      ],
+      "fps": 24,
+      "bit_depth": 8,
+      "color_space": "sRGB"
+    }
+  },
+  "91": {
+    "class_type": "SaveVideo",
+    "inputs": {
+      "video": [
+        "90",
+        0
+      ],
+      "format": "mp4",
+      "codec": "h264",
+      "filename_prefix": "video/Hasu_E01_Mado/A03_fix_hi"
+    }
+  },
+  "30": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "Hasu_E01_Mado_Listen_9500689e68.png"
+    }
+  },
+  "31": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "Hasu_E01_Mado_Stalk_8c87955fd6.png"
+    }
+  }
+}

@@ -1,0 +1,566 @@
+{
+ "art": {
+  "K_expressions": {
+   "tool": "imagegen (built-in)",
+   "references": [
+    "characters/kaho/winter/head_front.png",
+    "characters/kaho/winter/three_quarter.png",
+    "Hasu_R04_Winter6_Acting/Expressions/01_Kaho/08.png",
+    "Hasu_R04_Winter6_Acting/Expressions/01_Kaho/09.png"
+   ],
+   "prompt": "Create a supplementary production expression sheet for the exact same one anime character shown in all four supplied production references. Images 1 and 2 are the approved neutral and three-quarter model and uniform. Images 3 and 4 are the exact R04 expression drawing style and iris detail to match. Main goal is the in-between, low intensity looks that were missing from a spring morning bus conversation. LANDSCAPE 3:2 canvas, exactly 3 columns and 2 rows of equal square white cells. Exactly six separate colored anime bust drawings, each the same scale, no outlines around the cells, just continuous clean white gutters both ways; no captions, marks, lettering, props, effects or hands. Keep all hair including crown and curl tips within its own cell; show the white sailor collar. Color in luminous neutral daylight, no warm tint or sunset. Fine tapered dark rose and brown contours, elegant clean 2-tone cel shading, natural peach hair, same heavy parted bangs, thin long side strands, ice-mint twin small bunny hair clips like ref 1, one at each temple, the remote clip naturally hidden in profile, neck-length layered peach hair and round clear jade green irises, mint lower rim, upper lash shape, pearl highlights. Small nose and pale skin, winter wine-red sailor uniform, crisp white collar with exactly two thin gold lines. Match her face proportions closely. Each mouth opening is tiny, smaller than a pupil in height. She is earnest and friendly, with a different subtle read in each panel. Reading order: 1 upper left, chest and face angled 25 degrees towards screen left, eyes looking down-left at a seated listener, mouth closed with a gentle minute smile. 2 upper middle, same girl in 3/4 looking left, mid-sentence a small soft open crescent mouth, bright friendly eyes. 3 upper right, chin dipped, gaze lowered to the left, pensive, lips together, fringe shading eyes, recalling something. 4 lower left, near frontal facing slightly screen left, a subtle intake of breath as the listener gets up, a tiny round open mouth, brows lifted gently at center, no big reaction, the iris still touches the upper eyelid. 5 lower middle, side three-quarter facing screen LEFT, looking up a little to her left, soft worried inner brows, asking a friend to stay, small parted lips, cheeks at rest. No distress or anger. 6 lower right, slight three-quarter toward screen LEFT, a quiet, closed-eye smile with a short delicate closed mouth curve, a relieved exhale. No comedy, no badges or blush marks, no jaw stretches, no teeth, no tears, no yelling. Maintain exquisite small differences between these everyday expressions."
+  },
+  "S_expressions": {
+   "tool": "imagegen (built-in)",
+   "references": [
+    "characters/sayaka/winter/head_front.png",
+    "characters/sayaka/winter/three_quarter.png",
+    "Hasu_R04_Winter6_Acting/Expressions/02_Sayaka/01.png",
+    "Hasu_R04_Winter6_Acting/Expressions/02_Sayaka/06.png"
+   ],
+   "prompt": "Make a supplementary production expression sheet for the exact same anime girl in all 4 uploaded production references. Images 1 and 2 are the approved model and uniform. Images 3 and 4 show the exact R04 expression drawing style to match. Add restrained conversational in-betweens for the morning bus dialogue with someone on screen RIGHT. LANDSCAPE 3:2 white canvas, exactly 3 columns and 2 rows of equal square cells. Six different isolated large bust drawings on paper-white. All the crowns, head contours and ribbons fit inside their own square. The tiny white gutters meet in straight clean lines. Zero visible grid, captions, symbols, text, hands, props or effects. Consistent size. Keep each panel's eyes and gaze unique. Bright neutral daylight, very fine tapered colored ink contours, airy flat two-tone cel shading, high-end hand-drawn Japanese TV anime. Her hair is deep navy indigo in exactly two low ponytails tied with short pale ice-blue ribbons under the ears. Only the character's anatomical LEFT ponytail falls forward, screen right when viewed from the front. There is a tiny beauty mark on the character's LEFT base of neck, screen right in a frontal view; when facing screen right hide it if obscured. Match bangs and braided temple detail. Preserve round luminous clear sky-blue gradient irises with a pale cyan lower crescent, upper eyelash spurs with three fine lower lashes. Soft oatmeal beige cardigan over wine-red winter sailor uniform, white sailor collar with two narrow golden stripes. Subtle mouth shapes, lips together or a tiny opening, no teeth. In reading order: 1 top left she glances up to screen right at someone standing, gentle surprise, eyebrows barely raised, lips slightly parted. 2 top middle she turns 35 degrees toward screen RIGHT, looking up, shy quiet questioning tiny open lips. 3 top right, chin dipped, eyes half lowered toward screen right, lips softly pressed in thought, quietly polite. 4 bottom left turned slightly toward screen right and nodding a polite goodbye, brief closed eyes and very small social smile, no blush. 5 bottom middle almost in profile facing screen RIGHT, serious level gaze, speaking a quiet matter-of-fact response with the lips just parted. 6 bottom right her first micro-smile toward screen RIGHT, clear open eyes, slightly tilted head, almost imperceptible upturn on closed lips, looks just a little disarmed. No exaggeration, no anger, no tears, no comedy or red cheeks. Strict face-size and color consistency."
+  },
+  "A01_key": {
+   "tool": "imagegen (built-in)",
+   "references": [
+    "media/E01P1_Asa/art/A01_pose.png",
+    "characters/kaho/winter/head_front.png",
+    "Hasu_R04_Winter6_Acting/Expressions/01_Kaho/09.png"
+   ],
+   "prompt": "Create one completed full-bleed 16:9 wide LANDSCAPE Japanese TV anime keyframe, full color. Redraw supplied image 1 as production-quality fine hand-drawn cel animation, preserving its 3D camera layout and all relative positions. Absolutely use its LOW CAMERA looking slightly UP, centered bust close-up seen straight on, top of hair just below top margin at 7%, eyes at 41% of height, face center at x=52%, chest and two gently clasped hands at bottom center. Preserve the rear window top rail as a gently sloping dark thin line high across the upper background, the metal vertical divider just to the right of her head, short thin orange bar attached to it at upper right and then up into right corner. Only the upper window and a little pale neutral ivory colored bus interior behind her, the sill and seat are below the frame. No signs or writing. Use exactly the girl in provided image 2 as the 2D model sheet, her delicate warm umber outlines, bangs, peach-colored shoulder length hair curling gently out at ends and two long wispy sidelocks from the two pale mint rabbit clips. Deep jade and pale green iris gradations with one compact white catchlight, correct dark upper eyelashes, small understated features and the exact school uniform of #2. Keep the face calm, the eyelids relaxed, eyebrows soft, barely smiling with small CLOSED lips. She is thinking about her exciting first day of school, a hopeful intake of breath before speaking. Look just above the camera. Image 3 provides the gently interlocked hands pose at her breast, nothing else. Her two hands anatomically natural, graceful simple fingers. A soft clear cool-white beam of spring morning light from screen upper left just kisses the crown of her hair, pale blue-grey cel shadow on the right of her hair, diffuse reflected light on her cheek, collar paper white with two delicate parallel gold lines. Softly out-of-focus light watercolor foliage of young green trees and a small hint of pale clear blue sky outside the bus, airy and bright just like the provided layout. Classic flat two-tone cel shadows on her face and clothing, spare graphic highlights in her hair. No writing or border, no other people, no sunset hues or glowing flare, no photorealism. Render a single keyframe as a picture, no annotations or panels."
+  },
+  "A02_key": {
+   "tool": "imagegen (built-in)",
+   "references": [
+    "media/E01P1_Asa/art/A02_pose.png",
+    "characters/sayaka/winter/front.png",
+    "characters/kaho/winter/front.png",
+    "media/E01P1_Asa/art/A01_key.png",
+    "media/E01P1_Asa/input/Asa_S1.png"
+   ],
+   "prompt": "Make exactly one new animation layout key drawing for the provided project, on a wide 16:9 canvas. A finished, beautifully drawn frame of a Japanese 2D TV anime. Image 1 is the layout to redraw. Match its WIDE shot from the front aisle looking slightly down at the entire long bus bench. Preserve perspective and spacing exactly, the top of the standing girl's head at 13% image height. The whole blue-violet fabric bench is visible and has its own clear, wide, unoccupied middle seat. Include the unchanged orange rails near the two frame edges, red stop button with golden yellow base on screen left, pale neutral cream walls, grey silver metal window frames. Two rectangular rear windows exactly matching image 1. Luminous spring MORNING light, clear white soft skylight reflected into their faces, airy blue-grey cool shadows, a clean highlight along the hair from the upper left, natural daylight. Window views of the same moving soft mint green spring woodland, no city, soft white guardrail at lower edge, fresh green trees, airy light watercolor distance. Use the color palette, hair rendering and fine graceful warm-brown ink of supplied image 4 as the MATCH to the previous shot. No signs, writing, text, symbols, extra people or bags. Image 2 is the person seated on the LEFT end, her face at x=33%, y=40%. Neatly seated, quiet, chin slightly lowered, initially looking ahead, one hand atop the other resting on her lap. Correct indigo low twin ponytails, blue bows, pale ivory knit cardigan, dark blue eyes and natural restrained mouth from reference 5 which is her model sheet. On the RIGHT standing at x=64%, never sitting, the girl of supplied image 3 has peach bob with sidelocks and two pale mint bunny clips, jade green eyes looking straight ahead, slight hopeful closed lip smile. Only change to her pose from the layout is that BOTH hands are still gently clasped in front of her chest like supplied image 4. Elegant burgundy uniform from reference 3, two thin gold lines on the white sailor collar, red scarf with small rectangular diamond-patterned gold clasp, belt tabs with two tiny gold buttons. Crisp two-tone cel shading, fine colored line work, expressive sharp eyes, soft light. Keep them the same scale as image 1, strong clean negative space over the bench between the two. No other characters or objects. One landscape frame edge to edge."
+  },
+  "board_d": {
+   "tool": "imagegen (built-in)",
+   "layout": [
+    "A06",
+    "C16",
+    "D17",
+    "D20"
+   ],
+   "references": [
+    "media/E01P1_Asa/art/cells_d.png",
+    "media/E01P1_Asa/art/A02_key.png",
+    "characters/sayaka/winter/front.png",
+    "characters/kaho/winter/front.png",
+    "media/E01P1_Asa/input/Asa_K5.png"
+   ],
+   "prompt": "Create one wide 16:9 sheet containing EXACTLY FOUR finished horizontal 16:9 Japanese 2D TV anime animation frames arranged edge to edge in a 2-by-2 grid, no white space, absolutely no dividers, lettering, symbols, captions or margins. Four equal quadrants, perfectly straight joint at exactly 50 percent of width and 50 percent of height. Preserve the camera layout of IMAGE 1 in each quadrant. Redraw it by hand as four consistent keyframes of the same animated shot sequence with the characters and environment from the provided production references. Keep exactly the number of people, pose, place and size in each individual shot of image 1. Ref 2 is a previously approved key cel in this exact scene and sets the PALETTE, LIGHT, BACKGROUNDS and LINE ART for all four drawings. Very important: same clear cool-white spring morning on the school shuttle, pale silver frames, orange hand rails, ivory panels, cornflower-blue-violet cloth bench, wide windows with luminous soft mint and sage trees slipping past in watercolor, soft pale sky reflected in the shadows. Consistent daylight from upper screen left, white diffuse fill, subtle crisp edge of morning light on the hair from above. Fine clean colored outlines, two-stage crisp cel shading, no 3D look, no hard black shadows, no sunset or yellowish cast. Preserve exactly the supplied original Japanese anime character designs and clothing. The same two students of picture 2 are seen in each panel. On the LEFT, the reserved indigo haired girl in reference 3, blue eyes, side braids into LOW twin ponytails with short pale blue ties, beige cardigan, dark burgundy uniform and white 2-striped sailor collar underneath and dark red bow clasped with a tiny rectangular gold ornament with a diamond pattern. On the RIGHT is her classmate from reference 4: shoulder-length peach bob with wispy curved side strands, two mint rabbit ear hair clips, one visible from the side, jade green eyes, burgundy long-sleeved sailor uniform with a red neck scarf and a matching small rectangular diamond-embossed gold clasp, two narrow golden stripes on the white collar, two waist tabs with golden buttons. Both girls have poised subtle expressions, fine relaxed eyebrows, mouths closed. No shouting or comedy faces. Preserve the EXACT gaze direction, actor size and camera height from ref 1 in all four quadrants. Upper left the indigo girl is seated at the left end. The peach-haired girl on the right points at the yellow lines on her own white collar with the index fingers of both hands, smiling. Upper right BOTH stand facing each other in a low-angle perspective, indigo girl large in the LEFT foreground in profile. On the right, the peach-haired girl gently clasps her hands at her breast and makes a small earnest imploring expression like ref 5, attentive not shocked. Bottom left, high angle wide shot, BOTH girls standing, empty seat clearly visible BETWEEN them. Peach girl making eye contact with her friend. Bottom right eye-level two shot, both STAND in profile facing each other. Peach haired girl both her arms behind her back. No text anywhere. Four equal wide panels centered precisely at 50 percent."
+  },
+  "board_e": {
+   "tool": "imagegen (built-in)",
+   "layout": [
+    "E21",
+    "E22",
+    "E23",
+    "E24"
+   ],
+   "references": [
+    "media/E01P1_Asa/art/cells_e.png",
+    "media/E01P1_Asa/art/A02_key.png",
+    "characters/sayaka/winter/front.png",
+    "characters/kaho/winter/front.png",
+    "media/E01P1_Asa/art/board_s.png"
+   ],
+   "prompt": "Create one wide 16:9 sheet containing EXACTLY FOUR finished horizontal 16:9 Japanese 2D TV anime animation frames arranged edge to edge in a 2-by-2 grid, no white space, absolutely no dividers, lettering, symbols, captions or margins. Four equal quadrants, perfectly straight joint at exactly 50 percent of width and 50 percent of height. Preserve the camera layout of IMAGE 1 in each quadrant. Redraw it by hand as four consistent keyframes of the same animated shot sequence with the characters and environment from the provided production references. Keep exactly the number of people, pose, place and size in each individual shot of image 1. Ref 2 is a previously approved key cel in this exact scene and sets the PALETTE, LIGHT, BACKGROUNDS and LINE ART for all four drawings. Very important: same clear cool-white spring morning on the school shuttle, pale silver frames, orange hand rails, ivory panels, cornflower-blue-violet cloth bench, wide windows with luminous soft mint and sage trees slipping past in watercolor, soft pale sky reflected in the shadows. Consistent daylight from upper screen left, white diffuse fill, subtle crisp edge of morning light on the hair from above. Fine clean colored outlines, two-stage crisp cel shading, no 3D look, no hard black shadows, no sunset or yellowish cast. Preserve exactly the supplied original Japanese anime character designs and clothing. The same two students of picture 2 are seen in each panel. On the LEFT, the reserved indigo haired girl in reference 3, blue eyes, side braids into LOW twin ponytails with short pale blue ties, beige cardigan, dark burgundy uniform and white 2-striped sailor collar underneath and dark red bow clasped with a tiny rectangular gold ornament with a diamond pattern. On the RIGHT is her classmate from reference 4: shoulder-length peach bob with wispy curved side strands, two mint rabbit ear hair clips, one visible from the side, jade green eyes, burgundy long-sleeved sailor uniform with a red neck scarf and a matching small rectangular diamond-embossed gold clasp, two narrow golden stripes on the white collar, two waist tabs with golden buttons. Both girls have poised subtle expressions, fine relaxed eyebrows, mouths closed. No shouting or comedy faces. Image 5 is the indigo-haired student's matching close-up face from this episode with her tiny mole by her collarbone on her own left. The four panels are 4 DIFFERENT shots of the same scene, reference 1 gives the exact compositions. TOP LEFT: medium shot, only the indigo girl standing in front of the bench, looking shyly down toward the right, about to sit down, arms down at sides. TOP RIGHT: the only two-shot. Both girls; the indigo girl is already seated on the left with both hands in her lap looking up at her peach-haired friend who stands at right about to sit down, hands down, looking to the left. BOTTOM LEFT: only peach-haired girl, softly smiling and looking towards left, now seated on the blue seat in front of the broad window, just like ref 1. BOTTOM RIGHT: only the indigo girl, now seated on the blue seat looking right with a reserved, slightly puzzled expression. Tiny mouth and relaxed eyebrows. No additional characters or readable signs. Four separate 16:9 pictures edge to edge, clean exact rectangular quadrants."
+  },
+  "board_k": {
+   "tool": "imagegen (built-in)",
+   "layout": [
+    "A07",
+    "B09",
+    "B10",
+    "B12"
+   ],
+   "references": [
+    "media/E01P1_Asa/art/cells_k.png",
+    "media/E01P1_Asa/art/A02_key.png",
+    "media/E01P1_Asa/art/A01_key.png",
+    "characters/kaho/winter/front.png",
+    "media/E01P1_Asa/input/Asa_K2.png"
+   ],
+   "prompt": "Create one wide 16:9 sheet containing EXACTLY FOUR finished horizontal 16:9 Japanese 2D TV anime animation frames arranged edge to edge in a 2-by-2 grid, no white space, absolutely no dividers, lettering, symbols, captions or margins. Four equal quadrants, perfectly straight joint at exactly 50 percent of width and 50 percent of height. Preserve the camera layout of IMAGE 1 in each quadrant. Redraw it by hand as four consistent keyframes of the same animated shot sequence with the characters and environment from the provided production references. Keep exactly the number of people, pose, place and size in each individual shot of image 1. Ref 2 is a previously approved key cel in this exact scene and sets the PALETTE, LIGHT, BACKGROUNDS and LINE ART for all four drawings. Very important: same clear cool-white spring morning on the school shuttle, pale silver frames, orange hand rails, ivory panels, cornflower-blue-violet cloth bench, wide windows with luminous soft mint and sage trees slipping past in watercolor, soft pale sky reflected in the shadows. Consistent daylight from upper screen left, white diffuse fill, subtle crisp edge of morning light on the hair from above. Fine clean colored outlines, two-stage crisp cel shading, no 3D look, no hard black shadows, no sunset or yellowish cast. Preserve exactly the supplied original Japanese anime character designs and clothing. The only girl in these keyframes is the student in references 3 and 4. Shoulder length peach-orange bob, fine curved side strands from two small mint rabbit clips (only one visible in profile), jade green eyes with small white catchlights, soft round iris gradation, delicate lashes, a tiny nose, small restrained closed mouth. The same burgundy sailor uniform in every frame with white collar carrying two narrow gold stripes, red neckerchief fastened by a tiny gold bar with a diamond lattice, two gold buttons at her dark waist tabs and two narrow gold stripes at the white cuffs. Youthful, delicate, thoughtful, a hint of a smile. Absolutely no text, panel numbers or borders. Top left: she is standing about to bow, looking down towards the left, forearms descending naturally at the sides. Top right: medium shot of her in profile looking to frame left with hands behind her back, lit by daylight on the cheek. Bottom left: leaning playfully toward us with her two relaxed open hands just visible at lower frame, she fills the right half of the frame. Bottom right: slightly low-angle chest up shot with both hands gently together at her chest, takes a breath and looks up hopefully like ref 3, beginning to smile. The picture 1 original quartet has the required exact poses, layout, direction of gaze, number of bus poles and each camera position. Soft glowing spring green scenery in defocus behind, clean pale morning air. 4 equal 16:9 images, 2x2 exact grid."
+  },
+  "board_s": {
+   "tool": "imagegen (built-in)",
+   "layout": [
+    "A03",
+    "A08",
+    "C13",
+    "D19"
+   ],
+   "references": [
+    "media/E01P1_Asa/art/cells_s.png",
+    "media/E01P1_Asa/art/A02_key.png",
+    "characters/sayaka/winter/front.png",
+    "media/E01P1_Asa/input/Asa_S1.png"
+   ],
+   "prompt": "Create one wide 16:9 sheet containing EXACTLY FOUR finished horizontal 16:9 Japanese 2D TV anime animation frames arranged edge to edge in a 2-by-2 grid, no white space, absolutely no dividers, lettering, symbols, captions or margins. Four equal quadrants, perfectly straight joint at exactly 50 percent of width and 50 percent of height. Preserve the camera layout of IMAGE 1 in each quadrant. Redraw it by hand as four consistent keyframes of the same animated shot sequence with the characters and environment from the provided production references. Keep exactly the number of people, pose, place and size in each individual shot of image 1. Ref 2 is a previously approved key cel in this exact scene and sets the PALETTE, LIGHT, BACKGROUNDS and LINE ART for all four drawings. Very important: same clear cool-white spring morning on the school shuttle, pale silver frames, orange hand rails, ivory panels, cornflower-blue-violet cloth bench, wide windows with luminous soft mint and sage trees slipping past in watercolor, soft pale sky reflected in the shadows. Consistent daylight from upper screen left, white diffuse fill, subtle crisp edge of morning light on the hair from above. Fine clean colored outlines, two-stage crisp cel shading, no 3D look, no hard black shadows, no sunset or yellowish cast. Preserve exactly the supplied original Japanese anime character designs and clothing. The dark-haired student in all four quadrants is the one in reference 3. Image 4 sets her face in close-up: serene blue eyes, short side braids, dark indigo LOW twin ponytails tied with two pastel sky-blue ribbons, one of the tails hanging in front of her own left shoulder. A tiny mole near her own left collarbone, light beige cardigan on top of dark burgundy sailor uniform, white collar with 2 delicate gold stripes and red scarf with lattice-pattern gold clasp. Keep her small mouth closed in all four panels. Top left: looking up towards her classmate offscreen to the right, slightly taken aback with raised inner brows. Top right: just starting a blink, neutral calm expression, eyelids closed, still facing right. Bottom left: a wider over-the-shoulder from above, the seated girl looks up and slightly right at the standing student. The standing student is visible ONLY as a small partial peach-colored bob, shoulder and edge of her hand at EXTREME right foreground. Bottom right: standing, seen from chest up, opens eyes to look right, mouth neutral and closed, not smiling. Be precise with the 2 by 2 equal grid of four separate wide frames."
+  },
+  "board_x": {
+   "tool": "imagegen (built-in)",
+   "layout": [
+    "A04",
+    "C14",
+    "C15",
+    "D18"
+   ],
+   "references": [
+    "media/E01P1_Asa/art/cells_x.png",
+    "media/E01P1_Asa/art/A02_key.png",
+    "media/E01P1_Asa/art/A01_key.png",
+    "characters/kaho/winter/front.png",
+    "media/E01P1_Asa/input/Asa_K5.png"
+   ],
+   "prompt": "Create one wide 16:9 sheet containing EXACTLY FOUR finished horizontal 16:9 Japanese 2D TV anime animation frames arranged edge to edge in a 2-by-2 grid, no white space, absolutely no dividers, lettering, symbols, captions or margins. Four equal quadrants, perfectly straight joint at exactly 50 percent of width and 50 percent of height. Preserve the camera layout of IMAGE 1 in each quadrant. Redraw it by hand as four consistent keyframes of the same animated shot sequence with the characters and environment from the provided production references. Keep exactly the number of people, pose, place and size in each individual shot of image 1. Ref 2 is a previously approved key cel in this exact scene and sets the PALETTE, LIGHT, BACKGROUNDS and LINE ART for all four drawings. Very important: same clear cool-white spring morning on the school shuttle, pale silver frames, orange hand rails, ivory panels, cornflower-blue-violet cloth bench, wide windows with luminous soft mint and sage trees slipping past in watercolor, soft pale sky reflected in the shadows. Consistent daylight from upper screen left, white diffuse fill, subtle crisp edge of morning light on the hair from above. Fine clean colored outlines, two-stage crisp cel shading, no 3D look, no hard black shadows, no sunset or yellowish cast. Preserve exactly the supplied original Japanese anime character designs and clothing. The only girl in these keyframes is the student in references 3 and 4. Shoulder length peach-orange bob, fine curved side strands from two small mint rabbit clips (only one visible in profile), jade green eyes with small white catchlights, soft round iris gradation, delicate lashes, a tiny nose, small restrained closed mouth. The same burgundy sailor uniform in every frame with white collar carrying two narrow gold stripes, red neckerchief fastened by a tiny gold bar with a diamond lattice, two gold buttons at her dark waist tabs and two narrow gold stripes at the white cuffs. Youthful, delicate, thoughtful, a hint of a smile. Absolutely no text, panel numbers or borders. All frames feature the peach haired girl from the same project with her mint rabbit clips. In the TOP LEFT, she is seen alone in a slight 3/4 left profile, smiling very slightly at someone at lower left, one hand about to touch the collar. TOP RIGHT ONLY, she has a classmate beside her, exactly like reference 2. The indigo haired classmate with two delicately braided low ponytails with tiny light blue ties and blue eyes sits on the LEFT, head lowered toward her lap, wearing her beige cardigan. The peach girl is STANDING on the RIGHT, clasped hands, quiet. The BOTTOM LEFT depicts only the peach girl in close-up, with an earnest, very slightly worried expression, inside of the eyebrows subtly lifted, lips parted a tiny amount, look to the left at her classmate as in reference 5. Bottom RIGHT is again a close-up of only the peach girl, smiling sweetly and with hopeful open eyes, as in image 3, a little excited but natural. Match the geometry and background of each different shot exactly as the 2x2 layout in reference 1. Open eyes in both lower panels. Absolutely no signs, lines between frames or watermarks. 2x2 equal grid, exactly 50 percent split."
+  }
+ },
+ "selected_H3": {
+  "A01": {
+   "unit": "A01_resolve",
+   "title": "绽放 · 花帆的宣言",
+   "prompt": "沿用关键帧的晨光与色指定。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。画面只有一人。<Picture 1>锁定花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Picture 2>提供收口的嘴角、眼神和嘴唇形状。<Video 1>只提供构图、表演和车窗外的新绿。将线稿绘制成细腻的全彩二维动画，每一帧都是完整的彩色。略仰胸像近景，花帆身后透过一面完整的大车窗，绿荫朝左移动。手指叠着轻放在胸前，视线望向正前方，轻轻吸气。首先静静合唇半秒，再温柔地自言自语一句。神情安静而坚定，笑意逐渐流露，末尾嘴角轻轻合上，肩膀放松。对白口型严格跟随引导音频和停顿。牙齿隐藏在唇后，轻柔的日常对白，嘴角含笑，嘴唇像设定稿一样微微分开、轻轻合起。情绪只在视线和动作上。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。淡象牙色车壁，银窗框，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。<Picture 3>只参考这张角色原画里的嘴角、柔和的绿色眼睛与脸颊轮廓。",
+   "base_seed": 21081550,
+   "anchor": 9,
+   "keys": [
+    {
+     "frame": 9,
+     "file": "Asa_A01_key_2a7f0b11.png"
+    }
+   ],
+   "frames": 68,
+   "deps": []
+  },
+  "A02": {
+   "unit": "A02_listen",
+   "title": "咦 · 车厢的空位",
+   "prompt": "沿用关键帧的晨光与色指定。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。<Picture 1>锁定画面左边沙耶香的深蓝低双马尾、浅蓝发带、蓝眼睛、米色开衫和酒红制服。<Picture 2>锁定画面右边花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Video 1>只提供构图、表演和车窗外的新绿。将线稿绘制成细腻的全彩二维动画，每一帧都是完整的彩色。斜俯双人全景，两人之间露出蓝紫空座。最初一秒花帆保持双手交握，静静望向正前方。左侧的沙耶香一直坐着，手叠在膝头，迟疑着抬眼望向右上方，到1.6秒才张口，短促轻声说「えっ」，随即收口。右侧的花帆站着，只是听，收住笑意，转向画面左下方看着她。对白口型严格跟随引导音频和停顿。说话嘴唇微张、短开短合，轻轻收口，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。淡象牙色车壁，银窗框，柔和蓝紫绒面长椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。",
+   "base_seed": 217137157,
+   "anchor": 24,
+   "keys": [
+    {
+     "frame": 24,
+     "file": "Asa_A02_key_48d679eb.png"
+    }
+   ],
+   "frames": 82,
+   "deps": []
+  },
+  "A03": {
+   "unit": "A03_keyed",
+   "title": "试探 · 我们见过吗",
+   "prompt": "沿用关键帧的晨光与色指定。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。画面只有一人。<Picture 1>锁定沙耶香的深蓝低双马尾、浅蓝发带、蓝眼睛、米色开衫和酒红制服。<Video 1>只提供构图、表演和车窗外的新绿。将线稿绘制成细腻的全彩二维动画，每一帧都是完整的彩色。俯拍近景。坐着的沙耶香望着画外右上方，食指轻靠下巴，犹豫了一下，目光短暂移开再抬起，轻声问两人在哪里见过，合嘴等待。对白口型严格跟随引导音频和停顿。说话嘴唇微张、短开短合，轻轻收口，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。淡象牙色车壁，银窗框，柔和蓝紫绒面长椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。",
+   "base_seed": 272907277,
+   "anchor": 0,
+   "keys": [
+    {
+     "frame": 0,
+     "file": "Asa_A03_key_908d1f22.png"
+    }
+   ],
+   "frames": 81,
+   "deps": []
+  },
+  "A04": {
+   "unit": "A04_collar",
+   "title": "没有呀 · 弯下腰确认",
+   "prompt": "沿用关键帧的晨光与色指定。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。画面只有一人。<Picture 1>锁定花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Picture 2>是她说完时的表情上限。<Video 1>只提供构图、表演和车窗外的新绿。将线稿绘制成细腻的全彩二维动画，每一帧都是完整的彩色。中近景。花帆看向画外左下方，轻轻摇头说「ううん」。她垂眼看一下领口，又望向左下方问两人是不是一年级新生。一只手搭上红领巾，另一只手朝白色水手领靠近。对白口型严格跟随引导音频和停顿。说话嘴唇微张、短开短合，轻轻收口，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。淡象牙色车壁，银窗框，柔和蓝紫绒面长椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。",
+   "base_seed": 112108466,
+   "anchor": 0,
+   "keys": [
+    {
+     "frame": 0,
+     "file": "Asa_A04_key_75249bef.png"
+    }
+   ],
+   "frames": 97,
+   "deps": [
+    "A_Ribbon"
+   ]
+  },
+  "A05": {
+   "unit": "A_Ribbon",
+   "title": "快看 · 双金线",
+   "prompt": "切换到新机位，直接从参考视频的第一帧构图开始。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。<Picture 1>锁定衣领纹样。<Video 1>提供构图、表演和窗外新绿，线稿完全转成全彩的二维动画，所有画面色彩完整。只拍女生的领口和两只手。酒红色水手服，白色水手领沿左右边缘各有两条窄金线，红色领巾和小巧的金色菱形扣。两手顺着领口抬起，两侧的食指指向金线，其他手指自然弯曲，轻点以后停住。人物的头部始终在画外。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。浅灰车壁，银窗框，蓝紫座椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。",
+   "base_seed": 112108466,
+   "anchor": null,
+   "keys": [],
+   "frames": 40,
+   "deps": []
+  },
+  "A06": {
+   "unit": "A06_keyed",
+   "title": "同校 · 一眼认出来",
+   "prompt": "沿用关键帧的晨光与色指定。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。<Picture 1>锁定画面左边沙耶香的深蓝低双马尾、浅蓝发带、蓝眼睛、米色开衫和酒红制服。<Picture 2>锁定画面右边花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Video 1>只提供构图、表演和车窗外的新绿。将线稿绘制成细腻的全彩二维动画，每一帧都是完整的彩色。双人中远景，沙耶香坐在画面左侧仰头倾听。花帆站在画面右侧俯身看着她，食指指向自己白色领口的两条窄金线，笑着告诉她自己也在莲之空读书。说完合唇，手从领口慢慢放下。对白口型严格跟随引导音频和停顿。说话嘴唇微张、短开短合，轻轻收口，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。淡象牙色车壁，银窗框，柔和蓝紫绒面长椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。",
+   "base_seed": 272911114,
+   "anchor": 0,
+   "keys": [
+    {
+     "frame": 0,
+     "file": "Asa_A06_key_5c3c4109.png"
+    }
+   ],
+   "frames": 61,
+   "deps": []
+  },
+  "A07": {
+   "unit": "A07_keyed",
+   "title": "请多关照 · 短鞠躬",
+   "prompt": "沿用关键帧的晨光与色指定。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。画面只有一人。<Picture 1>锁定花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Picture 2>是她说完时的表情上限。<Video 1>只提供构图、表演和车窗外的新绿。将线稿绘制成细腻的全彩二维动画，每一帧都是完整的彩色。单人中景，花帆站着朝左下方微笑，轻快地说请多关照，双手自然垂下。她闭眼小幅度鞠躬，再抬头，发梢随惯性轻轻回落。对白口型严格跟随引导音频和停顿。说话嘴唇微张、短开短合，轻轻收口，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。淡象牙色车壁，银窗框，柔和蓝紫绒面长椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。",
+   "base_seed": 272912393,
+   "anchor": 0,
+   "keys": [
+    {
+     "frame": 0,
+     "file": "Asa_A07_key_b0cb9dc6.png"
+    }
+   ],
+   "frames": 40,
+   "deps": []
+  },
+  "A08": {
+   "unit": "A08_keyed",
+   "title": "慢半拍 · 健谈的同学",
+   "prompt": "沿用关键帧的晨光与色指定。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。画面只有一人。<Picture 1>锁定沙耶香的深蓝低双马尾、浅蓝发带、蓝眼睛、米色开衫和酒红制服。<Video 1>只提供构图、表演和车窗外的新绿。将线稿绘制成细腻的全彩二维动画，每一帧都是完整的彩色。俯拍近景。沙耶香坐在窗边看向右上方，愣了半拍，微启双唇又停下。接着轻声感叹对方真健谈，眼神稍稍躲开后抬起，一缕发丝贴回开衫。对白口型严格跟随引导音频和停顿。说话嘴唇微张、短开短合，轻轻收口，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。淡象牙色车壁，银窗框，柔和蓝紫绒面长椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。",
+   "base_seed": 272913672,
+   "anchor": 0,
+   "keys": [
+    {
+     "frame": 0,
+     "file": "Asa_A08_key_7a73e5c3.png"
+    }
+   ],
+   "frames": 83,
+   "deps": []
+  },
+  "B09": {
+   "unit": "B09_release",
+   "title": "解放感 · 朝着车窗伸展",
+   "prompt": "沿用关键帧的晨光与色指定。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。画面只有一人。<Picture 1>锁定花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Picture 2>是她说完时的表情上限。<Video 1>只提供构图、表演和车窗外的新绿。将线稿绘制成细腻的全彩二维动画，每一帧都是完整的彩色。中景，花帆站在座位前，停一拍，轻轻点一下头说「うん」。她先轻握双手，脸朝着白色晨光，然后把双臂慢慢舒展开，掌心朝外，睁开眼睛，一边说身体很轻松，一边慢慢将手放到双肩前方，嘴角合上，目光静静回望，掌心朝前停住。微微笑，嘴唇仅仅打开一小道细缝，眼角温柔，脸颊放松。对白口型严格跟随引导音频和停顿。说话嘴唇微张、短开短合，轻轻收口，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。淡象牙色车壁，银窗框，柔和蓝紫绒面长椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。<Picture 3>这是尾部手势，双臂展开片刻后再缓慢收至这个位置。",
+   "base_seed": 427319408,
+   "anchor": 6,
+   "keys": [
+    {
+     "frame": 6,
+     "file": "Asa_B09_key_82451637.png"
+    }
+   ],
+   "frames": 112,
+   "deps": [
+    "B09_arc"
+   ]
+  },
+  "B10": {
+   "unit": "B10_daylight",
+   "title": "仓房 · 眼神从窗外移回",
+   "prompt": "沿用关键帧的晨光与色指定。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。画面只有一人。<Picture 1>锁定花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Picture 2>是她说完时的表情上限。<Video 1>只提供构图、表演和车窗外的新绿。将线稿绘制成细腻的全彩二维动画，每一帧都是完整的彩色。偏右单人近景。花帆垂下眼睫，双手从身边收拢到胸前，神情变得安静，轻声打比喻，轻声叙述先前的生活。末尾合唇短暂停住，目光落向左下方。对白口型严格跟随引导音频和停顿。说话嘴唇微张、短开短合，轻轻收口，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。淡象牙色车壁，银窗框，柔和蓝紫绒面长椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。<Picture 3>这是前镜结尾。继承发色和手势。始终保持起始的半身近景和光线。",
+   "base_seed": 23871432,
+   "anchor": 0,
+   "keys": [
+    {
+     "frame": 0,
+     "file": "Asa_B10_key_d4ee4137.png"
+    }
+   ],
+   "frames": 90,
+   "deps": [
+    "B09_arc"
+   ]
+  },
+  "B11": {
+   "unit": "B11_ride",
+   "title": "影子 · 穿过窗格",
+   "prompt": "日系二维手绘动画，固定摄影机。清晨接驳巴士内，朝下的静物插入镜头。保持参考构图，<Picture 1>和<Video 1>仅提供座椅扶手的空间关系。蓝紫绒面上完整镶嵌着一块红色矩形铭牌，和底座严丝合缝始终紧贴在一起，尺寸、位置和颜色不变。右侧米色针织袖口自然垂下。只有窗外树叶向左掠过，淡淡的叶影扫过扶手，天光清澈，整体保持明亮。",
+   "base_seed": 728824277,
+   "anchor": 15,
+   "keys": [
+    {
+     "frame": 15,
+     "file": "Asa_B11_morning_B11_0.png"
+    }
+   ],
+   "frames": 32,
+   "deps": [
+    "B11_morning"
+   ]
+  },
+  "B12": {
+   "unit": "B12_keyed",
+   "title": "出影 · 重获自由",
+   "prompt": "沿用关键帧的晨光与色指定。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。画面只有一人。<Picture 1>锁定花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Picture 2>是她说完时的表情上限。<Video 1>只提供构图、表演和车窗外的新绿。将线稿绘制成细腻的全彩二维动画，每一帧都是完整的彩色。略仰近景，花帆把脸向清晨的光抬起，呼出一口气，说终于自由了。掌心轻抬，眼睛闭合轻笑片刻，睁开眼睛看向画外左下方。双手回落至胸前。对白口型严格跟随引导音频和停顿。说话嘴唇微张、短开短合，轻轻收口，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。淡象牙色车壁，银窗框，柔和蓝紫绒面长椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。",
+   "base_seed": 272918788,
+   "anchor": 0,
+   "keys": [
+    {
+     "frame": 0,
+     "file": "Asa_B12_key_bd0a012d.png"
+    }
+   ],
+   "frames": 72,
+   "deps": []
+  },
+  "C13": {
+   "unit": "C13_nod",
+   "title": "听者 · 收住笑意",
+   "prompt": "沿用关键帧的晨光与色指定。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。<Picture 1>锁定画面左边沙耶香的深蓝低双马尾、浅蓝发带、蓝眼睛、米色开衫和酒红制服。<Picture 2>锁定画面右边花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Video 1>只提供构图、表演和车窗外的新绿。将线稿绘制成细腻的全彩二维动画，每一帧都是完整的彩色。俯视越肩近景。主角是坐在画面左侧的沙耶香，右侧边缘仅有画外花帆橘色发梢与领口的局部。沙耶香抬眼望向右上方，礼貌应声「そうですか」，合唇，低头准备起身，臀部仍在座椅上。对白口型严格跟随引导音频和停顿。说话嘴唇微张、短开短合，轻轻收口，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。淡象牙色车壁，银窗框，柔和蓝紫绒面长椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。",
+   "base_seed": 280304641,
+   "anchor": 0,
+   "keys": [
+    {
+     "frame": 0,
+     "file": "Asa_C13_key_e966f6c3.png"
+    }
+   ],
+   "frames": 48,
+   "deps": [
+    "C_Goodbye"
+   ]
+  },
+  "C14": {
+   "unit": "C14_rise",
+   "title": "起身 · 连眼线",
+   "prompt": "沿用关键帧的晨光与色指定。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。<Picture 1>锁定画面左边沙耶香的深蓝低双马尾、浅蓝发带、蓝眼睛、米色开衫和酒红制服。<Picture 2>锁定画面右边花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Video 1>只提供构图、表演和车窗外的新绿。将线稿绘制成细腻的全彩二维动画，每一帧都是完整的彩色。双人中远景，左边的沙耶香坐在蓝色长椅上。她前倾、伸膝，站起来，转头向右，礼貌地道别，抬起一只手。右边花帆始终站着，安静合唇，双手交握在胸前，眼神随着同学起身由下往上移，眉梢微微抬起。对白口型严格跟随引导音频和停顿。说话嘴唇微张、短开短合，轻轻收口，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。淡象牙色车壁，银窗框，柔和蓝紫绒面长椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。<Picture 3>只参考左边的女孩子站好后抬起右手道别的姿势。保持首帧中远景，头顶始终有留白。",
+   "base_seed": 280304642,
+   "anchor": 0,
+   "keys": [
+    {
+     "frame": 0,
+     "file": "Asa_C14_key_621b6885.png"
+    }
+   ],
+   "frames": 67,
+   "deps": [
+    "C_Goodbye"
+   ]
+  },
+  "C15": {
+   "unit": "C15_morning",
+   "title": "花帆 · 迟一拍的挽留",
+   "prompt": "日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。画面只有一人。<Picture 1>锁定花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Picture 2>是她说完时的表情上限。<Video 1>只提供构图、表演和车窗外的新绿。将线稿绘制成细腻的全彩二维动画，每一帧都是完整的彩色。花帆单人近景。身子面朝左边，望向画外左边的沙耶香，左边留着半扇车窗。双手松松拢在胸前。她愣了一拍，轻声说「待って」，闭唇换气，眉头略微提起，用小小的口型问「どこ行くの？」。说完嘴唇轻合，静静等回答。头部的大小和肩线稳定。对白口型严格跟随引导音频和停顿。小口型短开短合，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。浅灰车壁，银窗框，蓝紫座椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。",
+   "base_seed": 267215443,
+   "anchor": null,
+   "keys": [],
+   "frames": 46,
+   "deps": []
+  },
+  "C16": {
+   "unit": "C16_cadence",
+   "title": "半步 · 等回答",
+   "prompt": "沿用关键帧的晨光与色指定。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。<Picture 1>锁定画面左边沙耶香的深蓝低双马尾、浅蓝发带、蓝眼睛、米色开衫和酒红制服。<Picture 2>锁定画面右边花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Video 1>只提供构图、表演和车窗外的新绿。将线稿绘制成细腻的全彩二维动画，每一帧都是完整的彩色。双人侧面中景。沙耶香站在左侧朝右，安静听着，花帆站在右侧朝左，两人之间留出一扇空窗。花帆低声「えっ」，稍稍眨眼，手一直轻轻合在领巾前。她朝左小幅度前倾，眉心稍扬，轻声挽留「もっとおしゃべりしようよ」。发尾跟着肩膀摆动，沙耶香略向后让。花帆合唇，仍微微前倾等待。对白口型严格跟随引导音频和停顿。说话嘴唇微张、短开短合，轻轻收口，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。淡象牙色车壁，银窗框，柔和蓝紫绒面长椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。花帆双手轻握，稍稍抬起眉梢，轻声说一句挽留的话。唇间只留细缝，嘴角缓和，一直看向左侧的同学。",
+   "base_seed": 19503646,
+   "anchor": 0,
+   "keys": [
+    {
+     "frame": 0,
+     "file": "Asa_C16_key_152960c7.png"
+    },
+    {
+     "frame": 42,
+     "file": "Asa_C16_keyed_C16_43.png"
+    },
+    {
+     "frame": 73,
+     "file": "Asa_C16_keyed_C16_81.png"
+    }
+   ],
+   "frames": 79,
+   "deps": [
+    "C16_keyed",
+    "C16_keyed"
+   ]
+  },
+  "D17": {
+   "unit": "D17_keyed",
+   "title": "摊开的手 · 这里是邻座",
+   "prompt": "沿用关键帧的晨光与色指定。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。<Picture 1>锁定画面左边沙耶香的深蓝低双马尾、浅蓝发带、蓝眼睛、米色开衫和酒红制服。<Picture 2>锁定画面右边花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Video 1>只提供构图、表演和车窗外的新绿。将线稿绘制成细腻的全彩二维动画，每一帧都是完整的彩色。俯拍双人全景。两人站在长椅前。右侧花帆的目光从沙耶香转向座位，一手轻搭领巾，另一手从胸前打开，掌心向上示意中间的蓝紫色相邻座位。她说好不容易才坐到邻座，说完收回右手，视线抬回同学脸上。左边沙耶香静静低头看座椅。对白口型严格跟随引导音频和停顿。说话嘴唇微张、短开短合，轻轻收口，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。淡象牙色车壁，银窗框，柔和蓝紫绒面长椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。",
+   "base_seed": 272925183,
+   "anchor": 0,
+   "keys": [
+    {
+     "frame": 0,
+     "file": "Asa_D17_key_c989a654.png"
+    }
+   ],
+   "frames": 64,
+   "deps": []
+  },
+  "D18": {
+   "unit": "D18_keyed",
+   "title": "命运 · 眼里一下亮起",
+   "prompt": "沿用关键帧的晨光与色指定。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。镜头只随参考缓缓推近一次，末尾停住。画面只有一人。<Picture 1>锁定花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Picture 2>是她说完时的表情上限。<Video 1>只提供构图、表演和车窗外的新绿。将线稿绘制成细腻的全彩二维动画，每一帧都是完整的彩色。花帆单人近景。她望向画外左侧，眼睛里出现小小的高光，抬起下巴，轻声笑着说「運命」。镜头向她的双眼缓缓靠近，最后半秒双眼一起闭合，嘴角收成一条小小的弧线，保持闭眼浅笑到最后一帧。发梢轻弹回落。对白口型严格跟随引导音频和停顿。说话嘴唇微张、短开短合，轻轻收口，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。淡象牙色车壁，银窗框，柔和蓝紫绒面长椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。",
+   "base_seed": 272926462,
+   "anchor": 0,
+   "keys": [
+    {
+     "frame": 0,
+     "file": "Asa_D18_key_bb69d1ce.png"
+    }
+   ],
+   "frames": 54,
+   "deps": []
+  },
+  "D19": {
+   "unit": "D19_keyed",
+   "title": "缘分 · 冷静的侧脸",
+   "prompt": "沿用关键帧的晨光与色指定。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。画面只有一人。<Picture 1>锁定沙耶香的深蓝低双马尾、浅蓝发带、蓝眼睛、米色开衫和酒红制服。<Video 1>只提供构图、表演和车窗外的新绿。将线稿绘制成细腻的全彩二维动画，每一帧都是完整的彩色。平视近景。沙耶香站在车窗前望向右边，嘴角略微动一下，轻轻抬起一只手，语调平静地答复算不上多大的缘分。迟疑片刻后合口，视线仍朝右。对白口型严格跟随引导音频和停顿。说话嘴唇微张、短开短合，轻轻收口，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。淡象牙色车壁，银窗框，柔和蓝紫绒面长椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。",
+   "base_seed": 272927741,
+   "anchor": 0,
+   "keys": [
+    {
+     "frame": 0,
+     "file": "Asa_D19_key_aa4fa7a7.png"
+    }
+   ],
+   "frames": 74,
+   "deps": []
+  },
+  "D20": {
+   "unit": "D20_keyed",
+   "title": "忽然靠近 · 等名字",
+   "prompt": "沿用关键帧的晨光与色指定。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。<Picture 1>锁定画面左边沙耶香的深蓝低双马尾、浅蓝发带、蓝眼睛、米色开衫和酒红制服。<Picture 2>锁定画面右边花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Video 1>只提供构图、表演和车窗外的新绿。将线稿绘制成细腻的全彩二维动画，每一帧都是完整的彩色。双人中景。花帆站在右侧，将手背到身后，身子向左稍稍前倾，眼带笑意问同学的名字。说完合嘴，偏头静候。左侧的沙耶香闭唇，略向后让，听完才垂下视线。对白口型严格跟随引导音频和停顿。说话嘴唇微张、短开短合，轻轻收口，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。淡象牙色车壁，银窗框，柔和蓝紫绒面长椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。",
+   "base_seed": 272929020,
+   "anchor": 0,
+   "keys": [
+    {
+     "frame": 0,
+     "file": "Asa_D20_key_623d1905.png"
+    }
+   ],
+   "frames": 82,
+   "deps": []
+  },
+  "E21": {
+   "unit": "E_Seat",
+   "title": "回到左端 · 先说名字",
+   "prompt": "日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。画面只有一人。<Picture 1>锁定沙耶香的深蓝低双马尾、浅蓝发带、蓝眼睛、米色开衫和酒红制服。<Video 1>提供构图、表演和窗外新绿，线稿完全转成全彩的二维动画，所有画面色彩完整。单人中景。沙耶香起初站在车窗前朝右，轻声说出自己的名字。俯身屈膝，臀部向后坐到蓝紫色长椅上，头部降到窗台高度，双马尾和发带慢一拍落下。坐稳后望向右上方。复现<Audio 1>日语对白的节奏和停顿。小口型短开短合，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。浅灰车壁，银窗框，蓝紫座椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。<Picture 2>锁定本镜的起幅、人物相对位置、衣装和白色晨光。完整的高调配色，银灰色窗框与长椅的蓝紫色持续不变。",
+   "base_seed": 25063241,
+   "anchor": null,
+   "keys": [],
+   "frames": 54,
+   "deps": []
+  },
+  "E22": {
+   "unit": "E_Seat",
+   "title": "相邻 · 眼线降下来",
+   "prompt": "切换到新机位，直接从参考视频的第一帧构图开始。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。<Picture 1>锁定画面左边沙耶香的深蓝低双马尾、浅蓝发带、蓝眼睛、米色开衫和酒红制服。<Picture 2>锁定画面右边花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Video 1>提供构图、表演和窗外新绿，线稿完全转成全彩的二维动画，所有画面色彩完整。双人全景。左边沙耶香已经坐好，双手放在自己的百褶裙上。她仰头看右侧的花帆，试探地称呼日野下同学。右边的花帆安静倾听，转身屈膝，坐到右端，裙摆轻轻铺开。两个人在同一排座位上相视。复现<Audio 1>日语对白的节奏和停顿。小口型短开短合，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。浅灰车壁，银窗框，蓝紫座椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。<Picture 3>锁定本镜的起幅、人物相对位置、衣装和白色晨光。完整的高调配色，银灰色窗框与长椅的蓝紫色持续不变。",
+   "base_seed": 25063241,
+   "anchor": null,
+   "keys": [],
+   "frames": 89,
+   "deps": []
+  },
+  "E23": {
+   "unit": "E23_introduce",
+   "title": "花帆就好 · 笑着转头",
+   "prompt": "沿用关键帧的晨光与色指定。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。画面只有一人，沿用原画的柔和配色。<Picture 1>锁定花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Picture 2>提供收口的嘴角、眼神和嘴唇形状。<Video 1>只提供构图、表演和车窗外的新绿。将线稿绘制成细腻的全彩二维动画，每一帧都是完整的彩色。单人平视近景。花帆刚刚坐稳，望着左边的同学。最初半秒轻轻吸气，含笑合嘴听。手指轻碰胸口，轻声介绍自己。说完「花帆」短暂停顿，眼神柔和，抬眼微微偏头，嘴唇小幅开合说「さやかちゃん」，合口微笑。对白口型严格跟随引导音频和停顿。牙齿隐藏在唇后，轻柔的日常对白，嘴角含笑，嘴唇像设定稿一样微微分开、轻轻合起。情绪只在视线和动作上。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。淡象牙色车壁，银窗框，柔和蓝紫绒面长椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。",
+   "base_seed": 742971457,
+   "anchor": 10,
+   "keys": [
+    {
+     "frame": 10,
+     "file": "Asa_E23_key_39b4ed47.png"
+    }
+   ],
+   "frames": 68,
+   "deps": []
+  },
+  "E24": {
+   "unit": "E24_cadence",
+   "title": "轻叹 · 话到嘴边",
+   "prompt": "沿用关键帧的晨光与色指定。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。画面只有一人。<Picture 1>锁定沙耶香的深蓝低双马尾、浅蓝发带、蓝眼睛、米色开衫和酒红制服。<Video 1>只提供构图、表演和车窗外的新绿。将线稿绘制成细腻的全彩二维动画，每一帧都是完整的彩色。平视近景，沙耶香望向右边，想说什么又停住，眼睫垂下，轻轻叹一口气，重新抬眼。保持她一贯克制的神色。对白口型严格跟随引导音频和停顿。说话嘴唇微张、短开短合，轻轻收口，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。淡象牙色车壁，银窗框，柔和蓝紫绒面长椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。开头低低一声轻叹，第一拍后两唇已合在一起，随后一直静静倾听，闭唇眨一下眼，再抬眼望向右边。",
+   "base_seed": 271356816,
+   "anchor": 0,
+   "keys": [
+    {
+     "frame": 0,
+     "file": "Asa_E24_key_e73c0fb9.png"
+    },
+    {
+     "frame": 17,
+     "file": "Asa_E24_keyed_E24_18.png"
+    },
+    {
+     "frame": 30,
+     "file": "Asa_E24_keyed_E24_38.png"
+    }
+   ],
+   "frames": 31,
+   "deps": [
+    "E24_keyed",
+    "E24_keyed"
+   ]
+  }
+ },
+ "director": [
+  {
+   "unit": "A_Ribbon",
+   "segments": [
+    {
+     "shot": "A04",
+     "prompt": "日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。画面只有一人。<Picture 1>锁定花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Picture 2>是她说完时的表情上限。<Video 1>提供构图、表演和窗外新绿，线稿完全转成全彩的二维动画，所有画面色彩完整。中近景。花帆看向画外左下方，轻轻摇头说「ううん」。她垂眼看一下领口，又望向左下方问两人是不是一年级新生。一只手搭上红领巾，另一只手朝白色水手领靠近。复现<Audio 1>日语对白的节奏和停顿。小口型短开短合，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。浅灰车壁，银窗框，蓝紫座椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。<Picture 3>是花帆的正面服装设定。白领金色双线，领巾扣是带菱格的小金扣，腰带上的两颗小金扣。",
+     "linked": false
+    },
+    {
+     "shot": "A05",
+     "prompt": "切换到新机位，直接从参考视频的第一帧构图开始。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。<Picture 1>锁定衣领纹样。<Video 1>提供构图、表演和窗外新绿，线稿完全转成全彩的二维动画，所有画面色彩完整。只拍女生的领口和两只手。酒红色水手服，白色水手领沿左右边缘各有两条窄金线，红色领巾和小巧的金色菱形扣。两手顺着领口抬起，两侧的食指指向金线，其他手指自然弯曲，轻点以后停住。人物的头部始终在画外。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。浅灰车壁，银窗框，蓝紫座椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。",
+     "linked": true
+    }
+   ]
+  },
+  {
+   "unit": "B_Memory",
+   "segments": [
+    {
+     "shot": "B09",
+     "prompt": "日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。画面只有一人。<Picture 1>锁定花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Picture 2>是她说完时的表情上限。<Video 1>提供构图、表演和窗外新绿，线稿完全转成全彩的二维动画，所有画面色彩完整。中景，花帆站在座位前，轻快点一下头说「うん」。她笑着朝车窗的白色晨光舒展双臂，掌心朝外，睁开眼睛，一边说身体很轻松，一边慢慢把手收回。笑意在眼角，脸颊放松。复现<Audio 1>日语对白的节奏和停顿。小口型短开短合，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。浅灰车壁，银窗框，蓝紫座椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。<Picture 3>是花帆的正面服装设定。白领金色双线，领巾扣是带菱格的小金扣，腰带上的两颗小金扣。",
+     "linked": false
+    },
+    {
+     "shot": "B10",
+     "prompt": "切换到新机位，直接从参考视频的第一帧构图开始。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。画面只有一人。<Picture 1>锁定花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Picture 2>是她说完时的表情上限。<Video 1>提供构图、表演和窗外新绿，线稿完全转成全彩的二维动画，所有画面色彩完整。偏右单人近景。花帆垂下眼睫，双手从身边收拢到胸前，像回忆往事，轻声打比喻，说像在仓房里关了许久。末尾合唇短暂停住，目光落向左下方。复现<Audio 1>日语对白的节奏和停顿。小口型短开短合，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。浅灰车壁，银窗框，蓝紫座椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。<Picture 3>是花帆的正面服装设定。白领金色双线，领巾扣是带菱格的小金扣，腰带上的两颗小金扣。",
+     "linked": true
+    }
+   ]
+  },
+  {
+   "unit": "C_Goodbye",
+   "segments": [
+    {
+     "shot": "C13",
+     "prompt": "日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。<Picture 1>锁定画面左边沙耶香的深蓝低双马尾、浅蓝发带、蓝眼睛、米色开衫和酒红制服。<Picture 2>锁定画面右边花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Video 1>提供构图、表演和窗外新绿，线稿完全转成全彩的二维动画，所有画面色彩完整。俯视越肩近景。主角是坐在画面左侧的沙耶香，右侧边缘仅有画外花帆橘色发梢与领口的局部。沙耶香抬眼望向右上方，礼貌应声「そうですか」，合唇，低头准备起身。复现<Audio 1>日语对白的节奏和停顿。小口型短开短合，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。浅灰车壁，银窗框，蓝紫座椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。<Picture 3>是沙耶香的正面服装设定。浅米色开衫、红领巾的小金扣、深酒红色百褶裙。",
+     "linked": false
+    },
+    {
+     "shot": "C14",
+     "prompt": "切换到新机位，直接从参考视频的第一帧构图开始。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。<Picture 1>锁定画面左边沙耶香的深蓝低双马尾、浅蓝发带、蓝眼睛、米色开衫和酒红制服。<Picture 2>锁定画面右边花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Video 1>提供构图、表演和窗外新绿，线稿完全转成全彩的二维动画，所有画面色彩完整。双人中远景，左边的沙耶香坐在蓝色长椅上。她前倾、伸膝，站起来，转头向右，礼貌地道别，抬起一只手。右边花帆始终站着，安静合唇，双手交握在胸前，眼神随着同学起身由下往上移，眉梢微微抬起。复现<Audio 1>日语对白的节奏和停顿。小口型短开短合，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。浅灰车壁，银窗框，蓝紫座椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。<Picture 3>是花帆的正面服装设定。白领金色双线，领巾扣是带菱格的小金扣，腰带上的两颗小金扣。<Picture 4>是沙耶香的正面服装设定。浅米色开衫、红领巾的小金扣、深酒红色百褶裙。",
+     "linked": true
+    }
+   ]
+  },
+  {
+   "unit": "E_Seat",
+   "segments": [
+    {
+     "shot": "E21",
+     "prompt": "日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。画面只有一人。<Picture 1>锁定沙耶香的深蓝低双马尾、浅蓝发带、蓝眼睛、米色开衫和酒红制服。<Video 1>提供构图、表演和窗外新绿，线稿完全转成全彩的二维动画，所有画面色彩完整。单人中景。沙耶香起初站在车窗前朝右，轻声说出自己的名字。俯身屈膝，臀部向后坐到蓝紫色长椅上，头部降到窗台高度，双马尾和发带慢一拍落下。坐稳后望向右上方。复现<Audio 1>日语对白的节奏和停顿。小口型短开短合，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。浅灰车壁，银窗框，蓝紫座椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。<Picture 2>锁定本镜的起幅、人物相对位置、衣装和白色晨光。完整的高调配色，银灰色窗框与长椅的蓝紫色持续不变。",
+     "linked": false
+    },
+    {
+     "shot": "E22",
+     "prompt": "切换到新机位，直接从参考视频的第一帧构图开始。日本手绘二维电视动画，细致的彩色线稿，明净的两层赛璐璐上色。车内固定机位，焦距、窗框位置和人物比例恒定。<Picture 1>锁定画面左边沙耶香的深蓝低双马尾、浅蓝发带、蓝眼睛、米色开衫和酒红制服。<Picture 2>锁定画面右边花帆的蜜桃橘短发、薄荷小兔发夹、翠绿眼睛、酒红水手服、白领双金线和红领巾。<Video 1>提供构图、表演和窗外新绿，线稿完全转成全彩的二维动画，所有画面色彩完整。双人全景。左边沙耶香已经坐好，双手放在自己的百褶裙上。她仰头看右侧的花帆，试探地称呼日野下同学。右边的花帆安静倾听，转身屈膝，坐到右端，裙摆轻轻铺开。两个人在同一排座位上相视。复现<Audio 1>日语对白的节奏和停顿。小口型短开短合，眼睛大小自然稳定，神态细腻含蓄。晴朗春天的早晨，白色天光从巴士侧窗洒入，白领洁白，肤色通透，浅蓝灰的阴影。浅灰车壁，银窗框，蓝紫座椅，橙色扶杆。窗外透亮的浅绿色树冠不断向画面左侧流动，近处较快，远处较慢。单个连续画面，淡彩水彩背景。画面干净，无字幕无文字。<Picture 3>锁定本镜的起幅、人物相对位置、衣装和白色晨光。完整的高调配色，银灰色窗框与长椅的蓝紫色持续不变。",
+     "linked": true
+    }
+   ]
+  }
+ ]
+}
