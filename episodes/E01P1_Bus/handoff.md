@@ -7,8 +7,8 @@
 | 角色 | 文件或提交 | 用途 |
 |---|---|---|
 | 本目录 | [逐镜索引](shots.md) · [取帧](edits.csv) | 展开的工作流、提示、上游依赖、选条结果和声音时间轴 |
-| 工具仓 | [hasu_pipeline · 26f11889](https://github.com/hasu-trad-ai-club/hasu_pipeline/blob/26f1188921be887e603427728cd63c2a2884a1fa/workflows/h3-dialogue.md) | 原生单镜模板、双采定时原画绑定、跨镜检查与测试 |
-| 美术库 | [hasu_art_library · 72165330](https://github.com/hasu-trad-ai-club/hasu_art_library/blob/721653306673ad1373966831e036260e707b9e2c/styles/winter_v02/dialogue_r02/README.md) | 确认过的 winter_v02 定稿和独立待审的 12 格对白参考。按原始文件名核验散列 |
+| 工具仓 | [hasu_pipeline · 7125fab1](https://github.com/hasu-trad-ai-club/hasu_pipeline/blob/7125fab144a190dda12101f0a72b743ee20d46ae/workflows/h3-dialogue.md) | 原生单镜模板、双采定时原画绑定、跨镜检查与测试 |
+| 美术库 | [hasu_art_library · 5f9e7400](https://github.com/hasu-trad-ai-club/hasu_art_library/blob/5f9e7400f827427f270578ed1da4ca822eae95b4/styles/winter_v02/dialogue_r02/README.md) | 确认过的 winter_v02 定稿和独立待审的 12 格对白参考。按原始文件名核验散列 |
 
 同一目录下放好三个仓库，在工具仓根目录用 Python 3.11 或以上版本运行。基础校验无需联网或安装模型。
 

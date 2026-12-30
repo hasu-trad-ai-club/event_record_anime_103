@@ -3,8 +3,8 @@
   "organization": "hasu-trad-ai-club",
   "scope": "E01P1_Bus",
   "repositories": {
-    "hasu_pipeline": "26f1188921be887e603427728cd63c2a2884a1fa",
-    "hasu_art_library": "721653306673ad1373966831e036260e707b9e2c"
+    "hasu_pipeline": "7125fab144a190dda12101f0a72b743ee20d46ae",
+    "hasu_art_library": "5f9e7400f827427f270578ed1da4ca822eae95b4"
   },
   "recorded_at": "2026-12-29",
   "art_base": {
@@ -15,7 +15,7 @@
     "revision": "winter_v02/dialogue_r02",
     "status": "review",
     "manifest": "styles/winter_v02/dialogue_r02/catalog.json",
-    "sha256": "24853b1ee651fcb0f317ce58a85e12b343391de7f5538e2160ad520bbd4aa31f"
+    "sha256": "2e221e43023ffb580c78fdc9b4f4dc49b9f887ac83ddc52fcf4ca704f28b1bd1"
   },
   "profile": {
     "path": "profiles/h3-sv3-motion.json",

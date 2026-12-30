@@ -33,3 +33,7 @@ python3 ../hasu_pipeline/tools/check_shot.py episodes/E00/shots/T01
 - 定稿图需先确认共享权限，再按 [LFS 规则](<.gitattributes>) 提交。按镜取图：`git lfs pull --include='episodes/E00/shots/T01/keyframes/**'`。当前 T01 只有文字记录，此命令不会下载原画。
 - 生成原条、审片版、**最终成片**、母带、音频、模型和压缩包不进 Git 或 LFS。仓外用稳定媒体 ID 与 SHA-256 定位。不要提交签名 URL、个人地址或嵌入媒体的 JSON/HTML。
 - 本地输入放 `private/`，临时生成放 `output/`。提交前核对 `git status` 与 `git lfs status`；只提交 [白名单](<.gitignore>) 允许的源文件。固定种子无法代替保留入选原条。
+
+## 第一话早班校车归档许可
+
+[早班校车归档](episodes/E01P1_Bus/README.md) 中新增的原创脚本、工作流配置、制作记录及说明文档采用 [MITNC-1.0（MIT + No Claude）](LICENSE-MITNC.md)。许可仅限贡献者有权授权的部分。原作角色、台词、音视频、既有设定及其他第三方内容保留原有权利。
