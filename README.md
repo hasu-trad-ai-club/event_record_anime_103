@@ -37,3 +37,8 @@ python3 ../hasu_pipeline/tools/check_shot.py episodes/E00/shots/T01
 ## 第一话早班校车归档许可
 
 [早班校车归档](episodes/E01P1_Bus/README.md) 中新增的原创脚本、工作流配置、制作记录及说明文档采用 [MITNC-1.0（MIT + No Claude）](LICENSE-MITNC.md)。许可仅限贡献者有权授权的部分。原作角色、台词、音视频、既有设定及其他第三方内容保留原有权利。
+## 许可
+
+本仓原创镜头卡、模板与制作文本按 [MITNC-1.1](<LICENSE>)（MIT + No Capture License，SPDX：`LicenseRef-MITNC-1.1`）许可。这是 source-available 许可，不是 OSI 开源许可；完整条款及排除范围见 [LICENSE](<LICENSE>)。
+
+**本许可不覆盖仓内角色形象、原片、参考素材或其他人拥有权利的内容**；这些素材仍归各权利人所有，使用前须另行确认授权。
