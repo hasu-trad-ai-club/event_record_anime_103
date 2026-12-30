@@ -31,3 +31,9 @@ python3 ../hasu_pipeline-/tools/check_shot.py episodes/E00/shots/T01
 - 定稿图需先确认共享权限，再按 [LFS 规则](<.gitattributes>) 提交。按镜取图：`git lfs pull --include='episodes/E00/shots/T01/keyframes/**'`。当前 T01 只有文字记录，此命令不会下载原画。
 - 生成原条、审片版、**最终成片**、母带、音频、模型和压缩包不进 Git 或 LFS。仓外用稳定媒体 ID 与 SHA-256 定位。不要提交签名 URL、个人地址或嵌入媒体的 JSON/HTML。
 - 本地输入放 `private/`，临时生成放 `output/`。提交前核对 `git status` 与 `git lfs status`；只提交 [白名单](<.gitignore>) 允许的源文件。固定种子无法代替保留入选原条。
+
+## 许可
+
+本仓原创镜头卡、模板与制作文本按 [MITNC-1.1](<LICENSE>)（MIT + No Capture License，SPDX：`LicenseRef-MITNC-1.1`）许可。这是 source-available 许可，不是 OSI 开源许可；完整条款及排除范围见 [LICENSE](<LICENSE>)。
+
+**本许可不覆盖仓内角色形象、原片、参考素材或其他人拥有权利的内容**；这些素材仍归各权利人所有，使用前须另行确认授权。
